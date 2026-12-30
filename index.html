@@ -8,7 +8,7 @@
 <link rel="apple-touch-icon" href="icono.png"><link rel="icon" href="icono.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&display=swap">
-<link rel="stylesheet" href="lib/leaflet.css"><link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="lib/leaflet.css"><link rel="stylesheet" href="app.css?v=2">
 </head><body>
 <div id="mapa" aria-label="Mapa"></div>
 <button id="centrar" aria-label="Centrar en mi posición">Yo</button>
@@ -37,10 +37,10 @@
 </footer>
 <div id="inicio">
   <div><h1>Roma, contada al oído</h1>
-  <p>Coliseo, Foro Romano y Palatino. La guía sabe dónde estás y te cuenta cada sitio al llegar.</p>
-  <button id="empezar">Empezar</button>
+  <p>La guía sabe dónde estás y te cuenta cada sitio al llegar. ¿Adónde vais?</p>
+  <div id="rutas"><p>Cargando rutas…</p></div>
   <ul><li>Di que sí cuando pida la ubicación.</li><li>Deja esta pantalla encendida: con el móvil bloqueado el audio sigue, pero no detecta la siguiente parada.</li><li>Poneos auriculares.</li></ul></div>
 </div>
 <audio id="audio" preload="auto" playsinline></audio>
-<script src="lib/leaflet.js"></script><script src="app.js"></script>
+<script src="lib/leaflet.js"></script><script src="guia.js"></script>
 </body></html>

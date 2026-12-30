@@ -1,0 +1,1482 @@
+{
+ "audio": {
+  "intro": [
+   "intro.fbac1d2d.mp3",
+   28.6
+  ],
+  "intro-borghese": [
+   "intro-borghese.cda8f3a1.mp3",
+   26.3
+  ],
+  "coliseo-p": [
+   "coliseo-p.5ec7ed18.mp3",
+   79.1
+  ],
+  "coliseo-m": [
+   "coliseo-m.8e2d7867.mp3",
+   38.6
+  ],
+  "coliseo-q": [
+   "coliseo-q.72ff6e0d.mp3",
+   9.5
+  ],
+  "coliseo-a": [
+   "coliseo-a.8c2e8478.mp3",
+   12.9
+  ],
+  "gradas-p": [
+   "gradas-p.581eca95.mp3",
+   80.2
+  ],
+  "gradas-m": [
+   "gradas-m.0582310a.mp3",
+   29.6
+  ],
+  "gradas-q": [
+   "gradas-q.3b262477.mp3",
+   9.2
+  ],
+  "gradas-a": [
+   "gradas-a.be843641.mp3",
+   10.7
+  ],
+  "arena-p": [
+   "arena-p.adfe5779.mp3",
+   71.5
+  ],
+  "arena-m": [
+   "arena-m.eb5e25ce.mp3",
+   32.6
+  ],
+  "arena-q": [
+   "arena-q.69b750b4.mp3",
+   10.5
+  ],
+  "arena-a": [
+   "arena-a.3af32431.mp3",
+   13.3
+  ],
+  "gladiadores-p": [
+   "gladiadores-p.4473394e.mp3",
+   82.0
+  ],
+  "gladiadores-m": [
+   "gladiadores-m.a8b0cd8b.mp3",
+   35.1
+  ],
+  "gladiadores-q": [
+   "gladiadores-q.aadc6403.mp3",
+   8.5
+  ],
+  "gladiadores-a": [
+   "gladiadores-a.32b10791.mp3",
+   13.3
+  ],
+  "despues-p": [
+   "despues-p.a0bf46b7.mp3",
+   80.7
+  ],
+  "despues-m": [
+   "despues-m.9dff4f7a.mp3",
+   29.5
+  ],
+  "despues-q": [
+   "despues-q.4829c51c.mp3",
+   8.4
+  ],
+  "despues-a": [
+   "despues-a.6ff93954.mp3",
+   9.4
+  ],
+  "constantino-p": [
+   "constantino-p.bb8efd9d.mp3",
+   84.2
+  ],
+  "constantino-m": [
+   "constantino-m.eae75f03.mp3",
+   33.4
+  ],
+  "constantino-q": [
+   "constantino-q.0ec8cd1a.mp3",
+   10.4
+  ],
+  "constantino-a": [
+   "constantino-a.964486ce.mp3",
+   11.7
+  ],
+  "coloso-p": [
+   "coloso-p.c386fb33.mp3",
+   75.2
+  ],
+  "coloso-m": [
+   "coloso-m.ee2c1b1c.mp3",
+   28.7
+  ],
+  "coloso-q": [
+   "coloso-q.640c9f53.mp3",
+   8.5
+  ],
+  "coloso-a": [
+   "coloso-a.38b6aa5f.mp3",
+   8.0
+  ],
+  "venus-p": [
+   "venus-p.5a0aa183.mp3",
+   79.7
+  ],
+  "venus-m": [
+   "venus-m.977d7f21.mp3",
+   28.7
+  ],
+  "venus-q": [
+   "venus-q.f2e5b2b7.mp3",
+   7.1
+  ],
+  "venus-a": [
+   "venus-a.6b61f51b.mp3",
+   6.5
+  ],
+  "tito-p": [
+   "tito-p.b6eb651f.mp3",
+   78.0
+  ],
+  "tito-m": [
+   "tito-m.340b7bc0.mp3",
+   35.9
+  ],
+  "tito-q": [
+   "tito-q.b2456ec0.mp3",
+   7.4
+  ],
+  "tito-a": [
+   "tito-a.e24b1051.mp3",
+   6.8
+  ],
+  "majencio-p": [
+   "majencio-p.f36c304b.mp3",
+   81.3
+  ],
+  "majencio-m": [
+   "majencio-m.ccab82bc.mp3",
+   28.5
+  ],
+  "majencio-q": [
+   "majencio-q.76ddf7e1.mp3",
+   9.5
+  ],
+  "majencio-a": [
+   "majencio-a.c99d0ec7.mp3",
+   6.4
+  ],
+  "romulo-p": [
+   "romulo-p.48acda9b.mp3",
+   72.4
+  ],
+  "romulo-m": [
+   "romulo-m.80d41e3e.mp3",
+   29.9
+  ],
+  "romulo-q": [
+   "romulo-q.0f67ad5e.mp3",
+   7.5
+  ],
+  "romulo-a": [
+   "romulo-a.361c360e.mp3",
+   12.8
+  ],
+  "faustina-p": [
+   "faustina-p.2b8a385f.mp3",
+   78.9
+  ],
+  "faustina-m": [
+   "faustina-m.2aca1dd0.mp3",
+   25.4
+  ],
+  "faustina-q": [
+   "faustina-q.ac1e5bea.mp3",
+   10.2
+  ],
+  "faustina-a": [
+   "faustina-a.5ba7428b.mp3",
+   8.4
+  ],
+  "vestales-p": [
+   "vestales-p.30afe9c5.mp3",
+   80.3
+  ],
+  "vestales-m": [
+   "vestales-m.ff94412d.mp3",
+   31.6
+  ],
+  "vestales-q": [
+   "vestales-q.79f024c9.mp3",
+   7.0
+  ],
+  "vestales-a": [
+   "vestales-a.4f9fcde3.mp3",
+   6.7
+  ],
+  "cesar-p": [
+   "cesar-p.7961847a.mp3",
+   82.4
+  ],
+  "cesar-m": [
+   "cesar-m.4f9706ce.mp3",
+   31.7
+  ],
+  "cesar-q": [
+   "cesar-q.0c781cef.mp3",
+   9.5
+  ],
+  "cesar-a": [
+   "cesar-a.95b642a3.mp3",
+   7.6
+  ],
+  "castor-p": [
+   "castor-p.bc54375b.mp3",
+   76.5
+  ],
+  "castor-m": [
+   "castor-m.401a1a15.mp3",
+   26.3
+  ],
+  "castor-q": [
+   "castor-q.593a0bf6.mp3",
+   8.1
+  ],
+  "castor-a": [
+   "castor-a.4a966e8b.mp3",
+   7.6
+  ],
+  "emilia-p": [
+   "emilia-p.0a5c2444.mp3",
+   77.7
+  ],
+  "emilia-m": [
+   "emilia-m.d4cbe7f5.mp3",
+   24.6
+  ],
+  "emilia-q": [
+   "emilia-q.ab452370.mp3",
+   7.5
+  ],
+  "emilia-a": [
+   "emilia-a.3fa350b5.mp3",
+   7.5
+  ],
+  "curia-p": [
+   "curia-p.452f3558.mp3",
+   79.2
+  ],
+  "curia-m": [
+   "curia-m.98ceb5b5.mp3",
+   31.2
+  ],
+  "curia-q": [
+   "curia-q.77299647.mp3",
+   9.8
+  ],
+  "curia-a": [
+   "curia-a.d067129f.mp3",
+   5.8
+  ],
+  "julia-p": [
+   "julia-p.d52e0841.mp3",
+   73.4
+  ],
+  "julia-m": [
+   "julia-m.ca887b16.mp3",
+   29.0
+  ],
+  "julia-q": [
+   "julia-q.70af162f.mp3",
+   8.3
+  ],
+  "julia-a": [
+   "julia-a.28ea3271.mp3",
+   9.0
+  ],
+  "focas-p": [
+   "focas-p.1c04750a.mp3",
+   77.4
+  ],
+  "focas-m": [
+   "focas-m.9d3df2ad.mp3",
+   38.1
+  ],
+  "focas-q": [
+   "focas-q.249c34e2.mp3",
+   9.4
+  ],
+  "focas-a": [
+   "focas-a.19f24a40.mp3",
+   9.3
+  ],
+  "rostra-p": [
+   "rostra-p.e53e3faf.mp3",
+   74.3
+  ],
+  "rostra-m": [
+   "rostra-m.df8c9b87.mp3",
+   27.4
+  ],
+  "rostra-q": [
+   "rostra-q.71581c27.mp3",
+   7.3
+  ],
+  "rostra-a": [
+   "rostra-a.4b0c58c2.mp3",
+   6.5
+  ],
+  "severo-p": [
+   "severo-p.b709010c.mp3",
+   79.1
+  ],
+  "severo-m": [
+   "severo-m.2c208471.mp3",
+   26.8
+  ],
+  "severo-q": [
+   "severo-q.369a1d52.mp3",
+   6.5
+  ],
+  "severo-a": [
+   "severo-a.66d26e94.mp3",
+   7.8
+  ],
+  "saturno-p": [
+   "saturno-p.9dadc1cf.mp3",
+   78.6
+  ],
+  "saturno-m": [
+   "saturno-m.dea6647b.mp3",
+   30.2
+  ],
+  "saturno-q": [
+   "saturno-q.b957177f.mp3",
+   8.0
+  ],
+  "saturno-a": [
+   "saturno-a.4e5da4ca.mp3",
+   7.2
+  ],
+  "mirador-p": [
+   "mirador-p.faabe92a.mp3",
+   74.1
+  ],
+  "mirador-m": [
+   "mirador-m.b4930d1e.mp3",
+   32.1
+  ],
+  "mirador-q": [
+   "mirador-q.4d30c82e.mp3",
+   7.1
+  ],
+  "mirador-a": [
+   "mirador-a.04639f98.mp3",
+   5.8
+  ],
+  "palatino-p": [
+   "palatino-p.32ec99a0.mp3",
+   87.0
+  ],
+  "palatino-m": [
+   "palatino-m.7b1cb090.mp3",
+   34.1
+  ],
+  "palatino-q": [
+   "palatino-q.77499a90.mp3",
+   7.4
+  ],
+  "palatino-a": [
+   "palatino-a.05be26c5.mp3",
+   6.9
+  ],
+  "popolo-p": [
+   "popolo-p.608d98f0.mp3",
+   74.6
+  ],
+  "popolo-m": [
+   "popolo-m.05ad4ad5.mp3",
+   38.2
+  ],
+  "popolo-q": [
+   "popolo-q.ee2964e6.mp3",
+   8.3
+  ],
+  "popolo-a": [
+   "popolo-a.4b1ac4dd.mp3",
+   7.8
+  ],
+  "pincio-p": [
+   "pincio-p.2ec84c1c.mp3",
+   71.7
+  ],
+  "pincio-m": [
+   "pincio-m.ca656071.mp3",
+   33.4
+  ],
+  "pincio-q": [
+   "pincio-q.fbf9b0aa.mp3",
+   7.8
+  ],
+  "pincio-a": [
+   "pincio-a.c73e3951.mp3",
+   6.6
+  ],
+  "bustos-p": [
+   "bustos-p.f17a2318.mp3",
+   81.9
+  ],
+  "bustos-m": [
+   "bustos-m.70645e04.mp3",
+   38.1
+  ],
+  "bustos-q": [
+   "bustos-q.526c0edd.mp3",
+   7.8
+  ],
+  "bustos-a": [
+   "bustos-a.9581da79.mp3",
+   10.1
+  ],
+  "reloj-p": [
+   "reloj-p.de94bf06.mp3",
+   81.3
+  ],
+  "reloj-m": [
+   "reloj-m.5ffb485b.mp3",
+   35.7
+  ],
+  "reloj-q": [
+   "reloj-q.f65e4e90.mp3",
+   7.2
+  ],
+  "reloj-a": [
+   "reloj-a.ec8aed07.mp3",
+   6.2
+  ],
+  "lago-p": [
+   "lago-p.7c167170.mp3",
+   81.4
+  ],
+  "lago-m": [
+   "lago-m.c2eda98f.mp3",
+   34.2
+  ],
+  "lago-q": [
+   "lago-q.50116d67.mp3",
+   7.7
+  ],
+  "lago-a": [
+   "lago-a.f22c7487.mp3",
+   8.0
+  ],
+  "siena-p": [
+   "siena-p.3c3643c0.mp3",
+   74.9
+  ],
+  "siena-m": [
+   "siena-m.e1a6e289.mp3",
+   38.5
+  ],
+  "siena-q": [
+   "siena-q.68c04f75.mp3",
+   10.1
+  ],
+  "siena-a": [
+   "siena-a.3003a401.mp3",
+   6.2
+  ],
+  "canonica-p": [
+   "canonica-p.591920eb.mp3",
+   74.8
+  ],
+  "canonica-m": [
+   "canonica-m.1b338068.mp3",
+   26.7
+  ],
+  "canonica-q": [
+   "canonica-q.e1bbebd2.mp3",
+   8.9
+  ],
+  "canonica-a": [
+   "canonica-a.cb3b262b.mp3",
+   6.6
+  ],
+  "zoo-p": [
+   "zoo-p.b08fe160.mp3",
+   74.0
+  ],
+  "zoo-m": [
+   "zoo-m.1e80f655.mp3",
+   35.1
+  ],
+  "zoo-q": [
+   "zoo-q.a9a383b1.mp3",
+   9.1
+  ],
+  "zoo-a": [
+   "zoo-a.ac4ca4d6.mp3",
+   7.4
+  ],
+  "caballos-p": [
+   "caballos-p.bbb270a1.mp3",
+   74.2
+  ],
+  "caballos-m": [
+   "caballos-m.d4dcd117.mp3",
+   31.0
+  ],
+  "caballos-q": [
+   "caballos-q.aa8c7d80.mp3",
+   8.0
+  ],
+  "caballos-a": [
+   "caballos-a.09027fd1.mp3",
+   7.1
+  ],
+  "cine-p": [
+   "cine-p.1459b0fe.mp3",
+   79.6
+  ],
+  "cine-m": [
+   "cine-m.3cd85b44.mp3",
+   36.6
+  ],
+  "cine-q": [
+   "cine-q.a97df23a.mp3",
+   8.3
+  ],
+  "cine-a": [
+   "cine-a.9e171588.mp3",
+   7.2
+  ],
+  "galleria-p": [
+   "galleria-p.bb10fb78.mp3",
+   80.4
+  ],
+  "galleria-m": [
+   "galleria-m.558a35d6.mp3",
+   33.0
+  ],
+  "galleria-q": [
+   "galleria-q.2ad33224.mp3",
+   9.3
+  ],
+  "galleria-a": [
+   "galleria-a.34d45a0e.mp3",
+   7.2
+  ],
+  "paulina-p": [
+   "paulina-p.71d41099.mp3",
+   83.5
+  ],
+  "paulina-m": [
+   "paulina-m.1c4f8cd7.mp3",
+   35.2
+  ],
+  "paulina-q": [
+   "paulina-q.3efd6201.mp3",
+   9.2
+  ],
+  "paulina-a": [
+   "paulina-a.1441de86.mp3",
+   6.9
+  ],
+  "david-p": [
+   "david-p.bb6ed4dc.mp3",
+   84.2
+  ],
+  "david-m": [
+   "david-m.6a567786.mp3",
+   32.0
+  ],
+  "david-q": [
+   "david-q.28302c42.mp3",
+   9.4
+  ],
+  "david-a": [
+   "david-a.fe61fd03.mp3",
+   7.8
+  ],
+  "apolo-p": [
+   "apolo-p.112ec6a7.mp3",
+   90.0
+  ],
+  "apolo-m": [
+   "apolo-m.215143e5.mp3",
+   37.7
+  ],
+  "apolo-q": [
+   "apolo-q.cf369506.mp3",
+   7.2
+  ],
+  "apolo-a": [
+   "apolo-a.6237be33.mp3",
+   5.1
+  ],
+  "proserpina-p": [
+   "proserpina-p.a4bdc5fe.mp3",
+   77.4
+  ],
+  "proserpina-m": [
+   "proserpina-m.f1179eaf.mp3",
+   34.6
+  ],
+  "proserpina-q": [
+   "proserpina-q.e845540e.mp3",
+   6.3
+  ],
+  "proserpina-a": [
+   "proserpina-a.2d3a1d29.mp3",
+   5.1
+  ],
+  "caravaggio-p": [
+   "caravaggio-p.3afd743c.mp3",
+   87.7
+  ],
+  "caravaggio-m": [
+   "caravaggio-m.171bc379.mp3",
+   31.5
+  ],
+  "caravaggio-q": [
+   "caravaggio-q.f21f4af9.mp3",
+   8.5
+  ],
+  "caravaggio-a": [
+   "caravaggio-a.71abae39.mp3",
+   8.9
+  ],
+  "pinacoteca-p": [
+   "pinacoteca-p.295af29c.mp3",
+   87.6
+  ],
+  "pinacoteca-m": [
+   "pinacoteca-m.f1325178.mp3",
+   29.0
+  ],
+  "pinacoteca-q": [
+   "pinacoteca-q.1afcdab2.mp3",
+   7.2
+  ],
+  "pinacoteca-a": [
+   "pinacoteca-a.c6a26fc8.mp3",
+   7.4
+  ]
+ },
+ "rutas": [
+  {
+   "id": "foro",
+   "nombre": "Coliseo y Foro",
+   "intro": "intro",
+   "texto": "¡Hola, familia! Bienvenidos a Roma. Voy a ser vuestro guía. Caminad a vuestro aire y dejad esta pantalla abierta: cuando lleguéis a un sitio interesante, os aviso y empiezo a contaros su historia yo solo. Si queréis, me paráis, me saltáis o me pedís más. Y al final de cada historia hay un reto, a ver quién acierta. Hoy, el Coliseo y el Foro Romano. ¡Vamos allá!",
+   "paradas": [
+    {
+     "id": "coliseo",
+     "zona": "Coliseo",
+     "t": "El Coliseo por fuera",
+     "lat": 41.89026,
+     "lon": 12.49237,
+     "r": 150,
+     "p": "El Coliseo. Mirad primero hacia arriba, sin prisa. Tenéis delante casi cincuenta metros de altura, como un edificio de unos quince pisos, inaugurado en el año 80. Y su verdadero nombre no es Coliseo, sino Anfiteatro Flavio, por la familia de emperadores que lo levantó.\nLa historia empieza con una venganza elegante. Aquí el emperador Nerón se había hecho un lago privado, dentro de un palacio descomunal. Cuando Nerón cayó, Vespasiano vació el lago y construyó encima un lugar de diversión para todo el pueblo. El mensaje era clarísimo: lo que un tirano se quedó, yo os lo devuelvo.\nFijaos ahora en los arcos de la planta baja. Había ochenta entradas, y casi todas llevaban un número tallado encima. Todavía se leen algunos, en números romanos, en la parte mejor conservada. Tu entrada tenía escrito el arco, el sector y la fila. Vamos, como en un estadio de fútbol. Gracias a eso, decenas de miles de personas podían entrar y salir con bastante orden.\n¿Y todos esos agujeros en la piedra? No son balazos. Los bloques iban unidos con grapas de hierro, y en la Edad Media, cuando el metal valía mucho, la gente picó la piedra para robarlas.",
+     "m": "Mirad las columnas de cada piso: son distintas. Abajo, las más sencillas, de estilo toscano. En el segundo, jónicas, con dos rizos en lo alto. En el tercero, corintias, con hojas. Ese orden se copió durante siglos en palacios de toda Europa.\nY una curiosidad sobre el dinero. Una inscripción que los investigadores han reconstruido a partir de los agujeros de sus letras sugiere que la obra se pagó con el botín de guerra, muy probablemente el de Jerusalén. Dentro de un rato, en el Arco de Tito, veréis ese botín esculpido en la piedra.",
+     "q": "¿Cuánto pagaba un romano corriente por entrar?",
+     "o": [
+      "El sueldo de un día",
+      "Nada, era gratis",
+      "Una moneda de plata"
+     ],
+     "c": 1,
+     "a": "Nada. Era gratis. El espectáculo lo pagaba el emperador, que así se ganaba el cariño del pueblo. El poeta Juvenal lo resumió en dos palabras: pan y circo.",
+     "tras": null
+    },
+    {
+     "id": "gradas",
+     "zona": "Coliseo",
+     "t": "Dentro: las gradas",
+     "lat": 41.89026,
+     "lon": 12.49237,
+     "r": 70,
+     "p": "Ya estáis dentro. Buscad un sitio con buena vista e imaginad esto lleno: unas cincuenta mil personas, quizá más, gritando a la vez.\nAquí te sentabas según quién eras. Abajo, en primera fila, los senadores, con asientos de mármol. Detrás, los caballeros, la gente de dinero. Más arriba, los ciudadanos corrientes. Y en lo más alto, de pie o en bancos de madera, los más pobres, los esclavos y la mayoría de las mujeres. Con una excepción: las sacerdotisas vestales, que tenían sitio de honor abajo.\nAhora mirad al cielo. Todo esto se podía cubrir con un toldo gigantesco, el velario, para dar sombra. Era tan difícil de manejar que lo hacían marineros de la flota, acostumbrados a velas y cuerdas.\nUn día de espectáculo duraba de la mañana a la tarde. Por la mañana, animales y cacerías. A mediodía, ejecuciones, el momento más cruel. Y por la tarde, lo que todos esperaban: los gladiadores. Mientras tanto se comía, se apostaba y se ligaba. En los desagües, los arqueólogos han encontrado restos de higos, uvas, melones, aceitunas y nueces. Sí, los romanos también dejaban la grada hecha un asco.",
+     "m": "La inauguración duró cien días. Según los autores antiguos murieron miles de animales; nos hablan de cinco mil en un solo día, o de nueve mil en total. Seguramente exageraban, pero la escala era brutal.\nTambién cuentan que se inundó la arena para representar batallas navales. Los historiadores lo discuten todavía. Si ocurrió, tuvo que ser al principio, antes de que se construyera el laberinto subterráneo que veis ahí abajo.",
+     "q": "¿Cómo se llamaban los pasillos por los que el público salía de las gradas?",
+     "o": [
+      "Vomitorios",
+      "Catacumbas",
+      "Termas"
+     ],
+     "c": 0,
+     "a": "Vomitorios. Y no, no tenían nada que ver con vomitar la comida. Se llamaban así porque parecía que el edificio escupía a la gente hacia fuera.",
+     "tras": "coliseo"
+    },
+    {
+     "id": "arena",
+     "zona": "Coliseo",
+     "t": "La arena y el laberinto subterráneo",
+     "lat": 41.89026,
+     "lon": 12.49237,
+     "r": 70,
+     "p": "Mirad hacia el centro. Esas paredes que parecen un laberinto no se veían. Estaban tapadas por un suelo de madera cubierto de arena. De hecho, la palabra arena viene justo de ahí: en latín, harena es la arena del suelo, que servía para no resbalar y para absorber la sangre.\nLo de abajo se llama hipogeo, y era la sala de máquinas del espectáculo. Imaginadlo: oscuridad, antorchas, un calor tremendo, olor a fieras y cientos de personas esperando una señal. Había decenas de montacargas movidos a mano, con cuerdas y contrapesos. De pronto se abría una trampilla y, en medio de la arena, aparecía un león como por arte de magia. Para el público de arriba era puro efecto especial.\nTambién subían decorados enteros: árboles, rocas, colinas. Un bosque podía brotar del suelo en unos instantes.\nDesde aquí salía además un túnel hacia la escuela de gladiadores, el Ludus Magnus, que está justo al lado. Los luchadores podían llegar a la arena sin pisar la calle. Pensad en ese paseo: a oscuras, oyendo el rugido de cincuenta mil personas sobre vuestras cabezas.",
+     "m": "Traer los animales era una hazaña. Leones y leopardos del norte de África, osos de Europa, rinocerontes, elefantes. Había que capturarlos vivos, cruzar el mar y mantenerlos con vida hasta el gran día.\nConservamos cartas de un político que le insistía una y otra vez a Cicerón, entonces gobernador en la actual Turquía, para que le mandara panteras. Cicerón le contestó con mucha guasa que había escasez, y que las pocas que quedaban se quejaban de ser las únicas perseguidas en su provincia.",
+     "q": "¿Qué truco hacía aparecer a los animales de golpe?",
+     "o": [
+      "Un puente levadizo",
+      "Montacargas y trampillas",
+      "Un pasillo secreto en las gradas"
+     ],
+     "c": 1,
+     "a": "Montacargas y trampillas. En unas obras modernas se reconstruyó uno de esos ascensores, de madera, y funciona. Hacía falta un buen grupo de hombres empujando a la vez para moverlo.",
+     "tras": "gradas"
+    },
+    {
+     "id": "gladiadores",
+     "zona": "Coliseo",
+     "t": "Gladiadores: verdad y mentira",
+     "lat": 41.89026,
+     "lon": 12.49237,
+     "r": 70,
+     "p": "Vamos a desmontar unas cuantas películas. Primera: que los gladiadores morían siempre. No. Entrenar a uno costaba años y una fortuna, así que su dueño no quería perderlo. Muchos combates acababan con un rendido que se marchaba vivo. Aun así, el riesgo era enorme, y pocos llegaban a viejos.\nSegunda: el pulgar hacia abajo. Sabemos que el público hacía un gesto con el pulgar, pero no sabemos con seguridad cuál era. La imagen que tenemos en la cabeza se la debemos en gran parte a un cuadro francés del siglo diecinueve.\nTercera: ave, César, los que van a morir te saludan. Esa frase está documentada una sola vez, y no fue aquí ni la dijeron gladiadores en el Coliseo. La dijeron unos condenados, antes de una batalla naval en un lago, delante del emperador Claudio.\nLo que sí es verdad es que eran estrellas. Muchos eran esclavos o prisioneros, pero algunos hombres libres se apuntaban por fama y dinero. En Pompeya hay pintadas que llaman a uno el suspiro de las chicas.\nY cada tipo tenía su estilo. El reciario peleaba con red y tridente, como un pescador, contra el secutor, con un casco liso y redondo para que la red no se enganchara. Era piedra, papel o tijera, pero en serio.",
+     "m": "El emperador Cómodo, el malo de la película Gladiator, bajaba de verdad a la arena. Se creía Hércules. El senador Dion Casio estaba en la grada y lo contó: un día Cómodo cortó la cabeza a un avestruz, se acercó a los senadores con ella en la mano y les sonrió, como diciendo que podían ser los siguientes.\nA Dion Casio le entró la risa, y reírse era mortal. Así que arrancó unas hojas de laurel de su corona y se puso a masticarlas para disimular. No murió Cómodo en la arena, por cierto: lo estranguló en el baño un luchador.",
+     "q": "¿Qué comían sobre todo los gladiadores?",
+     "o": [
+      "Carne asada",
+      "Pescado crudo",
+      "Cebada y legumbres"
+     ],
+     "c": 2,
+     "a": "Cebada y legumbres. Los llamaban los comedores de cebada. El estudio de sus huesos, en un cementerio de gladiadores de Éfeso, en Turquía, confirma una dieta casi vegetariana.",
+     "tras": "arena"
+    },
+    {
+     "id": "despues",
+     "zona": "Coliseo",
+     "t": "Lo que pasó después",
+     "lat": 41.89026,
+     "lon": 12.49237,
+     "r": 70,
+     "p": "¿Por qué le falta medio lado al Coliseo? La culpa es de los terremotos y de los vecinos. Los últimos combates de gladiadores se celebraron en el siglo quinto, y las cacerías de animales aguantaron hasta el sexto. Después, el edificio se quedó sin trabajo.\nPero no se quedó vacío. En la Edad Media hubo aquí casas, talleres, huertos y hasta una fortaleza de una familia noble. Era casi un barrio. En 1349, un gran terremoto derrumbó buena parte del lado sur, que se apoyaba en un terreno más blando. Y toda esa montaña de piedra caída se convirtió en una cantera. Con ella se construyeron palacios e iglesias, y parte acabó en las obras de la basílica de San Pedro. Cuando paseéis por Roma, estaréis viendo trozos del Coliseo sin saberlo.\nLo que lo salvó fue la religión. En el siglo dieciocho, el papa Benedicto catorce lo consagró en recuerdo de los mártires cristianos. Hoy los historiadores dudan de cuántos murieron precisamente aquí, pero aquella decisión frenó el saqueo.\nHoy lo visitan millones de personas al año. Un sitio pensado para ver morir se ilumina a veces de forma especial cuando en algún lugar del mundo se suspende una ejecución o se abole la pena de muerte. No es mal final.",
+     "m": "Durante siglos esto fue también un jardín salvaje. En 1855, el botánico inglés Richard Deakin publicó un libro con las plantas que crecían entre estas ruinas: contó cuatrocientas veinte especies. Algunas eran muy raras en Europa, y hay una teoría preciosa: que sus semillas llegaron enganchadas en el pelo o en la comida de las fieras traídas de África.\nPoco después, los arqueólogos limpiaron el monumento y el jardín desapareció.",
+     "q": "¿Qué causó el gran derrumbe del lado sur?",
+     "o": [
+      "Un terremoto",
+      "Una bomba",
+      "Un incendio de Nerón"
+     ],
+     "c": 0,
+     "a": "Un terremoto, el de 1349. El lado norte aguantó mejor porque sus cimientos están sobre un terreno más firme.",
+     "tras": "gladiadores"
+    },
+    {
+     "id": "constantino",
+     "zona": "Coliseo",
+     "t": "Arco de Constantino",
+     "lat": 41.88976,
+     "lon": 12.49067,
+     "r": 40,
+     "p": "El Arco de Constantino. Es el mayor arco de triunfo romano que se conserva, y es también un collage. Celebra una batalla del año 312, la del puente Milvio, en la que Constantino derrotó a su rival Majencio y se quedó con Roma.\nSe cuenta que antes de esa batalla Constantino tuvo un sueño o una visión con un símbolo cristiano. Ganó, y poco después permitió practicar el cristianismo. Pocas batallas han cambiado tanto la historia.\nPero buscad una cruz en el arco. No la hay. La inscripción dice que venció por inspiración de la divinidad, así, sin decir cuál. Muy diplomático: que cada uno lea lo que quiera.\nY ahora el truco. Muchas esculturas son recicladas. Las cogieron de monumentos de tres emperadores anteriores: Trajano, Adriano y Marco Aurelio. En varias, incluso retocaron la cara para que pareciera la de Constantino. Comparad los medallones redondos, elegantes y con movimiento, con la franja estrecha que hay justo debajo, llena de figuritas cabezonas y rígidas. Entre unos y otra pasaron casi dos siglos. Es como ver dos épocas en la misma pared.\nDos de esos emperadores, Trajano y Adriano, tienen sus raíces en Itálica, al lado de Sevilla. Así que aquí también hay algo de casa.",
+     "m": "En septiembre de 1960 terminó justo aquí la maratón de los Juegos Olímpicos de Roma. Era de noche y había soldados con antorchas iluminando la vía Apia. Ganó un etíope casi desconocido, Abebe Bikila, y corrió los cuarenta y dos kilómetros descalzo.\nFue el primer africano negro en ganar un oro olímpico. Y lo hizo en la capital del país que había invadido Etiopía veinticinco años antes. Cuatro años después, en Tokio, volvió a ganar. Esa vez, con zapatillas.",
+     "q": "¿Qué tiene de raro la decoración de este arco?",
+     "o": [
+      "Está pintada con oro",
+      "Mucha es reciclada de otros monumentos",
+      "No tiene ninguna figura"
+     ],
+     "c": 1,
+     "a": "Mucha es reciclada. Los expertos llaman a eso expolio. Quizá fue por falta de tiempo, o quizá para que Constantino pareciera heredero de los buenos emperadores.",
+     "tras": null
+    },
+    {
+     "id": "coloso",
+     "zona": "Coliseo",
+     "t": "El Coloso de Nerón",
+     "lat": 41.89087,
+     "lon": 12.49099,
+     "r": 28,
+     "p": "Aquí falta algo enorme. En este punto, entre el Coliseo y el templo, estuvo una de las estatuas más grandes del mundo antiguo: el Coloso de Nerón. Unos treinta metros de bronce. Hoy solo queda marcada la base en el suelo.\nNerón la encargó para la entrada de su palacio, la Domus Aurea, la Casa de Oro, que se construyó tras el gran incendio del año 64. Tenía viñedos, bosques, un lago donde ahora está el Coliseo y un comedor del que decían que giraba. Cuando se mudó, según Suetonio, soltó: por fin puedo vivir como un ser humano.\nLe duró poco. En el 68 el Senado lo declaró enemigo público y se quitó la vida. Pero nadie quería tirar una estatua tan cara, así que hicieron algo muy romano: la reciclaron. La convirtieron en el dios Sol.\nUnos sesenta años después, Adriano necesitó el sitio para un templo, y la movió de pie, con la ayuda, según se cuenta, de veinticuatro elefantes. Luego Cómodo le cambió la cabeza por la suya. Y cuando murió, se la volvieron a cambiar.\nLo más probable es que el Coliseo se llame así por esta estatua: el edificio que está junto al Coloso.",
+     "m": "¿Tocó Nerón la lira mientras ardía Roma? Seguramente no. El historiador Tácito dice que cuando empezó el fuego estaba en Anzio, a unos cincuenta kilómetros, y que volvió y organizó refugios y comida. Pero también recoge el rumor de que se puso a cantar sobre la caída de Troya. Y claro, el rumor era mucho mejor historia.\nCon el violín, desde luego, no fue: faltaban unos mil quinientos años para que se inventara.",
+     "q": "¿Cuántos elefantes movieron la estatua, según la tradición?",
+     "o": [
+      "Dos",
+      "Veinticuatro",
+      "Cien"
+     ],
+     "c": 1,
+     "a": "Veinticuatro. Y la trasladaron de pie, sin tumbarla. Una mudanza de las que no se olvidan.",
+     "tras": null
+    },
+    {
+     "id": "venus",
+     "zona": "Foro Romano",
+     "t": "Templo de Venus y Roma",
+     "lat": 41.89083,
+     "lon": 12.48964,
+     "r": 42,
+     "p": "El Templo de Venus y Roma. Fue el templo más grande de la antigua Roma, y lo diseñó un emperador en persona: Adriano, un apasionado de la arquitectura.\nSu idea era muy ingeniosa. En vez de un templo, dos, pegados espalda con espalda. Uno para la diosa Roma, mirando al Foro. El otro para Venus, mirando al Coliseo. ¿Por qué ellas dos? Venus es la diosa del amor, y amor, en latín, se escribe igual que en español. Ahora leed amor al revés. Roma. Un juego de palabras del tamaño de un edificio.\nHay una historia con muy mala idea. Adriano envió los planos al mejor arquitecto de la época, Apolodoro de Damasco. Y Apolodoro, que no tenía pelos en la lengua, le contestó que las estatuas sentadas de las diosas eran demasiado grandes para la sala: si quieren levantarse y salir, no podrán. Según Dion Casio, al emperador le dolió tanto, porque además ya no tenía arreglo, que lo mandó matar. Muchos historiadores creen que es un chisme, pero el consejo queda: cuidado con cómo criticas el proyecto del jefe.\nLo que veis, con ese techo curvo decorado con rombos, es una reconstrucción posterior, de Majencio, tras un incendio.",
+     "m": "Todo el conjunto se alza sobre una plataforma enorme, que cubrió la entrada del palacio de Nerón. Medía unos ciento cuarenta y cinco metros de largo, bastante más que un campo de fútbol.\nLas parejas romanas hacían sacrificios aquí, ante Venus y Roma. Y cuando el tejado aún brillaba, en el siglo séptimo, un papa se llevó sus tejas de bronce para cubrir la antigua basílica de San Pedro. En Roma nada se tira: se cambia de sitio.",
+     "q": "¿Qué palabra sale al leer ROMA al revés?",
+     "o": [
+      "AMOR",
+      "MORA",
+      "RAMO"
+     ],
+     "c": 0,
+     "a": "Amor. Y por eso Venus, la diosa del amor, comparte templo con la diosa Roma.",
+     "tras": null
+    },
+    {
+     "id": "tito",
+     "zona": "Foro Romano",
+     "t": "Arco de Tito",
+     "lat": 41.89067,
+     "lon": 12.48858,
+     "r": 32,
+     "p": "El Arco de Tito. Es pequeño comparado con el de Constantino, pero cuenta una de las historias más tristes de la antigüedad. Poneos justo debajo y mirad las paredes interiores.\nEn una veis soldados que desfilan cargando un candelabro de siete brazos. Es la menorá, el candelabro sagrado del Templo de Jerusalén. En el año 70, Tito, el hijo del emperador, conquistó la ciudad y el Templo fue destruido. Esta es la imagen del botín entrando en Roma en procesión. ¿Os acordáis del dinero para construir el Coliseo? Muy probablemente salió de aquí.\nEn la pared de enfrente está Tito en su carro, y una figura con alas, la Victoria, lo corona. Y si miráis al techo, en el centro, lo veis subiendo al cielo montado en un águila. Eso nos dice que el arco se terminó cuando ya había muerto y lo habían declarado dios. Reinó solo dos años. En ellos le tocó la erupción del Vesubio que enterró Pompeya, un gran incendio y una epidemia.\nDurante siglos, muchos judíos de Roma se negaron a pasar por debajo. En 1947, cuando la ONU aprobó crear un Estado judío, la comunidad lo celebró aquí. Y esta menorá es la que inspiró el escudo de Israel.",
+     "m": "¿Dónde está hoy el candelabro? Nadie lo sabe. Se guardó en Roma, en el Templo de la Paz. Un historiador antiguo dice que los vándalos se llevaron tesoros de Jerusalén a Cartago en el año 455, y que después pasaron a Constantinopla. Ahí se pierde la pista.\nPor cierto, este relieve estuvo pintado de colores. En 2012 los investigadores encontraron restos del pigmento de la menorá: era amarillo, como el oro. Hay que imaginarse Roma mucho menos blanca de lo que la vemos hoy.",
+     "q": "¿Cuántos brazos tiene el candelabro del relieve?",
+     "o": [
+      "Cinco",
+      "Siete",
+      "Nueve"
+     ],
+     "c": 1,
+     "a": "Siete. El de nueve brazos es otro, el que se enciende en la fiesta judía de Janucá.",
+     "tras": null
+    },
+    {
+     "id": "majencio",
+     "zona": "Foro Romano",
+     "t": "Basílica de Majencio",
+     "lat": 41.89182,
+     "lon": 12.48833,
+     "r": 42,
+     "p": "La Basílica de Majencio. Esos tres arcos gigantes son solo un lado del edificio, el pasillo lateral. La nave central era todavía más alta: unos treinta y cinco metros. Aquí cabría un edificio de diez pisos.\nOlvidad la palabra iglesia. Para los romanos, una basílica era un gran salón público, para juicios, negocios y reuniones. Un poco juzgado, un poco banco y un poco centro comercial en día de lluvia. Cuando los cristianos necesitaron espacios amplios, copiaron la forma. Por eso hoy asociamos la palabra a las iglesias.\nLa empezó Majencio, en el 308. ¿Y quién la terminó? Constantino, el que lo derrotó en la batalla del puente. Acabó el edificio, cambió cosas y puso dentro una estatua suya sentada, de unos doce metros. Los restos están muy cerca, en los Museos Capitolinos: una cabeza de más de dos metros y un pie más alto que muchos niños.\n¿El secreto para que esto se aguante? El hormigón romano. Con ceniza volcánica y cal conseguían una mezcla resistentísima. Fijaos en los huecos con forma geométrica del techo: decoran, pero también quitan peso. Los arquitectos del Renacimiento venían aquí a estudiar cómo se hacía.",
+     "m": "De las ocho columnas de mármol que decoraban la nave, solo queda una, y no está aquí. En 1614 un papa la puso delante de la basílica de Santa María la Mayor. Con la base mide unos cuarenta metros en total, y ahí sigue, con una Virgen encima.\nY otra de los Juegos Olímpicos de 1960: las competiciones de lucha se celebraron aquí mismo, bajo estas bóvedas. Difícil encontrar un gimnasio mejor.",
+     "q": "¿Para qué servía una basílica en la Roma antigua?",
+     "o": [
+      "Para rezar",
+      "Para juicios y negocios",
+      "Para guardar caballos"
+     ],
+     "c": 1,
+     "a": "Para juicios y negocios. Las iglesias copiaron la forma del edificio más tarde.",
+     "tras": null
+    },
+    {
+     "id": "romulo",
+     "zona": "Foro Romano",
+     "t": "El llamado Templo de Rómulo",
+     "lat": 41.89186,
+     "lon": 12.48719,
+     "r": 24,
+     "p": "Mirad esa puerta verde, entre dos columnas de color rojizo. Es de bronce y tiene unos mil setecientos años. No está en un museo: sigue en su sitio, en su marco original.\nA este edificio redondo lo llaman Templo de Rómulo, y engaña. No es el Rómulo de la loba, el fundador de la ciudad. Según una teoría, es otro Rómulo: el hijo pequeño del emperador Majencio, que murió en el año 309, siendo casi un niño, y al que su padre hizo dios. Pero no es seguro. Otros creen que era un templo dedicado a Júpiter.\n¿Y por qué se ha conservado tan bien? Por lo mismo que casi todo lo que veréis entero en Roma: porque se convirtió en iglesia. En el siglo sexto se unió a la de los santos Cosme y Damián, dos médicos que curaban sin cobrar. Es curioso, porque por esta zona, siglos antes, se reunían médicos famosos. Quizá por aquí pasó Galeno, el médico más célebre del imperio.\nMuy cerca hubo también un almacén de pimienta y especias de Oriente. La pimienta cruzaba el océano desde la India para acabar aquí. Hace dos mil años ya había comercio global.",
+     "m": "Fijaos en el suelo por el que camináis, esas piedras negras y grandes. Es la Vía Sacra, la calle más importante de Roma. Por aquí pasaban los desfiles triunfales: el general vencedor en su carro, con la cara pintada de rojo, los tesoros, los prisioneros.\nCuentan que un esclavo iba detrás de él, sosteniendo la corona y susurrándole: mira hacia atrás, recuerda que eres un hombre. Un antídoto contra que se te suba el éxito a la cabeza.",
+     "q": "¿Qué se vendía muy cerca de aquí?",
+     "o": [
+      "Pimienta y especias",
+      "Chocolate",
+      "Tomates"
+     ],
+     "c": 0,
+     "a": "Pimienta y especias. El chocolate y los tomates no podían ser: vienen de América, y faltaban más de mil años para que llegaran. Sí, los romanos vivieron sin salsa de tomate.",
+     "tras": null
+    },
+    {
+     "id": "faustina",
+     "zona": "Foro Romano",
+     "t": "Templo de Antonino y Faustina",
+     "lat": 41.8921,
+     "lon": 12.48666,
+     "r": 24,
+     "p": "Este edificio parece un error: una iglesia barroca metida dentro de un templo romano. Y es exactamente eso.\nEl templo es una historia de amor. En el año 140 murió Faustina, la mujer del emperador Antonino Pío. Él la hizo diosa y le levantó este templo. Dicen que escribió que preferiría vivir con ella en una isla desierta antes que sin ella en el palacio. Cuando él murió, veinte años después, añadieron su nombre arriba. Podéis leerlo en la fachada: en la línea de arriba, Antonino; en la de debajo, Faustina.\nAhora buscad la puerta de la iglesia. ¿Veis que está flotando, a varios metros de altura? No es que la gente volara. Es que cuando se hizo, el suelo estaba ahí arriba. Durante siglos, tierra, escombros y barro fueron enterrando el Foro. Todo lo que hoy pisáis estuvo bajo tierra. Al excavar, el suelo bajó y la puerta se quedó colgada.\nY mirad la parte alta de las columnas. Hay unas marcas inclinadas. La tradición dice que son de las cuerdas con las que intentaron derribarlas para aprovechar el mármol. No pudieron. Cada columna es de una sola pieza y mide unos diecisiete metros.",
+     "m": "Al lado del templo, a la derecha según lo miráis, hay un rinconcito de césped. Ahí apareció, hacia 1902, un cementerio muchísimo más antiguo que el Foro: tumbas de hace casi tres mil años, de cuando Roma eran unas cabañas en las colinas y esto un valle pantanoso.\nLo descubrió Giacomo Boni, un arqueólogo tan enamorado de este lugar que está enterrado aquí arriba, en el Palatino.",
+     "q": "¿Por qué está la puerta de la iglesia tan alta?",
+     "o": [
+      "Para defenderse",
+      "Antes el suelo estaba a esa altura",
+      "Tenía una escalera de oro"
+     ],
+     "c": 1,
+     "a": "El suelo estaba a esa altura. El Foro quedó enterrado bajo metros de tierra, y durante siglos aquí pastaron vacas.",
+     "tras": null
+    },
+    {
+     "id": "vestales",
+     "zona": "Foro Romano",
+     "t": "Las vestales",
+     "lat": 41.8915,
+     "lon": 12.48645,
+     "r": 38,
+     "p": "Aquí vivían seis de las mujeres más poderosas de Roma: las vestales. Su casa era ese patio alargado con estanques y estatuas. Y al lado, el pequeño templo redondo del que quedan unas columnas blancas, donde ardía el fuego sagrado de la ciudad.\nSu trabajo era que ese fuego no se apagara nunca. Los romanos creían que, si se apagaba, Roma corría peligro. Las elegían de niñas, con entre seis y diez años, y servían treinta: diez para aprender, diez para ejercer y diez para enseñar. Después podían irse y casarse, aunque muchas se quedaban.\nA cambio tenían privilegios impensables para otras mujeres. Manejaban su propio dinero, tenían asientos de honor, y guardaban documentos importantes, como el testamento de Julio César. Y si un condenado a muerte se cruzaba con una de ellas por casualidad, quedaba perdonado.\nPero el precio era terrible. Si dejaban apagar el fuego, las azotaban. Y si rompían el voto de castidad, las enterraban vivas, en una pequeña cámara con una lámpara y un poco de comida. Así nadie podía decir que la habían matado directamente.\nEl fuego ardió unos mil años. Se apagó a finales del siglo cuarto, con el emperador Teodosio, nacido en Hispania.",
+     "m": "Entre las estatuas del patio hay un misterio: un pedestal al que le borraron el nombre a propósito. Solo se distingue la primera letra, una C. Es del año 364.\nEl texto alababa las virtudes de esa vestal, y alguien decidió eliminarla. Una teoría es que se hizo cristiana, y sus compañeras lo vieron como una traición. No lo sabemos seguro. Pero mil seiscientos años después, seguimos preguntándonos por ella, así que lo de borrarla no les salió muy bien.",
+     "q": "¿Cuántos años servía una vestal?",
+     "o": [
+      "Diez",
+      "Treinta",
+      "Toda la vida"
+     ],
+     "c": 1,
+     "a": "Treinta. Entraban de niñas y podían salir cerca de los cuarenta, ricas y libres.",
+     "tras": null
+    },
+    {
+     "id": "cesar",
+     "zona": "Foro Romano",
+     "t": "Donde ardió Julio César",
+     "lat": 41.89205,
+     "lon": 12.486,
+     "r": 24,
+     "p": "Buscad un tejadillo moderno, bajo, que protege un montón de tierra y piedra. No parece gran cosa, pero aquí quemaron el cuerpo de Julio César.\nMarzo del 44 antes de Cristo. A César lo acaban de asesinar de veintitrés puñaladas. No fue aquí, por cierto: fue en una sala junto al teatro de Pompeyo, en la plaza que hoy se llama Largo Argentina, famosa por sus gatos.\nTraen el cadáver al Foro. Marco Antonio habla a la multitud, enseña la túnica ensangrentada y se lee el testamento: César ha dejado dinero a cada ciudadano y sus jardines al pueblo. La gente enloquece. En vez de llevar el cuerpo adonde tocaba, hacen una hoguera aquí mismo, con bancos, mesas y lo que encuentran. Los soldados arrojan sus armas y las mujeres sus joyas. Después salen a buscar a los asesinos.\nSu heredero, el futuro emperador Augusto, levantó en este sitio un templo. Era la primera vez que Roma convertía oficialmente en dios a un personaje histórico de su época. Y tenía ventaja: durante los juegos en su honor apareció un cometa, y todos dijeron que era el alma de César.\nAcercaos a mirar. Casi siempre hay flores frescas, notas o monedas. Más de dos mil años después, alguien sigue trayéndole flores.",
+     "m": "Hay un dato que parece de serie policíaca. Suetonio cuenta que un médico, Antistio, examinó el cuerpo y concluyó que, de las veintitrés heridas, solo una era mortal: la segunda, en el pecho. A menudo se cita como una de las primeras autopsias de la historia.\n¿Y la famosa frase, tú también, Bruto? Suetonio dice que quizá no dijo nada, y que según algunos dijo en griego: ¿tú también, hijo? La versión en latín, et tu, Brute, la hizo famosa Shakespeare.",
+     "q": "¿Dónde mataron a Julio César?",
+     "o": [
+      "Aquí, en el Foro",
+      "En una sala junto al teatro de Pompeyo",
+      "En el Coliseo"
+     ],
+     "c": 1,
+     "a": "Junto al teatro de Pompeyo. En el Coliseo era imposible: faltaba más de un siglo para que existiera.",
+     "tras": null
+    },
+    {
+     "id": "castor",
+     "zona": "Foro Romano",
+     "t": "Templo de Cástor y Pólux",
+     "lat": 41.89168,
+     "lon": 12.48563,
+     "r": 24,
+     "p": "Tres columnas juntas, altísimas, que sostienen un trozo de piedra. Es una de las imágenes más famosas del Foro, y lo que queda del Templo de Cástor y Pólux, los gemelos. Sí, los del signo de Géminis.\nLa leyenda es muy cinematográfica. Hacia el año 496 antes de Cristo, los romanos libraban una batalla decisiva cerca de un lago. De repente aparecieron dos jinetes jóvenes y guapísimos sobre caballos blancos, y pelearon a su lado. Esa misma tarde, los vieron aquí, en Roma, dando de beber a los caballos en la fuente que está justo al lado, la de Yuturna. Anunciaron la victoria y se esfumaron. Eran los gemelos divinos, y se les construyó un templo.\nLas columnas que veis son posteriores, de una reconstrucción de tiempos de Augusto. Miden unos catorce metros.\nEl edificio servía para muchas cosas. Se reunió el Senado, se guardaban las pesas y medidas oficiales, y a su base se abrían pequeños locales. En uno de ellos, los arqueólogos encontraron en un desagüe decenas de dientes con caries. Así que la pista apunta a que aquí, bajo el templo, había un dentista. Sin anestesia, claro.",
+     "m": "El emperador Calígula amplió su palacio desde la colina hasta aquí y, según Suetonio, usó este templo como vestíbulo. A veces se colocaba entre las estatuas de los gemelos para que quien entrara lo adorase también a él.\nDe él se dice además que quiso hacer cónsul a su caballo, Incitato. Lo más seguro es que fuese una broma pesada, una forma de decirles a los senadores: hasta mi caballo haría vuestro trabajo.",
+     "q": "¿Qué encontraron en un desagüe de este templo?",
+     "o": [
+      "Monedas de oro",
+      "Dientes",
+      "Una espada"
+     ],
+     "c": 1,
+     "a": "Dientes, y casi todos con caries. Todo apunta a que en uno de los locales trabajaba un sacamuelas.",
+     "tras": null
+    },
+    {
+     "id": "emilia",
+     "zona": "Foro Romano",
+     "t": "Basílica Emilia",
+     "lat": 41.89255,
+     "lon": 12.48605,
+     "r": 26,
+     "p": "Este solar largo, con restos de columnas y suelos de mármol, fue una de las salas más bellas de Roma: la Basílica Emilia. El escritor Plinio la puso entre los edificios más hermosos del mundo. Y hoy casi nadie se para. Vosotros sí.\nAquí mandaba el dinero. En la parte que da a la plaza había una fila de tiendas y despachos de cambistas y banqueros. Aquí se prestaba, se cambiaba moneda, se cerraban tratos y seguro que más de uno se arruinó.\nSi podéis acercaros al suelo de mármol, buscad unas manchitas verdosas, incrustadas. Son monedas. Monedas de bronce que se fundieron con el calor de un incendio y se quedaron pegadas para siempre. La explicación tradicional es estremecedora. En agosto del año 410, los visigodos de Alarico entraron y saquearon Roma. Hacía unos ochocientos años que ningún enemigo extranjero tomaba la ciudad. El edificio ardió, y las monedas quedaron en el suelo.\nEs como una foto del último día.\nY una conexión con nosotros: aquellos visigodos siguieron camino, primero al sur de la Galia y después a Hispania. De sus reyes, los de Toledo, viene esa lista que tanto sufrieron nuestros abuelos en el colegio.",
+     "m": "Alarico no disfrutó mucho del botín. Murió unos meses después, en el sur de Italia. La leyenda dice que sus hombres desviaron un río, el Busento, lo enterraron con su tesoro en el fondo, y devolvieron el agua a su cauce. Después mataron a los que habían cavado para que nadie contara el lugar.\nMucha gente lo ha buscado. Sigue sin aparecer.",
+     "q": "¿Qué son las manchas verdes del suelo?",
+     "o": [
+      "Musgo",
+      "Monedas fundidas",
+      "Pintura"
+     ],
+     "c": 1,
+     "a": "Monedas fundidas. El bronce, con el tiempo, se pone verde, como las estatuas de los parques.",
+     "tras": null
+    },
+    {
+     "id": "curia",
+     "zona": "Foro Romano",
+     "t": "La Curia, el Senado",
+     "lat": 41.89296,
+     "lon": 12.4854,
+     "r": 24,
+     "p": "Ese edificio de ladrillo alto y serio, casi como una caja, es la Curia, la sede del Senado. Desde aquí se discutía el destino de medio mundo.\nNo os dejéis engañar por la fachada desnuda. Estaba cubierta de mármol y de estuco blanco. La empezó Julio César, la terminó Augusto, y lo que veis es la reconstrucción del emperador Diocleciano, de finales del siglo tercero, tras un incendio. Se salvó, ya sabéis por qué: en el siglo séptimo la hicieron iglesia.\nDentro hay un suelo precioso de mármoles de colores y unos escalones anchos a los lados, donde los senadores ponían sus sillas. Cabían unos trescientos. No tenían escaños con botón. Para votar, se levantaban y caminaban hacia el lado de la persona con la que estaban de acuerdo.\nY tenían su propia forma de bloquear una ley. Como había que terminar al ponerse el sol, el que quería fastidiar se ponía a hablar y hablar hasta que se hacía de noche. Catón el Joven era un maestro en eso. Un día, César, harto, lo mandó a la cárcel. Pero tantos senadores se fueron detrás de Catón en protesta, que tuvo que soltarlo.\nLas cuatro letras que veréis por toda Roma, S P Q R, hablan de este lugar: el Senado y el pueblo romano.",
+     "m": "Las puertas de bronce que veis son una copia. Las antiguas se las llevaron en el siglo diecisiete a la basílica de San Juan de Letrán, y allí siguen, en la entrada principal. Si vais, tocadlas con la mirada: por ellas pasaron emperadores.\nAquí dentro hubo también un altar de la Victoria. A finales del siglo cuarto, los senadores paganos pidieron que no lo quitaran, con una frase muy moderna: a un misterio tan grande no se puede llegar por un solo camino. Perdieron.",
+     "q": "¿Cómo votaban los senadores?",
+     "o": [
+      "Levantando la mano",
+      "Caminando hacia un lado de la sala",
+      "Con piedras blancas y negras"
+     ],
+     "c": 1,
+     "a": "Caminando hacia un lado u otro. Literalmente, tomaban partido.",
+     "tras": null
+    },
+    {
+     "id": "julia",
+     "zona": "Foro Romano",
+     "t": "Basílica Julia",
+     "lat": 41.89195,
+     "lon": 12.48478,
+     "r": 28,
+     "p": "Esta gran plataforma con escalones y bases de columnas es la Basílica Julia, que empezó Julio César. Era el gran palacio de justicia.\nLos juicios eran un espectáculo. Podía haber ciento ochenta jueces, repartidos en cuatro tribunales a la vez, en la misma sala, separados solo por cortinas o tabiques. Imaginad el jaleo. Se cuenta que un abogado, Trácalo, tenía tal vozarrón que lo aplaudían también desde los otros tres juicios.\nY había aplausos comprados. Plinio el Joven se quejaba de que algunos abogados pagaban a gente para que los ovacionara. A los que aplaudían a cambio de una comida los llamaban, con guasa, los laudicenos, algo así como los alabacenas.\nAhora, el tesoro escondido. Mirad con atención los escalones y el suelo de mármol. Hay dibujos rayados: círculos, cuadrículas, agujeritos. Son tableros de juego. Mientras esperaban su juicio, o simplemente mataban la tarde, los romanos se sentaban aquí a jugar con fichas, como quien hoy saca el móvil.\nNo hay cartel que os los señale todos. A ver quién de la familia encuentra el primero.",
+     "m": "A los romanos les perdía el juego. Apostar dinero a los dados estaba prohibido casi todo el año, pero nadie hacía mucho caso. El emperador Augusto reconocía sin vergüenza en sus cartas que había perdido miles jugando. Y Claudio escribió un libro sobre los dados, y llevaba un tablero adaptado a su carruaje para que no se le movieran las fichas.\nLa mejor tirada, con cuatro tabas, se llamaba la de Venus. La peor, la del perro.",
+     "q": "¿Qué hay rayado en los escalones?",
+     "o": [
+      "Tableros de juego",
+      "Mapas del tesoro",
+      "Listas de la compra"
+     ],
+     "c": 0,
+     "a": "Tableros de juego. Y si encontráis uno, pensad que alguien estuvo sentado justo ahí, aburrido, hace casi dos mil años.",
+     "tras": null
+    },
+    {
+     "id": "focas",
+     "zona": "Foro Romano",
+     "t": "La plaza del Foro",
+     "lat": 41.8923,
+     "lon": 12.4851,
+     "r": 22,
+     "p": "Estáis en el centro del centro. Esta explanada era la plaza del Foro, el corazón de la ciudad que mandaba sobre medio mundo conocido. Dad una vuelta completa, despacio.\nImaginadlo lleno: vendedores, políticos rodeados de aduladores, cambistas, adivinos, carteristas. El comediógrafo Plauto dejó una guía muy maliciosa de quién paraba en cada esquina: aquí los mentirosos, allí los maridos ricos y derrochones, más allá los cotillas.\nY todo empezó siendo un pantano. Hace más de dos mil seiscientos años, los primeros reyes lo drenaron con un gran canal, la Cloaca Máxima. Parte de esa red todavía lleva agua hoy.\n¿Veis la columna solitaria, alta, con peldaños en la base? Es la Columna de Focas, del año 608. Es el último monumento que se añadió al Foro. Después, silencio. La ciudad pasó de quizá un millón de habitantes a unas decenas de miles. El Foro se fue enterrando y acabó siendo un prado con vacas. Lo llamaban así: Campo Vaccino, el campo de las vacas.\nLas excavaciones en serio no empezaron hasta el siglo diecinueve. Debajo de las vacas estaba Roma.",
+     "m": "Buscad un cuadradito con tres plantas: una higuera, un olivo y una vid. Están replantadas a propósito, porque los escritores antiguos contaban que aquí, en medio de la plaza, crecían esas tres. Eran los tres productos básicos del Mediterráneo: higos, aceite y vino. Igual que en casa.\nMuy cerca hubo también, según la leyenda, un abismo sin fondo. Los dioses pedían lo más valioso de Roma para cerrarlo. Un joven, Marco Curcio, dijo que lo más valioso era el valor de sus soldados, y saltó dentro armado y a caballo. Y se cerró.",
+     "q": "¿Cómo se llamaba el Foro cuando estaba enterrado?",
+     "o": [
+      "El Campo de las Vacas",
+      "El Prado del César",
+      "La Colina Verde"
+     ],
+     "c": 0,
+     "a": "El Campo de las Vacas, Campo Vaccino. Hay pinturas antiguas donde se ven las columnas medio enterradas y el ganado pastando alrededor.",
+     "tras": null
+    },
+    {
+     "id": "rostra",
+     "zona": "Foro Romano",
+     "t": "Los Rostra, la tribuna",
+     "lat": 41.89259,
+     "lon": 12.48464,
+     "r": 16,
+     "p": "Esa plataforma larga de piedra era el escenario de la política romana: los Rostra. Desde ahí se hablaba al pueblo. Sin micrófono.\nEl nombre es curioso. Un rostrum era el espolón de bronce de un barco de guerra, la punta con la que embestía. En el año 338 antes de Cristo, los romanos vencieron a la ciudad de Anzio, arrancaron los espolones de sus barcos y los colgaron en la tribuna como trofeos. Por eso todavía hoy, en inglés, un estrado de orador se llama rostrum.\nAquí pasó una de las escenas más duras de la historia de Roma. Cicerón, el mejor orador de todos, había atacado a Marco Antonio en una serie de discursos feroces. Cuando Antonio llegó al poder, puso su nombre en la lista de enemigos. Lo alcanzaron en diciembre del año 43 antes de Cristo, mientras huía. Trajeron aquí su cabeza y sus manos, las que habían escrito los discursos, y las clavaron en esta tribuna, en el mismo sitio donde la gente lo había aplaudido.\nDion Casio añade que Fulvia, la esposa de Antonio, le atravesó la lengua con sus horquillas del pelo. Puede que sea exagerado, pero nos dice algo: a un hombre lo temían por sus palabras.",
+     "m": "Junto a la tribuna estaba el Miliario de Oro, una columna cubierta de bronce dorado que puso Augusto. Simbolizaba el punto donde se juntaban todas las calzadas del imperio. De ahí la idea de que todos los caminos llevan a Roma.\nY no es solo una frase. Los romanos construyeron más de ochenta mil kilómetros de calzadas principales. Podías salir de Cádiz y llegar hasta aquí casi sin dejar el empedrado.",
+     "q": "¿Qué era un rostrum?",
+     "o": [
+      "Una máscara",
+      "El espolón de un barco",
+      "Un micrófono"
+     ],
+     "c": 1,
+     "a": "El espolón de un barco de guerra. Los de los enemigos vencidos decoraban esta tribuna.",
+     "tras": null
+    },
+    {
+     "id": "severo",
+     "zona": "Foro Romano",
+     "t": "Arco de Septimio Severo",
+     "lat": 41.89283,
+     "lon": 12.48474,
+     "r": 20,
+     "p": "El Arco de Septimio Severo, del año 203. Unos veinte metros de alto, y con un crimen familiar escondido a la vista de todos.\nCelebra las victorias contra los partos, en la zona de los actuales Irak e Irán. Septimio Severo había nacido en Leptis Magna, en la actual Libia. Un africano al frente del imperio.\nTenía dos hijos, Caracalla y Geta, que se odiaban. En el lecho de muerte, cuentan que les aconsejó: llevaos bien, enriqueced a los soldados, y despreciad a los demás. Lo primero duró menos de un año. Se dice que dividieron el palacio y tapiaron las puertas que comunicaban sus lados. En el año 211, Caracalla atrajo a Geta con la excusa de hacer las paces, y sus hombres lo mataron en brazos de su madre.\nY ahora, la prueba. Mirad la inscripción de arriba, en la cuarta línea. El texto original nombraba a Geta. Caracalla mandó borrar su nombre de todos los monumentos del imperio, y taparon el hueco con más títulos para él y su padre. Pero no lo hicieron perfecto: la piedra está más hundida, y se ven agujeros de las letras antiguas que no encajan con las nuevas.\nLo borraron para que lo olvidáramos, y justo por eso estamos hablando de él.",
+     "m": "Los relieves grandes están muy gastados, pero cuentan la guerra como un cómic, de abajo arriba: el ejército sale del campamento, asalta una ciudad con máquinas de guerra, el enemigo se rinde.\nEn la Edad Media el arco estaba medio enterrado, y la gente aprovechó: en uno de los pasos laterales hubo una barbería. Encima se levantó una torre. Imaginaos cortándoos el pelo debajo de un arco de triunfo.",
+     "q": "¿Qué nombre borraron del arco?",
+     "o": [
+      "Geta",
+      "Nerón",
+      "Trajano"
+     ],
+     "c": 0,
+     "a": "Geta, el hermano asesinado. Hoy llamamos a ese castigo damnatio memoriae, la condena de la memoria.",
+     "tras": null
+    },
+    {
+     "id": "saturno",
+     "zona": "Foro Romano",
+     "t": "Templo de Saturno",
+     "lat": 41.8924,
+     "lon": 12.48408,
+     "r": 24,
+     "p": "Ocho columnas de granito, seis delante y dos a los lados. Es el Templo de Saturno, uno de los cultos más antiguos de Roma, y no podíais venir en mejor fecha.\nSaturno era el dios de la agricultura y de una edad de oro en la que todos eran iguales. Cada año, a partir del 17 de diciembre, su fiesta, las Saturnales, paralizaba la ciudad durante varios días. Cerraban las escuelas y los tribunales. Se encendían velas, se hacían regalos y se comía sin medida. Se podía apostar legalmente. Y por unos días, el mundo se daba la vuelta: los amos servían la mesa a los esclavos, o cenaban con ellos, y se elegía por sorteo un rey de la fiesta que daba órdenes absurdas.\n¿Os suena? Luces, regalos y banquetes a finales de diciembre. Hasta el rey elegido al azar recuerda a nuestro haba del roscón. Los historiadores discuten cuánto heredó de verdad la Navidad de estas fiestas, pero el parecido da que pensar.\nEl templo tenía también un uso muy serio: en su interior se guardaba el tesoro del Estado. El oro de Roma. Julio César, en plena guerra civil, se plantó aquí, y a un tribuno que intentó cerrarle el paso lo amenazó de muerte. Se llevó miles de lingotes.",
+     "m": "Mirad la inscripción de arriba. En latín dice que el Senado y el pueblo de Roma reconstruyeron el templo, destruido por un incendio. Es raro: no nombra a ningún emperador. La reconstrucción es ya del siglo cuarto y las piezas son de segunda mano. Fijaos en las columnas: las delanteras son grises y las de los lados, rojizas.\nLa estatua de Saturno tenía los pies atados con lana todo el año. Solo se los soltaban en su fiesta.",
+     "q": "¿Qué se guardaba dentro del templo?",
+     "o": [
+      "El trigo",
+      "El tesoro del Estado",
+      "Los leones"
+     ],
+     "c": 1,
+     "a": "El tesoro del Estado. Un templo era la mejor caja fuerte: robar allí era robarle a un dios.",
+     "tras": null
+    },
+    {
+     "id": "mirador",
+     "zona": "Palatino",
+     "t": "Mirador sobre el Foro",
+     "lat": 41.8906,
+     "lon": 12.4865,
+     "r": 28,
+     "p": "Asomaos. Esta es seguramente la mejor vista del Foro, y desde aquí se entiende todo de golpe.\nMirad hacia el valle. A la izquierda, al fondo, la colina del Capitolio, con el arco de Septimio Severo a sus pies. Delante, el patio de las vestales, justo debajo. A la derecha, los tres arcos enormes de Majencio, y más allá asoma el Coliseo. En unos cientos de metros cabía el poder político, el religioso y el del dinero.\nEstáis sobre un palacio que lleva el nombre del emperador Tiberio, y que sus sucesores ampliaron. Más tarde, en el siglo dieciséis, el cardenal Alejandro Farnesio lo cubrió con unos jardines de lujo, con fuentes, pajareras y plantas exóticas traídas de otros continentes. Fueron de los primeros jardines botánicos privados de Europa. En su honor, una acacia lleva todavía su nombre: Acacia farnesiana, el aromo.\nHaced un momento de silencio y quitad con la imaginación el ruido de los coches. Un emperador salía aquí al atardecer y veía lo mismo, pero en mármol y bronce dorado, con el humo de los sacrificios subiendo desde los templos. Y sabía que casi todo lo que alcanzaba la vista era suyo.",
+     "m": "El emperador Tiberio acabó harto de Roma. Se fue a la isla de Capri y gobernó el imperio por carta durante sus últimos once años. Quizá el primer teletrabajador ilustre de la historia.\nMientras, aquí mandaba el jefe de su guardia, Sejano, que llegó a acumular un poder enorme. Hasta que un día se leyó en el Senado una larga carta de Tiberio. Sejano creía que era para ascenderlo. Al final, la carta ordenaba detenerlo. Murió ese mismo día.",
+     "q": "¿Desde qué isla gobernó Tiberio?",
+     "o": [
+      "Sicilia",
+      "Capri",
+      "Mallorca"
+     ],
+     "c": 1,
+     "a": "Capri. Once años mandando órdenes desde una villa con vistas al mar.",
+     "tras": null
+    },
+    {
+     "id": "palatino",
+     "zona": "Palatino",
+     "t": "Palatino: donde nació Roma",
+     "lat": 41.8885,
+     "lon": 12.4867,
+     "r": 75,
+     "p": "Estáis en el Palatino, la colina donde, según la leyenda, empezó todo. Dos gemelos, Rómulo y Remo, abandonados en el río y amamantados por una loba. De mayores decidieron fundar una ciudad, pero discutieron sobre dónde. Rómulo trazó aquí el límite con un arado. Remo se burló y lo saltó. Y Rómulo lo mató. Era el 21 de abril del 753 antes de Cristo, y Roma celebra todavía ese día su cumpleaños.\nEs una leyenda, claro. Pero en esta misma colina los arqueólogos encontraron huellas de cabañas de la Edad del Hierro, más o menos de esa época. Algo de verdad había.\nCon el tiempo se convirtió en el barrio de los ricos. Aquí nació Augusto, y aquí vivió como emperador, en una casa bastante modesta. Los siguientes no fueron tan discretos. Lo que os rodea es sobre todo el palacio de Domiciano: salones, patios, fuentes, y hasta un jardín con forma de estadio.\nDomiciano vivía con tanto miedo a que lo mataran, que hizo forrar los pórticos con una piedra brillante como un espejo, para ver quién se acercaba por detrás. No le sirvió. Lo apuñalaron en su propia habitación.\nY una última cosa: de Palatium, el nombre de esta colina, viene la palabra palacio. Todos los palacios del mundo se llaman así por este.",
+     "m": "Si os asomáis al lado sur, veréis una enorme pradera alargada: el Circo Máximo. Era la pista de carreras de carros, y dejaba pequeño al Coliseo: cabían quizá ciento cincuenta mil personas, y hay fuentes que hablan de muchas más.\nLa gran estrella fue Cayo Apuleyo Diocles, nacido en Lusitania, en nuestra península. Corrió veinticuatro años, ganó mil cuatrocientas sesenta y dos carreras y casi treinta y seis millones de sestercios. Hay quien ha calculado que sería el deportista mejor pagado de todos los tiempos.",
+     "q": "¿Qué palabra viene del nombre de esta colina?",
+     "o": [
+      "Palabra",
+      "Palacio",
+      "Paloma"
+     ],
+     "c": 1,
+     "a": "Palacio. De Palatium salió palacio, y también palace en inglés y palais en francés.",
+     "tras": null
+    }
+   ]
+  },
+  {
+   "id": "borghese",
+   "nombre": "Villa Borghese",
+   "intro": "intro-borghese",
+   "texto": "¡Hola otra vez, familia! Hoy toca Villa Borghese: el gran parque de Roma, con vistas, un lago, un reloj que funciona con agua y un cardenal con muy pocos escrúpulos. Funciona igual que ayer: caminad a vuestro aire, con la pantalla encendida, y yo os aviso al llegar a cada sitio. Dentro de la Galleria Borghese iréis vosotros marcando el paso, sala por sala. ¡En marcha!",
+   "paradas": [
+    {
+     "id": "popolo",
+     "zona": "Piazza del Popolo y Pincio",
+     "t": "Piazza del Popolo",
+     "lat": 41.91071,
+     "lon": 12.47634,
+     "r": 55,
+     "p": "Piazza del Popolo. Durante siglos, esto fue el vestíbulo de Roma. Quien llegaba del norte, en carro, a caballo o a pie, entraba por esa gran puerta y se encontraba la ciudad de golpe.\nEn 1655 se esperaba a una invitada muy especial: Cristina de Suecia, una reina que había dejado su trono y se había hecho católica. El papa encargó a Bernini que decorara la cara interior de la puerta para recibirla. Quedaos con ese nombre, Bernini, porque hoy va a ser nuestro protagonista.\nEl obelisco del centro es la abuela de todo lo que veis. Se talló en Egipto hace unos tres mil doscientos años, en tiempos de los faraones Seti primero y Ramsés segundo. Augusto lo trajo a Roma y lo puso en el Circo Máximo, donde corrían los carros.\nAhora mirad las dos iglesias de enfrente, las de las cúpulas. Parecen gemelas, ¿verdad? Pues no lo son. Los solares no eran iguales, y el arquitecto hizo trampa: una iglesia es de planta redonda y la otra, ovalada. Desde aquí, el ojo se lo cree.\nEntre ellas sale la Via del Corso, que debe su nombre a las carreras de caballos sin jinete que se corrían en Carnaval.",
+     "m": "Junto a la puerta está la iglesia de Santa María del Popolo, y su origen es de película de miedo. Según la leyenda, aquí estaba enterrado Nerón, y sobre su tumba crecía un nogal enorme lleno de cuervos. La gente creía que eran demonios. En 1099, el papa Pascual segundo mandó talar el árbol, arrasó la tumba y levantó una capilla.\nSi está abierta, entrad. En una capilla a la izquierda del altar hay dos cuadros de Caravaggio, la conversión de san Pablo y la crucifixión de san Pedro. En el primero, fijaos en quién ocupa casi todo el cuadro: el caballo.",
+     "q": "¿Qué tienen de raro las iglesias gemelas?",
+     "o": [
+      "Una no tiene puerta",
+      "No son iguales",
+      "Son de madera"
+     ],
+     "c": 1,
+     "a": "No son iguales. Una tiene la planta redonda y la otra ovalada, pero desde la plaza parecen idénticas.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "pincio",
+     "zona": "Piazza del Popolo y Pincio",
+     "t": "La terraza del Pincio",
+     "lat": 41.91109,
+     "lon": 12.47793,
+     "r": 30,
+     "p": "Asomaos a la barandilla. Estáis en la terraza del Pincio, uno de los grandes balcones de Roma. Abajo tenéis la plaza. Y al fondo, mirando al oeste, esa cúpula enorme es la de San Pedro, en el Vaticano.\nEsta colina fue en la antigüedad un barrio de jardines de familias ricas. De una de ellas, los Pincios, le viene el nombre. Lo que pisáis lo diseñó el arquitecto Giuseppe Valadier a comienzos del siglo diecinueve. Tenía un problema difícil: unir una plaza abajo con un parque arriba, y lo resolvió con rampas, árboles y terrazas, como si la plaza subiera poco a poco la colina.\nDesde entonces, los romanos vienen aquí a pasear, a ligar y a ver ponerse el sol. En el siglo diecinueve era el sitio donde había que dejarse ver, en coche de caballos y con el mejor sombrero.\nUn juego para la familia. Contad cúpulas. La de San Pedro es la fácil. A ver quién encuentra cinco antes que nadie.\nY si volvéis por aquí hacia las cuatro y media de la tarde, en estos días de invierno, veréis el sol cayendo por el lado del Vaticano. No cuesta un euro.",
+     "m": "Detrás de vosotros empieza Villa Borghese: ochenta hectáreas de parque, más de cien campos de fútbol. En 1605, el cardenal Scipione Borghese, sobrino del papa, empezó a transformar un viñedo en el jardín más envidiado de Roma.\nDurante tres siglos fue de la familia. En 1903 pasó al ayuntamiento y se abrió para todos. Es lo mismo que oísteis en el Coliseo: lo que era el capricho de uno acabó siendo de la ciudad. Solo que esta vez no hizo falta derribar a ningún emperador.",
+     "q": "¿Qué había aquí antes del parque del cardenal?",
+     "o": [
+      "Un viñedo",
+      "Un aeropuerto",
+      "Un puerto"
+     ],
+     "c": 0,
+     "a": "Un viñedo. El cardenal Scipione empezó a transformarlo en 1605.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "bustos",
+     "zona": "Piazza del Popolo y Pincio",
+     "t": "Los bustos sin nariz",
+     "lat": 41.9117,
+     "lon": 12.479,
+     "r": 42,
+     "p": "Mirad a los lados de los paseos. Os observan más de doscientas cabezas de piedra: científicos, poetas, pintores y políticos italianos.\nLa idea nació en 1849, durante unos meses de revolución. El papa había huido, y Roma se declaró república. El nuevo gobierno reservó diez mil liras para llenar el Pincio con retratos de italianos ilustres. Se hicieron cincuenta y dos. Pero la república cayó, el papa volvió, y se encontró con un almacén lleno de cabezas incómodas.\n¿Qué hizo? Algunas eran de personajes que se habían enfrentado al poder de los papas. Tirarlas era un desperdicio. Así que se retocaron y se les cambió el nombre. Maquiavelo pasó a ser Arquímedes. El poeta Leopardi se convirtió en Zeuxis, un pintor griego. Como el Constantino de su arco, que reutilizó caras ajenas: en Roma, hasta las identidades se reciclan.\nY luego está lo de las narices. Desde 1863, por lo menos, hay gamberros que se dedican a romperlas. Los restauradores las reponen, y vuelta a empezar.\nReto rápido mientras paseáis: buscad a Galileo. Y buscad a alguien sin nariz. Puede que encontréis antes al segundo.",
+     "m": "Muy cerca hay un obelisco, y es una historia de amor y de luto. El emperador Adriano, aquel del templo de Venus y Roma, quería con locura a un joven llamado Antínoo. En el año 130, Antínoo se ahogó en el Nilo. Nunca se supo si fue accidente, sacrificio u otra cosa.\nAdriano quedó destrozado. Lo declaró dios, fundó una ciudad con su nombre en Egipto y encargó este obelisco en su recuerdo. Los jeroglíficos hablan de él. Durante siglos estuvo tirado y roto en tres trozos, hasta que en 1822 lo levantaron aquí.",
+     "q": "¿Qué les rompen los gamberros a los bustos?",
+     "o": [
+      "Las orejas",
+      "La nariz",
+      "El pedestal"
+     ],
+     "c": 1,
+     "a": "La nariz. Llevan haciéndolo por lo menos desde 1863, así que ya casi es una tradición. Una muy mala.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "reloj",
+     "zona": "Piazza del Popolo y Pincio",
+     "t": "El reloj que funciona con agua",
+     "lat": 41.91175,
+     "lon": 12.48072,
+     "r": 32,
+     "p": "Ese reloj metido en un estanque, entre rocas y plantas, no lleva pilas ni enchufe. Lo mueve el agua.\nLo inventó en 1867 un fraile dominico, el padre Giovanni Battista Embriaco, un apasionado de la mecánica. Lo envió a la Exposición Universal de París, el gran escaparate de inventos de la época. Y en 1873 se instaló aquí.\nAcercaos y mirad por dentro, porque la caja es transparente a propósito. Un chorrito cae en una de dos cubetas con forma de hoja. Cuando se llena, pesa, baja, se vacía, y entonces le toca a la otra. Arriba, abajo, arriba, abajo, como un balancín. Ese vaivén mueve unas varillas, y las varillas, las agujas.\nEl agua también se encarga de la campana. Una cestita se llena poco a poco y, al bajar, hace girar el mecanismo que toca los cuartos.\nA principios de este siglo estaba parado y estropeado. Lo arreglaron gratis los alumnos y profesores de una escuela de relojería de Roma, que rehicieron las piezas que faltaban. Volvió a andar en 2007.\nComparad la hora con la de vuestro móvil. Si no coincide, sed comprensivos: tiene más de ciento cincuenta años y trabaja a remojo.",
+     "m": "Que un fraile hiciera relojes no era tan extraño. En los conventos la hora importaba muchísimo: había que rezar en momentos fijos del día y de la noche. Buena parte de la historia del reloj mecánico en Europa pasa por monasterios y campanarios.\nLos romanos antiguos lo tenían más complicado. Dividían el día en doce horas, pero contando desde que salía el sol hasta que se ponía. Así que una hora de verano era bastante más larga que una hora de invierno. Hoy, 31 de diciembre, tendríais horas de unos cuarenta y seis minutos.",
+     "q": "¿Qué forma tienen las cubetas del reloj?",
+     "o": [
+      "De hoja",
+      "De pez",
+      "De corazón"
+     ],
+     "c": 0,
+     "a": "De hoja. Se llenan por turnos y oscilan como los platillos de una balanza.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "lago",
+     "zona": "El parque",
+     "t": "El lago y el Templo de Esculapio",
+     "lat": 41.9148,
+     "lon": 12.4829,
+     "r": 60,
+     "p": "Qué sitio tan tranquilo. Un lago, unos árboles, y un templo griego asomado al agua. Todo es mentira. Mentira de la buena.\nEl lago es artificial, y el templo nunca fue un templo antiguo. Se construyó a finales del siglo dieciocho, cuando estaba de moda entre los nobles tener en el jardín una ruina romántica o un templete para soñar con el pasado. Lo hizo el arquitecto Antonio Asprucci para el príncipe Borghese. En realidad es sobre todo un decorado para lucir la estatua que hay dentro. Esa sí es antigua, y representa a Esculapio, el dios de la medicina.\nBuscad su bastón, con una serpiente enroscada. Os sonará, porque sigue siendo el símbolo de los médicos en medio mundo. ¿Por qué una serpiente? Porque cambia de piel, y los antiguos veían en eso una forma de curarse y volver a nacer.\nArriba, en la fachada, hay unas letras griegas. Dicen: a Esculapio salvador.\nEl sitio tampoco es casual. El verdadero santuario romano de este dios estaba también rodeado de agua, en la isla Tiberina, en medio del río. Este es su eco de jardín.\nSi hay barcas de alquiler, es un planazo. Y vigilad a las tortugas y a los patos: ellos son los auténticos dueños.",
+     "m": "Cuenta la leyenda que en el año 293 antes de Cristo había una epidemia terrible en Roma. Enviaron un barco a Grecia, al santuario de Esculapio, a pedir ayuda. Y una serpiente sagrada se subió a bordo por su cuenta.\nAl llegar a Roma por el río, se lanzó al agua y nadó hasta la isla Tiberina. Los romanos entendieron que el dios había elegido casa y le construyeron allí un templo. La epidemia terminó. Más de dos mil trescientos años después, en esa isla sigue habiendo un hospital.",
+     "q": "¿Qué animal acompaña al dios de la medicina?",
+     "o": [
+      "Un búho",
+      "Una serpiente",
+      "Un gato"
+     ],
+     "c": 1,
+     "a": "Una serpiente, enroscada en un bastón. Miradlo la próxima vez que paséis por una farmacia o un hospital.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "siena",
+     "zona": "El parque",
+     "t": "Piazza di Siena",
+     "lat": 41.91369,
+     "lon": 12.48706,
+     "r": 55,
+     "p": "Esta gran pista ovalada, rodeada de gradas y pinos, es la Piazza di Siena. Los Borghese venían de la ciudad de Siena, famosa por su carrera de caballos, el Palio. Así que, cuando vivían ya en Roma, un príncipe de la familia quiso un trocito de su tierra en el jardín. Otros se llevan una foto; él se hizo una plaza.\nDesde 1922 aquí se celebra un concurso de saltos de caballos que es de los más elegantes del mundo.\nY en los Juegos Olímpicos de 1960, estas gradas vivieron un momento familiar precioso. En la final de saltos ganó el oro Raimondo D'Inzeo. ¿Y quién quedó segundo? Su hermano mayor, Piero. Los dos italianos, los dos militares, los dos en casa. Imaginad la comida del domingo siguiente.\nLos pinos que veis, altos y con la copa plana como un paraguas, son pinos piñoneros. Para muchos son tan Roma como el Coliseo. El compositor Ottorino Respighi les dedicó una obra, Pinos de Roma, y su primera parte se inspira precisamente en los niños que jugaban en Villa Borghese.\nAsí que ya sabéis. Si alguien quiere echar una carrera alrededor de la pista, tiene permiso histórico.",
+     "m": "Muy cerca hay un teatro redondo de madera que parece sacado del Londres de Shakespeare. Es el Globe Theatre de Roma, levantado en 2003 en solo tres meses, en roble. Lo impulsó el actor Gigi Proietti, queridísimo por los romanos, y hoy lleva su nombre.\nEn septiembre de 2022, al terminar una función de Macbeth para estudiantes, se hundió una escalera. Hubo doce heridos y el teatro se cerró. La gente de teatro, que es muy supersticiosa, dice que Macbeth trae mala suerte, y ni siquiera pronuncia su nombre dentro de una sala. La llaman la obra escocesa.",
+     "q": "¿Quién quedó segundo en la final de saltos de 1960?",
+     "o": [
+      "El caballo",
+      "El hermano del ganador",
+      "Un príncipe Borghese"
+     ],
+     "c": 1,
+     "a": "Su hermano. Raimondo D'Inzeo se llevó el oro, y Piero, la plata.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "canonica",
+     "zona": "El parque",
+     "t": "La Fortezzuola y el mulo héroe",
+     "lat": 41.9151,
+     "lon": 12.4864,
+     "r": 32,
+     "p": "Esta especie de castillito con almenas se llama la Fortezzuola, la fortalecita. Pero nunca defendió nada. En el siglo diecisiete era el gallinero. Eso sí, un gallinero de príncipes: aquí se criaban avestruces, pavos reales y patos para las cacerías de los Borghese. Las almenas se las pusieron después, por capricho.\nEn los años veinte del siglo pasado, el ayuntamiento cedió el edificio a un escultor, Pietro Canonica. El trato era bueno para los dos: él podía vivir y trabajar aquí, y a cambio dejaría sus obras a la ciudad. Hoy es su museo. Canonica retrató a reyes, zares y presidentes por medio mundo.\nPero yo quiero que busquéis algo más humilde. Muy cerca hay un monumento a los alpinos, los soldados italianos de montaña, y junto a ellos, a su compañero: un mulo. En la Primera Guerra Mundial, los mulos subían cañones, comida y munición por senderos imposibles, bajo la nieve y las bombas. Miles murieron.\nA este monumento lo llaman el del humilde héroe. En una ciudad llena de emperadores a caballo, alguien se acordó del mulo. A mí me parece de los más bonitos de Roma.",
+     "m": "¿Avestruces en un gallinero? Para un noble del siglo diecisiete, los animales exóticos eran como hoy un coche de lujo: servían para presumir. El jardín de los Borghese tenía además pajareras decoradas, ciervos y hasta algún león.\nY tiene su gracia, porque a cinco minutos de aquí está el zoo de la ciudad. De alguna manera, Villa Borghese lleva cuatro siglos llena de animales de otros continentes.",
+     "q": "¿Qué era este castillito en el siglo diecisiete?",
+     "o": [
+      "Una prisión",
+      "Un gallinero de lujo",
+      "Una iglesia"
+     ],
+     "c": 1,
+     "a": "Un gallinero, con avestruces y pavos reales. Lo de fortaleza es puro teatro.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "zoo",
+     "zona": "El parque",
+     "t": "El zoo sin barrotes",
+     "lat": 41.9169,
+     "lon": 12.4875,
+     "r": 40,
+     "p": "Aquí está la entrada del Bioparco, el zoo de Roma. Mirad la puerta monumental, con sus animales esculpidos. Abrió oficialmente el 5 de enero de 1911, y entonces era lo más moderno del mundo.\nLa clave era un alemán, Carl Hagenbeck, comerciante de animales de Hamburgo. Estaba convencido de que nadie quería ver a un león triste detrás de unos barrotes. Así que ideó otra cosa: rocas artificiales, fosos disimulados y escenarios que imitaban la naturaleza. El visitante miraba y pensaba que entre él y la fiera no había nada. Bueno, había un foso. Pero no se veía.\nLos animales llegaron desde Hamburgo en noviembre de 1910. Imaginad el viaje, y la cara de los romanos.\nHoy sabemos mucho más de lo que necesitan los animales, y aquellas ideas se quedan cortas. El sitio cambió de nombre y de misión: ahora es un bioparque dedicado sobre todo a la conservación y a la educación.\nPero pensad en el camino recorrido. En el Coliseo, la gente pagaba con su aplauso por ver morir leones. Dos mil años después, en la misma ciudad, se trabaja para que no desaparezcan.",
+     "m": "Hagenbeck tuvo también una cara muy oscura. Antes de sus zoos, organizaba exhibiciones de personas: traía a familias de Laponia, de África o de Asia, y las mostraba al público europeo como si fueran una curiosidad más. Millones de personas pagaron por verlas, y a casi nadie le pareció mal.\nEs incómodo, pero conviene recordarlo. A veces, mirando el pasado, nos asombra lo que la gente veía normal. Una buena pregunta para la cena de hoy: ¿qué cosas nuestras les parecerán horribles a los que vengan dentro de cien años?",
+     "q": "¿Qué usó Hagenbeck en lugar de barrotes?",
+     "o": [
+      "Fosos disimulados",
+      "Cristales de espejo",
+      "Perros guardianes"
+     ],
+     "c": 0,
+     "a": "Fosos disimulados y rocas artificiales. Fue una revolución que copiaron zoos de todo el mundo.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "caballos",
+     "zona": "El parque",
+     "t": "Fuente de los Caballos Marinos",
+     "lat": 41.91348,
+     "lon": 12.48913,
+     "r": 32,
+     "p": "Fijaos en los animales que sujetan esta fuente. Por delante son caballos. Por detrás, peces. Se llaman hipocampos, y en la mitología tiraban del carro de Neptuno, el dios del mar.\nLa fuente es de 1791. En aquella época, el príncipe Marcantonio Borghese renovó el jardín entero y lo llenó de sorpresas: aquí una fuente, allá un templo, más lejos una falsa ruina. Pasear era como pasar páginas de un cuento.\nHipocampo os sonará por otra cosa. Todos llevamos dos en la cabeza. Es una parte del cerebro que resulta fundamental para la memoria, y los médicos la llamaron así porque su forma recuerda a un caballito de mar. O sea, que para acordaros mañana de este hipocampo, vais a necesitar los vuestros.\nAprovechad para beber, si veis una fuentecilla de hierro con el caño curvo. Los romanos las llaman nasoni, narizotas. El agua es potable, fresca y gratis, y las hay por toda la ciudad. Truco local: si tapáis el caño con el dedo, el agua sale por un agujerito de arriba, como en un surtidor. Avisad antes a los demás. O no.",
+     "m": "Roma siempre ha estado orgullosa de su agua. En la antigüedad llegaron a funcionar once acueductos, que traían agua de manantiales a decenas de kilómetros solo con la fuerza de la gravedad. Los ingenieros le daban una pendiente suavísima, a veces de unos pocos centímetros cada cien metros.\nUno de ellos, el Aqua Virgo, del año 19 antes de Cristo, pasa bajo esta misma colina. Y tras muchas reparaciones sigue alimentando la fuente más famosa del mundo: la Fontana de Trevi.",
+     "q": "¿Qué parte del cuerpo se llama hipocampo?",
+     "o": [
+      "Una del oído",
+      "Una del cerebro",
+      "Una del pie"
+     ],
+     "c": 1,
+     "a": "Una del cerebro, y es clave para la memoria. Se llama así porque recuerda a un caballito de mar.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "cine",
+     "zona": "El parque",
+     "t": "El cine más pequeño",
+     "lat": 41.91162,
+     "lon": 12.48776,
+     "r": 32,
+     "p": "Esa casita verde entre los árboles es un cine de verdad. El Cinema dei Piccoli, el cine de los pequeños.\nLo abrió en 1934 Alfredo Annibali, y al principio se llamaba Casa di Topolino. Topolino, ratoncito, es como los italianos llaman a Mickey Mouse. Disney se enteró y le hizo quitar el nombre. Pero el ratón, dibujado con una cámara, siguió en la fachada hasta los años setenta.\nTiene sesenta y tres butacas y unos setenta metros cuadrados. Vamos, como un piso normal. En 2005 entró en el libro Guinness como el edificio más pequeño del mundo dedicado al cine. Para conseguirlo, los dueños tuvieron que demostrar que funcionaba con regularidad.\nY tiene buenos vecinos. Al lado está la Casa del Cinema, porque esta esquina de Roma es territorio de películas. A pocos pasos, por la Porta Pinciana, empieza la Via Veneto, la calle de La dolce vita, de Fellini. Allí, a finales de los cincuenta, los fotógrafos perseguían a las estrellas a la salida de los cafés. En esa película hay un fotógrafo que se apellida Paparazzo. De ahí viene la palabra paparazzi.\nHoy todos llevamos una cámara en el bolsillo. Usadla: foto de familia delante del cine.",
+     "m": "La Porta Pinciana, aquí al lado, forma parte de la muralla que mandó levantar el emperador Aureliano hacia el año 271. Medía unos diecinueve kilómetros. Durante siglos Roma no había necesitado muros: ¿quién se iba a atrever a atacarla? Que los construyeran a toda prisa nos dice que el miedo había llegado.\nY aguantaron. Con reformas, sirvieron para defender la ciudad hasta 1870, cuando las tropas italianas abrieron una brecha a cañonazos cerca de aquí, en Porta Pia. Mil seiscientos años de garantía.",
+     "q": "¿Por qué cambió de nombre este cine?",
+     "o": [
+      "Lo pidió Disney",
+      "Lo pidió el papa",
+      "Se quemó el cartel"
+     ],
+     "c": 0,
+     "a": "Por Disney. Se llamaba la Casa de Topolino, o sea, de Mickey Mouse, y no tenían permiso.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "galleria",
+     "zona": "El parque",
+     "t": "Galleria Borghese: el cardenal coleccionista",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "p": "Ese palacete blanco es la Galleria Borghese, y dentro hay una de las mejores colecciones del mundo. Conoced al dueño: el cardenal Scipione Borghese. Tenía buen gusto, muchísimo dinero, un tío papa y ningún escrúpulo.\nCuando quería un cuadro, lo conseguía. En 1607, a un pintor llamado Cavalier d'Arpino le confiscaron más de cien obras, por un asunto de impuestos. El papa se las regaló a su sobrino. Entre ellas había cuadros de un joven que había trabajado en su taller, un tal Caravaggio.\nUn año después se encaprichó de un Rafael que estaba en una iglesia de Perugia. ¿Solución? Lo sacaron en secreto, sin avisar a la ciudad. Hubo tal enfado que tuvieron que mandarles copias. El original sigue aquí dentro.\nPero también supo ver el talento. Apostó por un escultor de veintipocos años, Bernini, y le encargó las estatuas que vais a ver. Solo por eso, casi se le perdona.\nEste edificio nunca fue para vivir. Era una casa de fiestas y de arte, para impresionar a las visitas.\nAviso práctico: no dejan pasar mochilas ni bolsos medianos o grandes. Hay guardarropa a la entrada. Y poneos los auriculares, que dentro sigo yo.",
+     "m": "Falta una parte de la colección, y tiene culpable. Dos siglos después, el príncipe Camillo Borghese se casó con Paulina, la hermana de Napoleón. Y a un cuñado así no se le dice que no. Hacia 1807, el príncipe tuvo que venderle las grandes esculturas antiguas de la familia. Están en el Louvre, en París, y no volvieron.\nEn 1902 el Estado italiano compró la villa con lo que quedaba. Y lo que quedaba es lo que vais a ver, así que imaginad cómo era antes.",
+     "q": "¿Cómo consiguió Scipione el Rafael de Perugia?",
+     "o": [
+      "Lo ganó a las cartas",
+      "Se lo llevaron en secreto",
+      "Lo pintó él"
+     ],
+     "c": 1,
+     "a": "Se lo llevaron en secreto de una iglesia. A la ciudad le mandaron copias para calmar los ánimos.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "paulina",
+     "zona": "Dentro de la Galleria",
+     "t": "Sala I: Paulina Bonaparte",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "p": "Buscad la sala de la mujer tumbada en un diván. Os presento a Paulina Bonaparte, hermana de Napoleón, esculpida por Antonio Canova entre 1805 y 1808.\nUna princesa, en mármol, casi desnuda. En aquella época fue un escándalo. Se cuenta que una dama le preguntó cómo había podido posar así, y que ella contestó tan tranquila: es que en el estudio había una estufa. Puede que la frase sea inventada, pero le pega.\nTampoco sabemos si posó de verdad. Lo que es retrato es la cara. El cuerpo es el de una diosa ideal. Mirad la manzana que tiene en la mano: representa a Venus, la ganadora del primer concurso de belleza de la mitología. Paulina no se andaba con modestias.\nAhora acercaos, sin tocar, y mirad el colchón. Está hundido donde ella se apoya. Hay arrugas en la sábana. Es piedra, pero cualquiera diría que está blando. Canova dio además un acabado con cera, para que el mármol pareciera piel.\nY hay un secreto. Dentro de la base se esconde un mecanismo que hace girar la escultura. Los invitados se sentaban, de noche, a la luz de las velas, y era Paulina la que daba la vuelta ante ellos. Puro cine, cien años antes del cine.",
+     "m": "Paulina fue el miembro más rebelde de los Bonaparte. Coqueta, derrochadora y siempre en boca de todos. Pero cuando Napoleón cayó y todos lo abandonaron, fue ella quien vendió bienes para ayudarlo y se fue con él a su primer destierro, la isla de Elba.\nLa manzana tiene su historia. Tres diosas discutían por quién era la más bella, y el juez fue un príncipe troyano, Paris. Venus lo sobornó prometiéndole a la mujer más guapa del mundo, Helena. Paris le dio la manzana a Venus, se llevó a Helena, y empezó la guerra de Troya.",
+     "q": "¿Qué se esconde en la base de la escultura?",
+     "o": [
+      "Un mecanismo para girarla",
+      "Las joyas de Paulina",
+      "Una estufa"
+     ],
+     "c": 0,
+     "a": "Un mecanismo giratorio. Así los invitados la veían entera sin levantarse de la silla.",
+     "tras": "galleria",
+     "manual": true
+    },
+    {
+     "id": "david",
+     "zona": "Dentro de la Galleria",
+     "t": "Sala II: el David de Bernini",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "p": "En la sala siguiente, buscad a un joven a punto de disparar una honda. Es el David de Bernini. Lo hizo hacia 1623, con unos veinticuatro años, y en cosa de ocho meses.\nSeguro que conocéis el otro David, el de Miguel Ángel, en Florencia: quieto, sereno, pensando. Bernini hace lo contrario. Elige el segundo justo del disparo. El cuerpo retorcido, los pies agarrados al suelo, la cuerda tensa. Poneos delante, en la línea de tiro. ¿A quién apunta? Goliat no está. Está detrás de vosotros. Esa es la genialidad: el gigante ocupa vuestro sitio, y de pronto formáis parte de la escena.\nAhora la cara. Frunce el ceño y se muerde los labios, como quien abre un bote muy duro. Según sus biógrafos, es la del propio Bernini. Se miraba en un espejo haciendo ese gesto. Y el espejo se lo sujetaba a veces un amigo, el cardenal Maffeo Barberini, que poco después fue el papa Urbano octavo.\nProbad ahora vosotros: poned cara de David. El que mejor lo haga, gana.\nA los pies hay una armadura. Es la que el rey Saúl le prestó y él rechazó, porque le pesaba demasiado. Y junto a ella, un arpa, porque David además era músico.",
+     "m": "Gian Lorenzo Bernini fue el gran director de escena de Roma. Ya de niño asombraba. Cuentan que un papa, al ver un dibujo suyo, dijo: este será el Miguel Ángel de su siglo.\nY acertó. Suya es la columnata de la plaza de San Pedro, la fuente de los Cuatro Ríos de la plaza Navona y muchísimo más. Trabajó para ocho papas y murió con casi ochenta y dos años, trabajando prácticamente hasta el final. Hay pocas ciudades que le deban tanto a una sola persona.",
+     "q": "¿De quién es la cara de este David, según los biógrafos?",
+     "o": [
+      "Del cardenal",
+      "Del propio Bernini",
+      "De Miguel Ángel"
+     ],
+     "c": 1,
+     "a": "Del propio Bernini, haciendo muecas frente a un espejo. Una especie de selfi de hace cuatrocientos años.",
+     "tras": "paulina",
+     "manual": true
+    },
+    {
+     "id": "apolo",
+     "zona": "Dentro de la Galleria",
+     "t": "Sala III: Apolo y Dafne",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "p": "Para muchos, esto es lo más increíble que se ha hecho nunca con un trozo de mármol. Apolo y Dafne, de Bernini, terminado en 1625.\nLa historia la cuenta Ovidio. Apolo, el dios guapo y presumido, se burla de Cupido y de sus flechitas. Cupido se venga: a él le clava una flecha de oro, que enamora. A la ninfa Dafne, una de plomo, que hace huir del amor. Él la persigue. Ella corre, agotada. Cuando ya la alcanza, suplica a su padre, un dios río, que la salve. Y él la convierte en árbol.\nEse es el instante. Ahora rodeadla despacio, empezando por detrás de Apolo. Desde ahí parece solo un chico corriendo. Seguid. Aparece ella. Y seguid: los dedos de las manos le brotan en hojas, el pelo se vuelve rama, la corteza le sube por el cuerpo, y los pies echan raíces. Se transforma mientras camináis.\nMirad las hojas a contraluz. Son tan finas que la luz casi las atraviesa. Dicen que, si se golpearan con suavidad, sonarían como el cristal. No lo comprobéis, por favor.\nEn esa parte tan delicada fue clave un ayudante de Bernini, Giuliano Finelli. Se dice que se sintió poco reconocido y que acabó rompiendo con el maestro. Hoy, al menos nosotros, lo nombramos.",
+     "m": "Dafne, en griego, significa laurel. En ese árbol se convirtió. Apolo, desconsolado, hizo del laurel su planta sagrada, y desde entonces se coronó con él a poetas y vencedores. De ahí vienen palabras como laureado.\n¿Y qué hacía una historia así en casa de un cardenal? Le buscaron una excusa. En la base hay unos versos en latín, de aquel amigo del espejo que acabó siendo papa. Vienen a decir que quien persigue la belleza que huye, se queda con las manos llenas de hojas y frutos amargos. Con moraleja, todo pasa.",
+     "q": "¿En qué árbol se convierte Dafne?",
+     "o": [
+      "En olivo",
+      "En laurel",
+      "En pino"
+     ],
+     "c": 1,
+     "a": "En laurel. Dafne significa justo eso en griego.",
+     "tras": "david",
+     "manual": true
+    },
+    {
+     "id": "proserpina",
+     "zona": "Dentro de la Galleria",
+     "t": "Sala IV: el rapto de Proserpina",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "p": "Buscad en la sala grande, la de los emperadores, a un hombre barbudo que levanta en brazos a una mujer. Y antes de nada, mirad un detalle: la mano de él sobre el muslo de ella. Los dedos se hunden en la carne. En la carne, digo. Es mármol.\nBernini tenía veintitrés años cuando lo terminó.\nEl hombre es Plutón, el dios del mundo de los muertos. Se ha enamorado de Proserpina y se la lleva a la fuerza a su reino. Ella le empuja la cara, y la piel de él se arruga bajo la mano. Mirad su mejilla: tiene lágrimas. Y abajo está Cerbero, el perro de tres cabezas que vigila la entrada del infierno. Buscadlas todas.\nLa madre de Proserpina era Ceres, diosa de las cosechas, y se desesperó tanto que nada volvió a crecer en la tierra. Júpiter tuvo que negociar. El acuerdo fue que Proserpina pasaría una parte del año abajo y otra arriba. Cuando sube, su madre se alegra y llega la primavera. Cuando baja, llega el invierno.\nAsí explicaban los antiguos las estaciones. O sea, que hoy, 31 de diciembre, Proserpina está con Plutón. Paciencia: en marzo vuelve.",
+     "m": "Hay otra historia de Bernini que me encanta. Scipione tenía una estatua antigua de un Hermafrodita dormido, y le encargó al joven Bernini algo muy raro: un colchón de mármol para ponerlo debajo. Lo hizo en 1620, con sus botones y sus arrugas, y cobró sesenta escudos. La gente se quedaba más tiempo mirando el colchón que la estatua.\nFue una de las piezas que acabaron en manos de Napoleón, y hoy está en el Louvre. Aquí se quedó otra versión antigua de la figura dormida. Pero sin el colchón de Bernini.",
+     "q": "¿Cuántas cabezas tiene Cerbero?",
+     "o": [
+      "Una",
+      "Dos",
+      "Tres"
+     ],
+     "c": 2,
+     "a": "Tres. Y vigila que nadie salga del mundo de los muertos.",
+     "tras": "apolo",
+     "manual": true
+    },
+    {
+     "id": "caravaggio",
+     "zona": "Dentro de la Galleria",
+     "t": "Sala VIII: Caravaggio",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "p": "Llegamos a la sala de Caravaggio. Fue un genio y un hombre peligroso: peleas, denuncias, cárcel. En 1606 mató a un hombre en Roma, y tuvo que huir con una condena a muerte encima.\nBuscad primero al chico con la cesta de frutas. Es de sus comienzos, cuando no tenía dinero. Mirad la fruta de cerca: hay hojas secas y manchas. Otros pintaban fruta perfecta; él pintaba la del mercado.\nAhora, el cuadro oscuro: un David joven que sostiene por el pelo la cabeza cortada de Goliat. Comparadlo con el de Bernini. Aquí nadie celebra nada. David mira al muerto casi con pena.\nY ahora, el escalofrío. La cabeza de Goliat es el propio Caravaggio. Se retrató a sí mismo como el monstruo decapitado.\n¿Por qué? Hay una teoría muy conocida. Este cuadro podría haber sido para el cardenal Scipione, que tenía en su mano ayudarle a conseguir el perdón del papa. Sería una súplica pintada: aquí tenéis mi cabeza, dejadme volver. No es seguro, y los expertos discuten la fecha.\nLo que sí sabemos es el final. En el verano de 1610, Caravaggio emprendió el viaje de regreso. Murió por el camino, con treinta y ocho años. No llegó a Roma. El cuadro, sí.",
+     "m": "Buscad también a la Virgen con el Niño y una anciana, pisando una serpiente. Es la Madonna de los palafreneros. Era un encargo para la basílica de San Pedro, nada menos, pero allí duró muy poco: la retiraron enseguida.\nNo sabemos el motivo exacto. Quizá pareció poco digna: el niño demasiado crecido y desnudo, la Virgen con mucho escote, santa Ana como una abuela cualquiera. ¿Y quién estaba atento para comprarla? Scipione, claro.",
+     "q": "¿De quién es la cabeza de Goliat?",
+     "o": [
+      "Del cardenal Scipione",
+      "Del propio Caravaggio",
+      "De un vecino"
+     ],
+     "c": 1,
+     "a": "Del propio Caravaggio. Un autorretrato decapitado. Pocos artistas han sido tan duros consigo mismos.",
+     "tras": "proserpina",
+     "manual": true
+    },
+    {
+     "id": "pinacoteca",
+     "zona": "Dentro de la Galleria",
+     "t": "Arriba: Rafael y Tiziano",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "p": "En la planta de arriba está la pinacoteca. Hay muchísimo, así que os propongo buscar solo dos cuadros, y verlos bien.\nEl primero, el Descendimiento de Rafael, también llamado Traslado de Cristo. Es el que se llevaron a escondidas de Perugia. Lo encargó una madre, Atalanta Baglioni, que había perdido a su hijo Grifonetto en una matanza entre familias rivales. Mirad a la Virgen, a la derecha, desmayándose. Es fácil pensar en Atalanta. Rafael tenía unos veinticuatro años.\nEl segundo, Amor sacro y Amor profano, de Tiziano. Dos mujeres junto a una fuente, una vestida con mucho lujo y otra casi desnuda. ¿Cuál es el amor sagrado? Votad antes de que siga.\nLa respuesta sorprende. Según la lectura más conocida, la desnuda es el amor celestial, porque no necesita adornos. La vestida es el terrenal. Se pintó para una boda, en 1514. Entre las dos hay un niño que mueve el agua: es Cupido.\nPero el título se lo pusieron mucho después, y nadie está seguro de lo que quería decir Tiziano. Llevamos quinientos años discutiendo.\nY con esto acaba la visita. Os pido lo último: que cada uno elija la obra que se llevaría a casa. Y que explique por qué. Feliz último día del año, familia.",
+     "m": "Si os quedan fuerzas, buscad la Dánae de Correggio, una de las pinturas más delicadas del museo, y el retrato de un hombre que hizo Antonello da Messina, que os mira de reojo como si supiera algo de vosotros.\nY no os olvidéis de los techos. Sobre todo el de la gran sala de entrada, con figuras que parecen salirse. Los hicieron a finales del siglo dieciocho, a la vez que el lago y su templo. En esta casa, hasta el techo quería engañaros.",
+     "q": "¿Quién mueve el agua en el cuadro de Tiziano?",
+     "o": [
+      "Cupido",
+      "Un pez",
+      "Neptuno"
+     ],
+     "c": 0,
+     "a": "Cupido, metido hasta el codo entre los dos amores. Quizá para decirnos que lo mejor es mezclarlos.",
+     "tras": "caravaggio",
+     "manual": true
+    }
+   ]
+  }
+ ]
+}
