@@ -77,8 +77,8 @@ function proxima(){
   return l.map(s=>({s,d:dist(pos,s)})).sort((a,b)=>Math.max(0,a.d-a.s.r)-Math.max(0,b.d-b.s.r)||a.d/a.s.r-b.d/b.s.r)[0];
 }
 const libre=s=>!oidas.has(s.id)&&!((saltadas.get(s.id)||0)>Date.now());
-const fiable=()=>pos&&pos.acc<=70&&Date.now()-pos.t<45000;
-const cerca=s=>dist(pos,s)/(s.r+Math.min(pos.acc,25)*.4); // hasta 1: estás en la parada
+const fiable=()=>pos&&pos.acc<=120&&Date.now()-pos.t<90000;
+const cerca=s=>dist(pos,s)/(s.r+Math.min(pos.acc,80)*.4); // hasta 1: estás en la parada
 function aqui(){
   if(fiable()){
     const x=S.filter(s=>!s.manual&&listo(s)&&s!==cur&&libre(s)).map(s=>({s,k:cerca(s)})).filter(x=>x.k<=1).sort((a,b)=>a.k-b.k)[0];
@@ -89,7 +89,7 @@ function aqui(){
 }
 /* ¿Hemos dejado atrás lo que suena y estamos ya en otra parada? Dos lecturas seguidas, para no saltar por un rebote del GPS */
 function cambiaDeSitio(s){
-  if(!fiable()||s.manual||cerca(s)>.8)return false;
+  if(!fiable()||pos.acc>40||s.manual||cerca(s)>.8)return false;
   if(cur?!(enZona&&cerca(cur)>=.85):!oidas.has(R.intro))return false;
   if(cand?.s!==s){cand={s,n:nFix};return false}
   return nFix>cand.n;
@@ -115,7 +115,11 @@ function tic(){
 function ofrece(s,b){ofrecida=s.id;aviso(s.manual?`Cuando lleguéis: ${s.t}`:`Estás en: ${s.t}`,[[b,()=>suena(s)],['Ahora no',()=>descarta(s)]])}
 /* Botón «¿Qué es esto?»: lo más cercano, se haya oído o no */
 function queEsEsto(){
-  if(!fiable())return aviso('Aún no sé bien dónde estás. Espera unos segundos a cielo abierto.',[['Vale',ocultaAviso]]);
+  if(!fiable()){ // sin buena posición no se queda sin respuesta: se elige a mano
+    if(!pos||pos.acc>1000){ver('lista');return aviso('No tengo tu posición. Toca en la lista el sitio que tienes delante.',[['Vale',ocultaAviso]])}
+    const c=S.filter(s=>!s.manual).sort((a,b)=>dist(pos,a)-dist(pos,b)).slice(0,4);
+    return aviso('El GPS va flojo. ¿Cuál tienes delante?',[...c.map(s=>[s.t,()=>suena(s)]),['Cerrar',ocultaAviso]]);
+  }
   const s=S.filter(s=>!s.manual).sort((a,b)=>(cerca(a)<=1?cerca(a):1+dist(pos,a))-(cerca(b)<=1?cerca(b):1+dist(pos,b)))[0];
   if(cerca(s)<=1.3)return suena(s);
   aviso(`Lo más cercano: ${s.t}, a ${metros(dist(pos,s))} ${hacia(s)}`,[['Escuchar ya',()=>suena(s)],['Cerrar',ocultaAviso]]);
@@ -139,12 +143,12 @@ $('tab-ahora').onclick=()=>ver('ahora');$('tab-lista').onclick=()=>ver('lista');
 function pinta(){
   $('play').className=sonando()?'on':'';$('play').setAttribute('aria-label',sonando()?'Pausar':'Reproducir');
   const c=proxima();let d='';
-  if(geoErr&&!pos)d=geoErr;else if(!pos)d='Buscando tu posición…';
+  if(geoErr&&!pos)d=`${geoErr} (error ${codErr})`;else if(!pos)d='Buscando tu posición…';
   else if(!c)d='Habéis completado la ruta.';
   else if(c.d>3000)d=`Estás a ${metros(c.d)} de ${c.s.t}. Puedes tocar cualquier parada.`;
   else d=c.d<=c.s.r?`Siguiente, aquí mismo: ${c.s.t}`:`Siguiente: ${c.s.t}, a ${metros(c.d)} ${hacia(c.s)}`;
   if(pos&&pos.acc>500)d='El iPhone solo da tu zona aproximada. Activa «Ubicación exacta» en Ajustes > Privacidad y seguridad > Localización > Sitios web de Safari.';
-  else if(pos&&!fiable())d='Afinando tu posición…';
+  else if(pos&&!fiable())d=`GPS flojo ahora (±${Math.round(pos.acc)} m${pos.t?`, hace ${Math.round((Date.now()-pos.t)/1000)} s`:''}). Toca «¿Qué es esto?» y elige.`;
   else if(pos)d+=` (GPS ±${Math.round(pos.acc)} m)`;
   $('donde').textContent=d;
   $('titulo').textContent=cur?cur.t:R.nombre;$('extra').hidden=!cur;
@@ -169,9 +173,11 @@ let seguir=true;
 function gps(){
   if(!navigator.geolocation){geoErr='Este navegador no da la ubicación. Toca las paradas a mano.';return}
   if(vigila!=null)navigator.geolocation.clearWatch(vigila);
-  vigila=navigator.geolocation.watchPosition(fijo,fallo,{enableHighAccuracy:true,maximumAge:0,timeout:20000});
+  vigila=navigator.geolocation.watchPosition(fijo,fallo,{enableHighAccuracy:true,maximumAge:5000,timeout:60000});tVigila=Date.now();
 }
 function fijo(p){
+  // Una lectura mala no pisa a una buena reciente
+  if(pos&&Date.now()-pos.t<30000&&p.coords.accuracy>Math.max(120,pos.acc*3))return;
     geoErr='';nFix++;const c=p.coords;pos={lat:c.latitude,lon:c.longitude,acc:c.accuracy,t:Date.now()};
     const ll=[pos.lat,pos.lon];
     if(!yo){yo=L.marker(ll,{icon:L.divIcon({className:'yo',iconSize:[22,22]}),zIndexOffset:1000,interactive:false}).addTo(map);circulo=L.circle(ll,{radius:c.accuracy,weight:0,fillOpacity:.12,interactive:false}).addTo(map)}
@@ -179,17 +185,22 @@ function fijo(p){
     if(seguir&&S.some(s=>dist(pos,s)<1500))map.setView(ll,Math.max(map.getZoom(),17));
     tic();
 }
-function fallo(e){geoErr=e.code===1?'Sin permiso de ubicación. Actívalo en Ajustes > Privacidad > Localización > Safari, o toca las paradas a mano.':'No encuentro el GPS. Sal a cielo abierto o toca las paradas a mano.';pinta()}
+let codErr=0;
+function fallo(e){codErr=e.code;geoErr=e.code===1?'Sin permiso de ubicación. Actívalo en Ajustes > Privacidad > Localización > Safari, o toca las paradas a mano.':'No encuentro el GPS. Sal a cielo abierto o toca las paradas a mano.';pinta()}
 /* Si el iPhone deja de mandar posiciones, se piden otra vez */
+let tVigila=0;
 function refresca(){
-  if(document.visibilityState!=='visible'||geoErr.startsWith('Sin permiso')||!pos||Date.now()-pos.t<12000||Date.now()-tPeticion<12000)return;
-  tPeticion=Date.now();if(Date.now()-pos.t>30000)gps();
-  navigator.geolocation.getCurrentPosition(fijo,()=>{},{enableHighAccuracy:true,maximumAge:0,timeout:10000});
+  const h=Date.now();
+  if(!navigator.geolocation||document.visibilityState!=='visible'||geoErr.startsWith('Sin permiso')||pos&&h-pos.t<15000||h-tVigila<10000||h-tPeticion<20000)return;
+  tPeticion=h;
+  // La vigilancia solo se reinicia tras un buen rato: reiniciarla a menudo impide que el GPS llegue a fijar
+  if(h-Math.max(tVigila,pos?.t||0)>90000)gps();
+  navigator.geolocation.getCurrentPosition(fijo,()=>{},{enableHighAccuracy:false,maximumAge:15000,timeout:15000});
 }
 $('centrar').onclick=()=>{seguir=true;if(pos)map.setView([pos.lat,pos.lon],18);else gps()};
 async function despierta(){try{if('wakeLock' in navigator&&document.visibilityState==='visible')lock=await navigator.wakeLock.request('screen')}catch{}}
 document.addEventListener('visibilitychange',()=>{if(started&&document.visibilityState==='visible'){
-  despierta();if(pos)pos.t=0; // la posición de antes de bloquear ya no vale
+  despierta();if(pos&&Date.now()-pos.t>20000)pos.t=0; // la posición de antes de bloquear ya no vale
   gps();if(sisPausa&&au.src)au.play().catch(()=>{});tic()}});
 function brujula(){
   const on=e=>{const h=e.webkitCompassHeading;if(h!=null&&h>=0)rumbo=h};

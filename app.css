@@ -37,3 +37,4 @@ nav button[aria-pressed=true]{background:var(--p);color:#fff}
 .ruta{display:block;width:100%;min-height:72px;font-size:24px;background:var(--s);color:var(--p);margin-top:12px}
 
 #esto{width:100%;margin:6px 0 10px}
+#aviso button{margin-bottom:8px}
