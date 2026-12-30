@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Audioguía de Roma</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Roma"><meta name="theme-color" content="#4a1033">
+<link rel="apple-touch-icon" href="icono.png"><link rel="icon" href="icono.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&display=swap">
+<link rel="stylesheet" href="lib/leaflet.css"><link rel="stylesheet" href="app.css">
+</head><body>
+<div id="mapa" aria-label="Mapa"></div>
+<button id="centrar" aria-label="Centrar en mi posición">Yo</button>
+<main id="hoja">
+  <div id="aviso" role="status" hidden></div>
+  <nav><button id="tab-ahora" aria-pressed="true">Ahora</button><button id="tab-lista" aria-pressed="false">Paradas</button>
+    <label id="autol"><input type="checkbox" id="auto" checked> Automático</label></nav>
+  <section id="ahora">
+    <p id="donde">Buscando tu posición…</p>
+    <h1 id="titulo">Roma</h1>
+    <div id="extra"><button id="mas">Cuéntame más</button><button id="reto">Reto</button></div>
+    <div id="quiz" hidden></div>
+    <p id="texto"></p>
+  </section>
+  <section id="lista" hidden></section>
+</main>
+<footer id="player">
+  <input type="range" id="barra" min="0" max="100" value="0" step="0.1" aria-label="Posición del audio">
+  <div class="fila">
+    <button id="vel" aria-label="Velocidad">1×</button>
+    <button id="atras" aria-label="Retroceder 15 segundos">−15</button>
+    <button id="play" aria-label="Reproducir"></button>
+    <button id="adelante" aria-label="Avanzar 15 segundos">+15</button>
+    <button id="sig" aria-label="Siguiente parada">Sig.</button>
+  </div>
+</footer>
+<div id="inicio">
+  <div><h1>Roma, contada al oído</h1>
+  <p>Coliseo, Foro Romano y Palatino. La guía sabe dónde estás y te cuenta cada sitio al llegar.</p>
+  <button id="empezar">Empezar</button>
+  <ul><li>Di que sí cuando pida la ubicación.</li><li>Deja esta pantalla encendida: con el móvil bloqueado el audio sigue, pero no detecta la siguiente parada.</li><li>Poneos auriculares.</li></ul></div>
+</div>
+<audio id="audio" preload="auto" playsinline></audio>
+<script src="lib/leaflet.js"></script><script src="app.js"></script>
+</body></html>
