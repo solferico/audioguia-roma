@@ -178,7 +178,8 @@ function gps(){
 function fijo(p){
   // Una lectura mala no pisa a una buena reciente
   if(pos&&Date.now()-pos.t<30000&&p.coords.accuracy>Math.max(120,pos.acc*3))return;
-    geoErr='';nFix++;const c=p.coords;pos={lat:c.latitude,lon:c.longitude,acc:c.accuracy,t:Date.now()};
+    geoErr='';nFix++;const c=p.coords;
+  if(c.accuracy>1500)permiso('exacta');else $('permiso').hidden=true;pos={lat:c.latitude,lon:c.longitude,acc:c.accuracy,t:Date.now()};
     const ll=[pos.lat,pos.lon];
     if(!yo){yo=L.marker(ll,{icon:L.divIcon({className:'yo',iconSize:[22,22]}),zIndexOffset:1000,interactive:false}).addTo(map);circulo=L.circle(ll,{radius:c.accuracy,weight:0,fillOpacity:.12,interactive:false}).addTo(map)}
     yo.setLatLng(ll);circulo.setLatLng(ll).setRadius(c.accuracy);
@@ -186,7 +187,24 @@ function fijo(p){
     tic();
 }
 let codErr=0;
-function fallo(e){codErr=e.code;geoErr=e.code===1?'Sin permiso de ubicación. Actívalo en Ajustes > Privacidad > Localización > Safari, o toca las paradas a mano.':'No encuentro el GPS. Sal a cielo abierto o toca las paradas a mano.';pinta()}
+/* Permiso: una web no puede cambiar los ajustes del iPhone, así que guía paso a paso y reintenta */
+let sinGps=false;
+function permiso(tipo){
+  if(sinGps)return;
+  $('permiso-t').textContent=tipo==='exacta'?'Falta la ubicación exacta':'Tu iPhone no me deja ver dónde estás';
+  $('paso-web').hidden=tipo==='exacta';$('permiso').hidden=false;
+}
+$('permiso-ya').onclick=()=>{
+  const b=$('permiso-ya');b.disabled=true;b.textContent='Comprobando…';
+  const fin=()=>{b.disabled=false;b.textContent='Ya está, comprobar'};
+  navigator.geolocation.getCurrentPosition(p=>{fin();fijo(p);if(p.coords.accuracy<=500&&started)gps()},e=>{
+    fin();if(e.code!==1){$('permiso').hidden=true;return fallo(e)}
+    // Safari recuerda el «no» hasta recargar
+    try{sessionStorage.setItem('pide','1')}catch{}location.reload();
+  },{enableHighAccuracy:true,maximumAge:0,timeout:15000});
+};
+$('permiso-no').onclick=()=>{sinGps=true;$('permiso').hidden=true;if(started)ver('lista')};
+function fallo(e){codErr=e.code;if(e.code===1)permiso();geoErr=e.code===1?'Sin permiso de ubicación. Actívalo en Ajustes > Privacidad y seguridad > Localización > Sitios web de Safari, o toca las paradas a mano.':'No encuentro el GPS. Sal a cielo abierto o toca las paradas a mano.';if(started)pinta()}
 /* Si el iPhone deja de mandar posiciones, se piden otra vez */
 let tVigila=0;
 function refresca(){
@@ -199,7 +217,8 @@ function refresca(){
 }
 $('centrar').onclick=()=>{seguir=true;if(pos)map.setView([pos.lat,pos.lon],18);else gps()};
 async function despierta(){try{if('wakeLock' in navigator&&document.visibilityState==='visible')lock=await navigator.wakeLock.request('screen')}catch{}}
-document.addEventListener('visibilitychange',()=>{if(started&&document.visibilityState==='visible'){
+document.addEventListener('visibilitychange',()=>{if(!started&&!$('permiso').hidden&&document.visibilityState==='visible')navigator.geolocation.getCurrentPosition(fijo,()=>{});
+  if(started&&document.visibilityState==='visible'){
   despierta();if(pos&&Date.now()-pos.t>20000)pos.t=0; // la posición de antes de bloquear ya no vale
   gps();if(sisPausa&&au.src)au.play().catch(()=>{});tic()}});
 function brujula(){
@@ -221,4 +240,6 @@ fetch('rutas.json?v=3').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
   map.on('dragstart',()=>seguir=false);
   $('rutas').replaceChildren(...d.rutas.map(r=>{const b=document.createElement('button');b.id='ruta-'+r.id;b.className='ruta';b.textContent=r.nombre;b.onclick=()=>empieza(r);return b}));
+  let pide;try{pide=sessionStorage.getItem('pide');sessionStorage.removeItem('pide')}catch{}
+  if(pide)navigator.geolocation.getCurrentPosition(fijo,fallo,{enableHighAccuracy:true,timeout:15000});
 }).catch(()=>{const b=document.createElement('button');b.className='ruta';b.textContent='Sin conexión: toca para recargar';b.onclick=()=>location.reload();$('rutas').replaceChildren(b)});

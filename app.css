@@ -38,3 +38,6 @@ nav button[aria-pressed=true]{background:var(--p);color:#fff}
 
 #esto{width:100%;margin:6px 0 10px}
 #aviso button{margin-bottom:8px}
+#permiso{position:fixed;inset:0;z-index:3000;background:#fff;overflow:auto;padding:calc(20px + env(safe-area-inset-top)) 24px calc(20px + env(safe-area-inset-bottom))}
+#permiso>div{max-width:32em;margin:auto}#permiso h2{font-size:18px;margin:16px 0 4px}#permiso ol{margin:0;padding-left:24px}#permiso li{margin:6px 0}#permiso p{margin:0}
+#permiso button{display:block;width:100%;margin-top:12px}#permiso-ya{background:var(--p);color:#fff;min-height:60px;margin-top:20px!important}
