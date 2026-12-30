@@ -115,6 +115,7 @@ function tic(){
 function ofrece(s,b){ofrecida=s.id;aviso(s.manual?`Cuando lleguéis: ${s.t}`:`Estás en: ${s.t}`,[[b,()=>suena(s)],['Ahora no',()=>descarta(s)]])}
 /* Botón «¿Qué es esto?»: lo más cercano, se haya oído o no */
 function queEsEsto(){
+  if(!pos&&codErr===1){sinGps=false;return permiso()}
   if(!fiable()){ // sin buena posición no se queda sin respuesta: se elige a mano
     if(!pos||pos.acc>1000){ver('lista');return aviso('No tengo tu posición. Toca en la lista el sitio que tienes delante.',[['Vale',ocultaAviso]])}
     const c=S.filter(s=>!s.manual).sort((a,b)=>dist(pos,a)-dist(pos,b)).slice(0,4);
