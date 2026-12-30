@@ -91,6 +91,7 @@ function aqui(){
 function cambiaDeSitio(s){
   if(!fiable()||pos.acc>40||s.manual||cerca(s)>.8)return false;
   if(cur?!(enZona&&cerca(cur)>=.85):!oidas.has(R.intro))return false;
+  if(!cur)return true; // la bienvenida ya oída se corta sin más
   if(cand?.s!==s){cand={s,n:nFix};return false}
   return nFix>cand.n;
 }
@@ -99,7 +100,12 @@ function tic(){
   if(!started)return;refresca();pinta();
   const s=aqui();
   if(cuenta){const q=cuenta.s;if(fiable()&&cerca(q)>1.2){paraCuenta();ocultaAviso()}else return}
-  if(!s){if(ofrecida){ofrecida=null;ocultaAviso()}return}
+  if(!s){
+    // Entre paradas no se queda callada: ofrece la más cercana
+    const c=fiable()&&started&&!sonando()&&!userPaused&&oidas.has(R.intro)&&$('quiz').hidden&&Date.now()-finUlt>15000&&
+      S.filter(x=>!x.manual&&listo(x)&&x!==cur&&libre(x)&&dist(pos,x)<200).sort((a,b)=>dist(pos,a)-dist(pos,b))[0];
+    if(c){if(ofrecida!==c.id)ofrece(c,'Cuéntamelo',`Cerca de aquí, a ${metros(dist(pos,c))} ${hacia(c)}: ${c.t}`);return}
+    if(ofrecida){ofrecida=null;ocultaAviso()}return}
   const auto=$('auto').checked&&!s.manual;
   if(sonando()){
     if(auto&&cambiaDeSitio(s))return suena(s);
@@ -112,7 +118,7 @@ function tic(){
   if(!auto||callada||enReto){if(ofrecida!==s.id)ofrece(s,'Escuchar');return}
   arranca(s,userPaused?10:cur&&fiable()&&cerca(cur)<.85&&Date.now()-finUlt<15000?12:4);
 }
-function ofrece(s,b){ofrecida=s.id;aviso(s.manual?`Cuando lleguéis: ${s.t}`:`Estás en: ${s.t}`,[[b,()=>suena(s)],['Ahora no',()=>descarta(s)]])}
+function ofrece(s,b,txt){ofrecida=s.id;aviso(txt?txt:s.manual?`Cuando lleguéis: ${s.t}`:`Estás en: ${s.t}`,[[b,()=>suena(s)],['Ahora no',()=>descarta(s)]])}
 /* Botón «¿Qué es esto?»: lo más cercano, se haya oído o no */
 function queEsEsto(){
   if(!pos&&codErr===1){sinGps=false;return permiso()}
@@ -235,7 +241,7 @@ function empieza(ruta){
   map.fitBounds(ps.map(s=>[s.lat,s.lon]),{padding:[24,24]});
   brujula();gps();despierta();setInterval(tic,2000);pinta();
 }
-fetch('rutas.json?v=3').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+fetch('rutas.json?v=7').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   D=d;
   map=L.map('mapa',{zoomControl:false}).setView([41.9,12.485],14);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);

@@ -360,6 +360,38 @@
    "saturno-a.4e5da4ca.mp3",
    7.2
   ],
+  "regia-p": [
+   "regia-p.1594fec8.mp3",
+   37.8
+  ],
+  "regia-m": [
+   "regia-m.9acc63f2.mp3",
+   18.2
+  ],
+  "regia-q": [
+   "regia-q.d0b08181.mp3",
+   7.5
+  ],
+  "regia-a": [
+   "regia-a.6f3c28f6.mp3",
+   4.8
+  ],
+  "lapis-p": [
+   "lapis-p.efe5aa87.mp3",
+   41.4
+  ],
+  "lapis-m": [
+   "lapis-m.c6eca15a.mp3",
+   14.3
+  ],
+  "lapis-q": [
+   "lapis-q.21a84737.mp3",
+   7.9
+  ],
+  "lapis-a": [
+   "lapis-a.b8cfef39.mp3",
+   6.8
+  ],
   "mirador-p": [
    "mirador-p.faabe92a.mp3",
    74.1
@@ -391,6 +423,214 @@
   "palatino-a": [
    "palatino-a.05be26c5.mp3",
    6.9
+  ],
+  "cripto-p": [
+   "cripto-p.26f29a67.mp3",
+   44.1
+  ],
+  "cripto-m": [
+   "cripto-m.e738842b.mp3",
+   21.7
+  ],
+  "cripto-q": [
+   "cripto-q.0efa91cd.mp3",
+   8.3
+  ],
+  "cripto-a": [
+   "cripto-a.6484621f.mp3",
+   5.9
+  ],
+  "flavia-p": [
+   "flavia-p.e8cf9c78.mp3",
+   50.3
+  ],
+  "flavia-m": [
+   "flavia-m.0f6f33aa.mp3",
+   20.7
+  ],
+  "flavia-q": [
+   "flavia-q.2edee3f8.mp3",
+   7.1
+  ],
+  "flavia-a": [
+   "flavia-a.6559eec3.mp3",
+   5.2
+  ],
+  "grafito-p": [
+   "grafito-p.a3f1b512.mp3",
+   39.6
+  ],
+  "grafito-m": [
+   "grafito-m.43e03f45.mp3",
+   16.8
+  ],
+  "grafito-q": [
+   "grafito-q.54049f50.mp3",
+   7.2
+  ],
+  "grafito-a": [
+   "grafito-a.7d800e73.mp3",
+   5.3
+  ],
+  "estadio-p": [
+   "estadio-p.f579bfc7.mp3",
+   36.0
+  ],
+  "estadio-m": [
+   "estadio-m.c1e8b670.mp3",
+   21.6
+  ],
+  "estadio-q": [
+   "estadio-q.b75fe55a.mp3",
+   7.4
+  ],
+  "estadio-a": [
+   "estadio-a.75ae1e89.mp3",
+   5.4
+  ],
+  "augusto-p": [
+   "augusto-p.2363dcbc.mp3",
+   37.5
+  ],
+  "augusto-m": [
+   "augusto-m.df56d3b1.mp3",
+   19.3
+  ],
+  "augusto-q": [
+   "augusto-q.3b1ed37c.mp3",
+   8.0
+  ],
+  "augusto-a": [
+   "augusto-a.1d8e43ea.mp3",
+   6.5
+  ],
+  "livia-p": [
+   "livia-p.9ecc771b.mp3",
+   40.6
+  ],
+  "livia-m": [
+   "livia-m.a5ca21bc.mp3",
+   15.1
+  ],
+  "livia-q": [
+   "livia-q.9684c4a3.mp3",
+   8.1
+  ],
+  "livia-a": [
+   "livia-a.9eeb5fac.mp3",
+   6.2
+  ],
+  "cabanas-p": [
+   "cabanas-p.598344fa.mp3",
+   44.0
+  ],
+  "cabanas-m": [
+   "cabanas-m.93a94a7e.mp3",
+   18.1
+  ],
+  "cabanas-q": [
+   "cabanas-q.330e833a.mp3",
+   7.6
+  ],
+  "cabanas-a": [
+   "cabanas-a.e8b30876.mp3",
+   5.1
+  ],
+  "ludus-p": [
+   "ludus-p.dc75aded.mp3",
+   36.2
+  ],
+  "ludus-m": [
+   "ludus-m.b26cab20.mp3",
+   19.2
+  ],
+  "ludus-q": [
+   "ludus-q.6fc96d1c.mp3",
+   8.6
+  ],
+  "ludus-a": [
+   "ludus-a.0afed1ac.mp3",
+   5.0
+  ],
+  "circo-p": [
+   "circo-p.8d9e81c7.mp3",
+   44.7
+  ],
+  "circo-m": [
+   "circo-m.f8d50fd4.mp3",
+   23.1
+  ],
+  "circo-q": [
+   "circo-q.e2771883.mp3",
+   6.7
+  ],
+  "circo-a": [
+   "circo-a.63798aa4.mp3",
+   6.0
+  ],
+  "campidoglio-p": [
+   "campidoglio-p.a3005c34.mp3",
+   39.5
+  ],
+  "campidoglio-m": [
+   "campidoglio-m.cdee8af0.mp3",
+   23.1
+  ],
+  "campidoglio-q": [
+   "campidoglio-q.612c13dc.mp3",
+   7.4
+  ],
+  "campidoglio-a": [
+   "campidoglio-a.ebec472d.mp3",
+   5.4
+  ],
+  "foros-p": [
+   "foros-p.38708996.mp3",
+   43.2
+  ],
+  "foros-m": [
+   "foros-m.c95a70c8.mp3",
+   19.5
+  ],
+  "foros-q": [
+   "foros-q.3ee4a036.mp3",
+   8.5
+  ],
+  "foros-a": [
+   "foros-a.574425c6.mp3",
+   5.0
+  ],
+  "trajano-p": [
+   "trajano-p.c336453b.mp3",
+   40.9
+  ],
+  "trajano-m": [
+   "trajano-m.4e00f557.mp3",
+   17.7
+  ],
+  "trajano-q": [
+   "trajano-q.bb24bef2.mp3",
+   7.2
+  ],
+  "trajano-a": [
+   "trajano-a.d901f4a0.mp3",
+   5.5
+  ],
+  "vittoriano-p": [
+   "vittoriano-p.b5f758c4.mp3",
+   38.3
+  ],
+  "vittoriano-m": [
+   "vittoriano-m.aa15e0fb.mp3",
+   20.8
+  ],
+  "vittoriano-q": [
+   "vittoriano-q.dc101459.mp3",
+   7.6
+  ],
+  "vittoriano-a": [
+   "vittoriano-a.5347ebd3.mp3",
+   5.3
   ],
   "popolo-p": [
    "popolo-p.608d98f0.mp3",
@@ -1113,6 +1353,46 @@
      "manual": false
     },
     {
+     "id": "regia",
+     "zona": "Foro Romano",
+     "t": "La Regia y las lanzas de Marte",
+     "lat": 41.89191,
+     "lon": 12.48643,
+     "r": 16,
+     "p": "Estos cimientos bajos, casi un rompecabezas de piedra, son la Regia. Según la tradición fue la casa de un rey, Numa Pompilio. Después fue la oficina del pontífice máximo, el jefe de la religión romana. Julio César tuvo ese cargo.\nDentro se guardaban las lanzas sagradas de Marte, el dios de la guerra. Si vibraban solas, era una señal malísima. Y cuentan que la noche antes del asesinato de César se oyó un gran estruendo de armas en su casa. Su mujer, Calpurnia, soñó que lo mataban y le rogó que no saliera. Él salió.",
+     "m": "El título de pontífice máximo no murió con Roma. Lo llevaron los emperadores, y con el tiempo pasó a los papas. Por eso, en muchas fachadas de Roma, junto al nombre de un papa, veréis las letras Pont Max. Buscadlas estos días: están por todas partes.",
+     "q": "¿Qué objetos de Marte se guardaban aquí?",
+     "o": [
+      "Lanzas",
+      "Coronas",
+      "Sandalias"
+     ],
+     "c": 0,
+     "a": "Lanzas. Y si se movían solas, mala señal.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "lapis",
+     "zona": "Foro Romano",
+     "t": "La piedra negra",
+     "lat": 41.89274,
+     "lon": 12.48505,
+     "r": 16,
+     "p": "Aquí, bajo una zona de pavimento oscuro, está uno de los rincones más antiguos y misteriosos del Foro: el Lapis Niger, la piedra negra. Los propios romanos ya no sabían bien qué era. Unos decían que la tumba de Rómulo. Otros, un lugar maldito.\nEn 1899 excavaron debajo y apareció un pequeño santuario con un bloque escrito en un latín tan antiguo que cuesta entenderlo. Es del siglo sexto antes de Cristo, más o menos. Se reconoce una palabra emparentada con rey, y parece amenazar a quien profane el lugar. O sea, un cartel de prohibido el paso de hace unos dos mil quinientos años.",
+     "m": "La inscripción está escrita de una forma rarísima: una línea va en un sentido y la siguiente en el contrario, como cuando se ara un campo. Ese sistema se llama bustrofedon, que en griego quiere decir como gira el buey.",
+     "q": "¿A quién creían algunos romanos enterrado aquí?",
+     "o": [
+      "A Nerón",
+      "A Rómulo",
+      "A Cleopatra"
+     ],
+     "c": 1,
+     "a": "A Rómulo, el fundador. Aunque otra leyenda dice que desapareció en medio de una tormenta.",
+     "tras": null,
+     "manual": false
+    },
+    {
      "id": "mirador",
      "zona": "Palatino",
      "t": "Mirador sobre el Foro",
@@ -1138,7 +1418,7 @@
      "t": "Palatino: donde nació Roma",
      "lat": 41.8885,
      "lon": 12.4867,
-     "r": 75,
+     "r": 34,
      "p": "Estáis en el Palatino, la colina donde, según la leyenda, empezó todo. Dos gemelos, Rómulo y Remo, abandonados en el río y amamantados por una loba. De mayores decidieron fundar una ciudad, pero discutieron sobre dónde. Rómulo trazó aquí el límite con un arado. Remo se burló y lo saltó. Y Rómulo lo mató. Era el 21 de abril del 753 antes de Cristo, y Roma celebra todavía ese día su cumpleaños.\nEs una leyenda, claro. Pero en esta misma colina los arqueólogos encontraron huellas de cabañas de la Edad del Hierro, más o menos de esa época. Algo de verdad había.\nCon el tiempo se convirtió en el barrio de los ricos. Aquí nació Augusto, y aquí vivió como emperador, en una casa bastante modesta. Los siguientes no fueron tan discretos. Lo que os rodea es sobre todo el palacio de Domiciano: salones, patios, fuentes, y hasta un jardín con forma de estadio.\nDomiciano vivía con tanto miedo a que lo mataran, que hizo forrar los pórticos con una piedra brillante como un espejo, para ver quién se acercaba por detrás. No le sirvió. Lo apuñalaron en su propia habitación.\nY una última cosa: de Palatium, el nombre de esta colina, viene la palabra palacio. Todos los palacios del mundo se llaman así por este.",
      "m": "Si os asomáis al lado sur, veréis una enorme pradera alargada: el Circo Máximo. Era la pista de carreras de carros, y dejaba pequeño al Coliseo: cabían quizá ciento cincuenta mil personas, y hay fuentes que hablan de muchas más.\nLa gran estrella fue Cayo Apuleyo Diocles, nacido en Lusitania, en nuestra península. Corrió veinticuatro años, ganó mil cuatrocientas sesenta y dos carreras y casi treinta y seis millones de sestercios. Hay quien ha calculado que sería el deportista mejor pagado de todos los tiempos.",
      "q": "¿Qué palabra viene del nombre de esta colina?",
@@ -1149,6 +1429,266 @@
      ],
      "c": 1,
      "a": "Palacio. De Palatium salió palacio, y también palace en inglés y palais en francés.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "cripto",
+     "zona": "Palatino",
+     "t": "El pasadizo y la muerte de Calígula",
+     "lat": 41.89002,
+     "lon": 12.48717,
+     "r": 26,
+     "p": "Por aquí corre un largo pasillo medio enterrado, el criptopórtico, de más de cien metros. Se suele atribuir a Nerón, y servía para moverse por los palacios a la sombra y sin ser visto.\nEn un pasadizo del palacio, no sabemos exactamente cuál, mataron a Calígula en enero del año 41. Volvía de unos espectáculos cuando lo rodearon sus propios guardias. Tenía veintiocho años.\nY ahora viene lo mejor. Un soldado que recorría el palacio vio unos pies asomando por debajo de una cortina. Era su tío Claudio, escondido y muerto de miedo. Claudio se tiró al suelo pensando que lo iban a matar. Y el soldado lo saludó como emperador.",
+     "m": "Claudio cojeaba y tartamudeaba, y su familia lo tenía por tonto. Quizá por eso seguía vivo: nadie lo veía como un rival. Resultó un emperador bastante trabajador. Conquistó buena parte de Britania y construyó acueductos y un gran puerto. Moraleja: cuidado con el que está callado detrás de la cortina.",
+     "q": "¿Dónde encontraron a Claudio?",
+     "o": [
+      "Detrás de una cortina",
+      "En el tejado",
+      "Dentro de un barril"
+     ],
+     "c": 0,
+     "a": "Detrás de una cortina, con los pies asomando. Y de ahí, al trono.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "flavia",
+     "zona": "Palatino",
+     "t": "La cena negra de Domiciano",
+     "lat": 41.8889,
+     "lon": 12.4867,
+     "r": 28,
+     "p": "Estáis en la parte oficial del palacio de Domiciano. Aquí había un salón del trono inmenso, un patio con una fuente octogonal en forma de laberinto, y un comedor para impresionar a cualquiera.\nY Domiciano sabía impresionar. El historiador Dion Casio cuenta que una noche invitó a varios senadores a cenar. La sala estaba pintada de negro. Los platos, negros. Junto a cada invitado, una losa con su nombre, como la de una tumba. Nadie se atrevía a hablar, salvo el emperador, que solo hablaba de muertes.\nVolvieron a casa temblando. Al rato llamaron a la puerta. Pensaron que era el verdugo. Y era un regalo: la losa, que resultó ser de plata, y los platos, carísimos. Una broma, según él.",
+     "m": "El arquitecto de este palacio se llamaba Rabirio, y es de los pocos arquitectos romanos cuyo nombre conocemos. Lo que hizo gustó tanto que los emperadores vivieron aquí durante unos tres siglos. Hoy vemos ladrillo, pero el ladrillo era el esqueleto. Encima iba mármol de colores traído de todo el Mediterráneo.",
+     "q": "¿De qué color era la sala de aquella cena?",
+     "o": [
+      "Roja",
+      "Negra",
+      "Dorada"
+     ],
+     "c": 1,
+     "a": "Negra, con losas de tumba y todo. Menuda cenita.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "grafito",
+     "zona": "Palatino",
+     "t": "El museo y el grafiti burlón",
+     "lat": 41.88825,
+     "lon": 12.4866,
+     "r": 20,
+     "p": "Este edificio es el Museo Palatino. Si entráis, buscad una cosa pequeña y fea que vale oro: un grafiti rascado en yeso.\nSe ve a un hombre delante de una cruz. En la cruz hay una figura con cabeza de burro. Y al lado, en griego y con mala letra, pone: Alexámenos adora a su dios.\nEs una burla contra un cristiano, hecha seguramente hacia el siglo tercero en un edificio del palacio donde quizá se formaban los sirvientes. Y es una de las imágenes más antiguas que existen de una crucifixión. O sea, que una de las primeras representaciones de Jesús en la cruz es un chiste cruel de un compañero.",
+     "m": "En otra sala del mismo edificio apareció otra frase que decía: Alexámenos, fiel. No sabemos si la escribió él mismo como respuesta, o un amigo. Pero a mucha gente le gusta pensar que fue su contestación. Corta, y sin insultar.",
+     "q": "¿Qué cabeza tiene la figura del grafiti?",
+     "o": [
+      "De león",
+      "De burro",
+      "De águila"
+     ],
+     "c": 1,
+     "a": "De burro. Era una burla corriente contra los cristianos.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "estadio",
+     "zona": "Palatino",
+     "t": "El estadio que era un jardín",
+     "lat": 41.8878,
+     "lon": 12.4878,
+     "r": 45,
+     "p": "Mirad abajo: un espacio larguísimo y hundido, con un extremo curvo. Parece una pista de carreras. Mide unos ciento sesenta metros. Y aun así, lo más probable es que fuera un jardín, con forma de hipódromo porque estaba de moda entre los muy ricos.\nImaginadlo con pórticos alrededor, fuentes, estatuas y setos. El emperador podía pasear, montar a caballo o ver algún espectáculo privado desde ese gran balcón curvo del lateral.\nEl recinto ovalado que se ve en un extremo es de siglos más tarde, cuando Roma ya no era lo que había sido.",
+     "m": "La tradición cristiana coloca cerca de aquí el martirio de san Sebastián, el soldado al que asaetearon. Lo que poca gente sabe es que, según el relato, sobrevivió a las flechas. Una mujer, Irene, lo curó. Y él volvió a plantarse ante el emperador para reprochárselo. La segunda vez lo mataron a golpes.",
+     "q": "¿Qué era seguramente este estadio?",
+     "o": [
+      "Un jardín",
+      "Un mercado",
+      "Un cuartel"
+     ],
+     "c": 0,
+     "a": "Un jardín de lujo con forma de pista. Caprichos de emperador.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "augusto",
+     "zona": "Palatino",
+     "t": "La casa de Augusto",
+     "lat": 41.88857,
+     "lon": 12.48533,
+     "r": 24,
+     "p": "Aquí vivió Augusto, el primer emperador, el hombre que mandaba en medio mundo. Y presumía de vivir con sencillez. Suetonio cuenta que durmió en la misma habitación durante más de cuarenta años, en una cama baja, y que llevaba ropa tejida por las mujeres de su familia.\nEra también propaganda. Roma había echado a sus reyes, y él no quería parecer uno. Aunque se puso la casa justo al lado de la cabaña de Rómulo y pegada a un templo de Apolo. Muy modesto no era.\nEn algunas salas se conservan pinturas con rojos vivísimos y arquitecturas fingidas que parecen decorados de teatro.",
+     "m": "Augusto era friolero. En invierno se ponía hasta cuatro túnicas debajo de una toga gruesa. Y le daban pánico las tormentas: llevaba encima una piel de foca, porque se creía que protegía de los rayos. Al morir preguntó a sus amigos si había representado bien la comedia de la vida.",
+     "q": "¿Qué llevaba Augusto contra los rayos?",
+     "o": [
+      "Una piel de foca",
+      "Un casco de oro",
+      "Un ajo"
+     ],
+     "c": 0,
+     "a": "Una piel de foca. El hombre más poderoso del mundo, escondiéndose de los truenos.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "livia",
+     "zona": "Palatino",
+     "t": "Livia, ¿esposa o envenenadora?",
+     "lat": 41.88921,
+     "lon": 12.48573,
+     "r": 22,
+     "p": "Esta es la llamada Casa de Livia, la mujer de Augusto. Se identificó gracias a una tubería de plomo con un nombre grabado, Julia Augusta, que es como se llamó ella después de morir su marido.\nLivia estuvo casada con Augusto más de cincuenta años y fue probablemente la mujer más poderosa de Roma. Y con mala fama. Los herederos de Augusto fueron muriendo uno tras otro, hasta que solo quedó Tiberio, el hijo de ella.\nDel propio Augusto corrió un rumor: que Livia untó con veneno los higos del árbol, porque él solo se fiaba de la fruta que cogía con sus manos. Pruebas, ninguna. Muchos historiadores creen que son chismes.",
+     "m": "Livia vivió hasta los ochenta y seis años, algo rarísimo entonces. Ella lo atribuía a beber cada día el mismo vino, de una zona del norte de Italia. Su nieto Claudio, el de la cortina, acabó declarándola diosa.",
+     "q": "Según el rumor, ¿dónde puso Livia el veneno?",
+     "o": [
+      "En el vino",
+      "En los higos",
+      "En el pan"
+     ],
+     "c": 1,
+     "a": "En los higos, y sin arrancarlos del árbol. Aunque seguramente es un chisme.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "cabanas",
+     "zona": "Palatino",
+     "t": "Las cabañas de Rómulo",
+     "lat": 41.88926,
+     "lon": 12.48487,
+     "r": 24,
+     "p": "Aquí no veréis mármol. Veréis agujeros en la roca. Y son de lo más emocionante de toda Roma. En esos agujeros se clavaban los postes de unas cabañas de barro y paja, de hacia el siglo octavo antes de Cristo. Justo la época en que la leyenda sitúa la fundación de la ciudad.\nLos romanos enseñaban aquí la cabaña de Rómulo. Era de paja y se estropeaba. Pero en vez de sustituirla por algo lujoso, la reparaban con los mismos materiales humildes, para que siguiera igual.\nY pensad en el contraste. A un paso, emperadores con palacios de mármol. Y en medio, una choza cuidada como un tesoro, para recordar de dónde venían.",
+     "m": "Al pie de esta ladera situaban la cueva de la loba que amamantó a Rómulo y Remo, el Lupercal. Cada febrero, unos jóvenes casi desnudos corrían por la zona dando latigazos con tiras de piel de cabra. Muchas mujeres se dejaban tocar, porque se creía que ayudaba a tener hijos.",
+     "q": "¿De qué era la cabaña de Rómulo?",
+     "o": [
+      "De mármol",
+      "De barro y paja",
+      "De ladrillo"
+     ],
+     "c": 1,
+     "a": "De barro y paja. Y la reparaban igual, sin lujos.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "ludus",
+     "zona": "Alrededores",
+     "t": "La escuela de gladiadores",
+     "lat": 41.88995,
+     "lon": 12.49495,
+     "r": 35,
+     "p": "Ese medio óvalo de ladrillo, hundido por debajo de la calle, es el Ludus Magnus, la mayor escuela de gladiadores de Roma. Lo que veis es parte de su pequeña arena de entrenamiento, rodeada de gradas, porque había aficionados que venían a ver los entrenamientos. Como hoy con el fútbol.\nAlrededor estaban las celdas donde dormían. Y un túnel llevaba directamente al Coliseo. No tenían ni que pisar la calle.\nComían muchas legumbres y cebada, hasta el punto de que los llamaban los comedores de cebada. Y tenían de los mejores médicos de la época.",
+     "m": "Entrenaban con espadas de madera contra un poste. Y cuando un gladiador ganaba su libertad, le entregaban precisamente eso, una espada de madera, el rudis. Algunos la recibían y volvían a luchar por dinero. Hubo uno, Flamma, del que se dice que la rechazó cuatro veces.",
+     "q": "¿Qué recibía un gladiador al quedar libre?",
+     "o": [
+      "Una espada de madera",
+      "Un caballo",
+      "Una corona de oro"
+     ],
+     "c": 0,
+     "a": "Una espada de madera. Humilde, pero valía la libertad.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "circo",
+     "zona": "Alrededores",
+     "t": "El Circo Máximo",
+     "lat": 41.886,
+     "lon": 12.4857,
+     "r": 120,
+     "p": "Parece solo un prado muy largo, pero este fue el mayor recinto de espectáculos de Roma: el Circo Máximo. Más de seiscientos metros de largo. Aquí corrían los carros. Siete vueltas, con giros brutales donde los accidentes eran parte del espectáculo. Los conductores llevaban las riendas atadas al cuerpo, y un cuchillo para cortarlas si volcaban.\nHabía equipos por colores, sobre todo azules y verdes, y la afición era tan fanática como la de un derbi.\nEn el centro se alzaban dos obeliscos egipcios. Uno está ahora en la Piazza del Popolo.\nY aquí, en las tiendas pegadas a las gradas, empezó una noche de julio del año 64 el gran incendio de Roma, el de Nerón.",
+     "m": "¿Tocaba Nerón la lira mientras Roma ardía? El violín, desde luego, no: no existía. El historiador Tácito dice que Nerón estaba fuera, en Anzio, y que al volver abrió sus jardines a la gente sin casa. Lo de que cantó mirando el fuego lo cuenta como un rumor. Eso sí, luego aprovechó el terreno quemado para hacerse un palacio.",
+     "q": "¿Cuántas vueltas daban los carros?",
+     "o": [
+      "Tres",
+      "Siete",
+      "Veinte"
+     ],
+     "c": 1,
+     "a": "Siete. Y las iban contando con unos grandes huevos y unos delfines.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "campidoglio",
+     "zona": "Alrededores",
+     "t": "El Capitolio y el caballo salvado",
+     "lat": 41.8933,
+     "lon": 12.4828,
+     "r": 38,
+     "p": "La plaza del Capitolio, diseñada por Miguel Ángel. El dibujo del suelo, con esa estrella dentro de un óvalo, también es idea suya, aunque no se terminó hasta el siglo veinte.\nEn el centro, a caballo, el emperador Marco Aurelio. Este es una copia, y el original está dentro, en los museos. Se salvó por un error. En la Edad Media fundían las estatuas de bronce paganas, pero creyeron que este era Constantino, el emperador cristiano. Y nadie se atrevió a tocarlo.\nDesde los lados del palacio del fondo hay una vista estupenda del Foro. No os la perdáis.",
+     "m": "Aquí ocurrió una de las historias más queridas de Roma. Una noche, los galos escalaban la colina en silencio para atacar por sorpresa. Los perros no ladraron. Pero las ocas sagradas de la diosa Juno armaron tal escándalo que despertaron a los defensores. Desde entonces, a las ocas se las honraba. A los perros, no.",
+     "q": "¿Qué animales salvaron el Capitolio?",
+     "o": [
+      "Los perros",
+      "Las ocas",
+      "Los gatos"
+     ],
+     "c": 1,
+     "a": "Las ocas, con sus graznidos. Los perros quedaron fatal.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "foros",
+     "zona": "Alrededores",
+     "t": "La avenida sobre los foros",
+     "lat": 41.8942,
+     "lon": 12.4866,
+     "r": 42,
+     "p": "A los lados de esta avenida están los Foros Imperiales. Cuando el viejo Foro se quedó pequeño, César hizo el suyo, y luego Augusto, Nerva y Trajano, cada uno al lado del anterior.\nLa avenida es mucho más moderna. La inauguró Mussolini en 1932, para desfilar entre la Roma antigua y su propio poder, con el Coliseo de fondo. Para abrirla derribaron un barrio entero, y miles de personas perdieron su casa. Y buena parte de los foros quedó enterrada otra vez debajo del asfalto.\nFijaos en el muro altísimo de piedra gris del fondo del Foro de Augusto. Lo levantaron para proteger el foro de los incendios del barrio popular que había detrás, la Subura.",
+     "m": "La Subura era ruidosa, pobre y peligrosa, con bloques de pisos altos y mal hechos. Y allí se crio Julio César, que era de familia noble, pero no de las más ricas. Hoy ese barrio se llama Monti y está lleno de cafés y tiendas bonitas. Está ahí detrás, por si os entra hambre.",
+     "q": "¿Quién abrió esta avenida en 1932?",
+     "o": [
+      "Napoleón",
+      "Mussolini",
+      "Garibaldi"
+     ],
+     "c": 1,
+     "a": "Mussolini. Quería un escenario para sus desfiles.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "trajano",
+     "zona": "Alrededores",
+     "t": "La Columna de Trajano",
+     "lat": 41.89577,
+     "lon": 12.4843,
+     "r": 38,
+     "p": "La Columna de Trajano es un cómic de piedra. Una tira de unos doscientos metros enrollada de abajo arriba, con más de dos mil quinientas figuras. Cuenta las guerras contra los dacios, en la actual Rumanía.\nBuscad a Trajano: aparece decenas de veces. Y fijaos en que hay menos batallas de las que uno espera. Se ve a los soldados construyendo, talando árboles, cruzando ríos. Roma ganaba también con pico y pala.\nTrajano nació en Itálica, al lado de Sevilla. Sus cenizas se guardaron en la base. Pero la estatua de arriba no es él: desde 1587 es san Pedro.",
+     "m": "Por dentro, la columna está hueca. Hay una escalera de caracol tallada en el propio mármol, con unos ciento ochenta y cinco escalones, iluminada por ventanitas diminutas. Intentad encontrarlas entre los soldados. Están muy bien disimuladas.",
+     "q": "¿Dónde nació Trajano?",
+     "o": [
+      "En Atenas",
+      "Cerca de Sevilla",
+      "En Egipto"
+     ],
+     "c": 1,
+     "a": "En Itálica, junto a Sevilla. Un paisano mandando en Roma.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "vittoriano",
+     "zona": "Alrededores",
+     "t": "La máquina de escribir",
+     "lat": 41.8946,
+     "lon": 12.4831,
+     "r": 42,
+     "p": "Ese monumento blanco descomunal es el Vittoriano, dedicado a Víctor Manuel segundo, el primer rey de la Italia unida. Se inauguró en 1911, y muchos romanos lo encuentran excesivo. Lo llaman la máquina de escribir, o la tarta nupcial.\nLa estatua del rey a caballo mide unos doce metros. Antes de cerrarla, montaron una mesa dentro de la barriga del caballo y brindaron allí unas veinte personas. Hay foto.\nBajo la diosa Roma está la tumba del soldado desconocido, un caído de la Primera Guerra Mundial sin identificar. Por eso hay siempre guardia y fuego encendido.",
+     "m": "Al soldado desconocido lo eligió una madre, María Bergamas, que había perdido a su hijo en la guerra y nunca encontró su cuerpo. Le pusieron delante once ataúdes sin nombre y ella señaló uno. El tren que lo trajo a Roma, en 1921, cruzó el país despacio, con la gente arrodillada junto a las vías.",
+     "q": "¿Qué hicieron dentro del caballo de bronce?",
+     "o": [
+      "Una comida",
+      "Una boda",
+      "Una misa"
+     ],
+     "c": 0,
+     "a": "Montaron una mesa y brindaron. En la barriga de un caballo.",
      "tras": null,
      "manual": false
     }
