@@ -1,6 +1,7 @@
 'use strict';
 const $=i=>document.getElementById(i),au=$('audio');
-let D,R,S=[],map,yo,circulo,pins={},pos=null,cur=null,parte='p',started=false,userPaused=false,cuenta=null,finUlt=0,vigila=null,lock=null,sintetica=false,rumbo=null,geoErr='';
+let D,R,S=[],map,yo,circulo,pins={},pos=null,cur=null,parte='p',started=false,userPaused=false,cuenta=null,finUlt=0,vigila=null,lock=null,sintetica=false,rumbo=null,geoErr='',sisPausa=false,tPausa=0,enZona=false,nFix=0,cand=null,tPeticion=0;
+const cortes=new Map();
 const CL='roma-oidas-v1';
 let oidas=new Set(),saltadas=new Map();
 try{oidas=new Set(JSON.parse(localStorage.getItem(CL)||'[]'))}catch{}
@@ -15,9 +16,10 @@ const sonando=()=>sintetica||(!au.paused&&!au.ended);
 
 /* ---- reproducción ---- */
 const TX={p:s=>s.p,m:s=>s.m,q:s=>`${s.q} ${s.o.join(', ')}.`,a:s=>s.a};
-function pon(clave,texto,titulo){
-  callaVoz();userPaused=false;
+function pon(clave,texto,titulo,desde=0){
+  callaVoz();userPaused=sisPausa=false;
   const f=D.audio[clave];au.src='audio/'+f[0];au.playbackRate=vel;au.defaultPlaybackRate=vel;
+  if(desde>3)au.addEventListener('loadedmetadata',()=>{au.currentTime=desde-3},{once:true});
   au.play().catch(e=>{if(e.name==='NotAllowedError'){userPaused=true;aviso('Toca el botón de reproducir para continuar.',[['Reproducir',()=>{ocultaAviso();au.play()}]])}});
   au.onerror=()=>habla(texto);
   if('mediaSession' in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:titulo,artist:'Audioguía de Roma',artwork:[{src:'icono.png',sizes:'512x512',type:'image/png'}]});
@@ -30,25 +32,28 @@ function habla(t){
 }
 function callaVoz(){if(sintetica){sintetica=false;speechSynthesis.cancel()}}
 function suena(s,p='p'){
-  paraCuenta();ocultaAviso();cur=s;parte=p;
+  // Si se deja una historia a medias, al volver sigue por donde iba
+  if(cur&&parte==='p'&&!au.ended&&!sintetica&&cur!==s&&au.currentTime>3)cortes.set(cur.id,au.currentTime);
+  paraCuenta();ocultaAviso();cur=s;parte=p;cand=null;enZona=!!pos&&cerca(s)<=1.1;
   if(p==='p'){$('quiz').hidden=true;$('hoja').scrollTop=0;ver('ahora')}
-  pon(`${s.id}-${p}`,TX[p](s),p==='m'?`${s.t}: más`:s.t);
+  const d=p==='p'&&cortes.get(s.id)||0;if(p==='p')cortes.delete(s.id);
+  pon(`${s.id}-${p}`,TX[p](s),p==='m'?`${s.t}: más`:s.t,d);
   pinta();
 }
 function acabo(){
   finUlt=Date.now();
-  if(cur&&parte==='p'){oidas.add(cur.id);guarda()}
+  if(cur&&parte==='p')oidas.add(cur.id);else if(!cur)oidas.add(R.intro);guarda();
   pinta();setTimeout(tic,1200);
 }
 au.addEventListener('ended',acabo);
 ['play','pause','playing'].forEach(e=>au.addEventListener(e,pinta));
-// Pausa desde los cascos, una llamada o Siri: cuenta como pausa del usuario
-au.addEventListener('pause',()=>{if(!au.ended)userPaused=true});au.addEventListener('play',()=>{userPaused=false});
+// La cámara, una llamada o Siri paran el audio: no es una pausa del usuario y la guía sigue atenta
+au.addEventListener('pause',()=>{if(!au.ended&&!userPaused)sisPausa=true});au.addEventListener('play',()=>{userPaused=sisPausa=false});
 au.addEventListener('timeupdate',()=>{if(au.duration&&!arrastra)$('barra').value=au.currentTime/au.duration*100});
 let arrastra=false,vel=1;
 $('barra').oninput=()=>arrastra=true;$('barra').onchange=e=>{if(au.duration)au.currentTime=e.target.value/100*au.duration;arrastra=false};
 const salta=n=>{if(au.duration)au.currentTime=Math.max(0,Math.min(au.duration-.2,au.currentTime+n))};
-function pausa(){userPaused=true;paraCuenta();ocultaAviso();if(sintetica)callaVoz();au.pause();pinta()}
+function pausa(){userPaused=true;tPausa=Date.now();paraCuenta();ocultaAviso();if(sintetica)callaVoz();au.pause();pinta()}
 function sigue(){
   if(cuenta)return cuenta.ya();
   if(!cur&&au.ended){const c=proxima();return c&&suena(c.s)}
@@ -72,27 +77,50 @@ function proxima(){
   return l.map(s=>({s,d:dist(pos,s)})).sort((a,b)=>Math.max(0,a.d-a.s.r)-Math.max(0,b.d-b.s.r)||a.d/a.s.r-b.d/b.s.r)[0];
 }
 const libre=s=>!oidas.has(s.id)&&!((saltadas.get(s.id)||0)>Date.now());
+const fiable=()=>pos&&pos.acc<=70&&Date.now()-pos.t<45000;
+const cerca=s=>dist(pos,s)/(s.r+Math.min(pos.acc,25)*.4); // hasta 1: estás en la parada
 function aqui(){
-  const sala=cur&&oidas.has(cur.id)&&S.find(s=>s.manual&&s.tras===cur.id&&libre(s));
-  if(sala&&(!pos||pos.acc>70||dist(pos,sala)<150))return sala;
-  if(!pos||pos.acc>70||Date.now()-pos.t>60000)return null;
-  const m=Math.min(pos.acc,25)*.4;
-  return S.filter(s=>!oidas.has(s.id)&&listo(s)&&s!==cur&&libre(s))
-    .map(s=>({s,k:dist(pos,s)/(s.r+m)})).filter(x=>x.k<=1).sort((a,b)=>a.k-b.k)[0]?.s||null;
+  if(fiable()){
+    const x=S.filter(s=>!s.manual&&listo(s)&&s!==cur&&libre(s)).map(s=>({s,k:cerca(s)})).filter(x=>x.k<=1).sort((a,b)=>a.k-b.k)[0];
+    if(x)return x.s;
+  }
+  // Interiores: el GPS no distingue salas ni plantas, así que solo se ofrecen
+  return S.find(s=>s.manual&&listo(s)&&s!==cur&&libre(s)&&(fiable()?cerca(s)<=1.5:cur&&s.tras===cur.id))||null;
+}
+/* ¿Hemos dejado atrás lo que suena y estamos ya en otra parada? Dos lecturas seguidas, para no saltar por un rebote del GPS */
+function cambiaDeSitio(s){
+  if(!fiable()||s.manual||cerca(s)>.8)return false;
+  if(cur?!(enZona&&cerca(cur)>=.85):!oidas.has(R.intro))return false;
+  if(cand?.s!==s){cand={s,n:nFix};return false}
+  return nFix>cand.n;
 }
 let ofrecida=null;
 function tic(){
-  if(!started)return;pinta();
+  if(!started)return;refresca();pinta();
   const s=aqui();
-  if(cuenta){if(!s||s!==cuenta.s){const q=cuenta.s;if(!pos||dist(pos,q)>q.r*1.5+25){paraCuenta();ocultaAviso()}}return}
+  if(cuenta){const q=cuenta.s;if(fiable()&&cerca(q)>1.2){paraCuenta();ocultaAviso()}else return}
   if(!s){if(ofrecida){ofrecida=null;ocultaAviso()}return}
-  const ocupado=sonando(),enReto=!$('quiz').hidden&&!$('quiz').querySelector('.ok');
-  if(ocupado||userPaused||enReto||s.manual||!$('auto').checked){
-    if(ofrecida!==s.id&&!(ocupado&&!cur)){ofrecida=s.id;aviso(s.manual?`Cuando lleguéis: ${s.t}`:`Estás en: ${s.t}`,[[ocupado?'Cambiar a esta':'Escuchar',()=>suena(s)],['Ahora no',()=>descarta(s)]])}
+  const auto=$('auto').checked&&!s.manual;
+  if(sonando()){
+    if(auto&&cambiaDeSitio(s))return suena(s);
+    if(cur&&ofrecida!==s.id)ofrece(s,'Cambiar a esta');
     return;
   }
-  arranca(s,Date.now()-finUlt<15000?15:5);
+  // La pausa y el reto valen para la parada donde estás, no para el resto del paseo
+  const enReto=!$('quiz').hidden&&!$('quiz').querySelector('.ok')&&cur&&fiable()&&cerca(cur)<=1&&Date.now()-finUlt<60000;
+  const callada=userPaused&&(Date.now()-tPausa<60000||cur&&(!fiable()||cerca(cur)<.85));
+  if(!auto||callada||enReto){if(ofrecida!==s.id)ofrece(s,'Escuchar');return}
+  arranca(s,userPaused?10:cur&&fiable()&&cerca(cur)<.85&&Date.now()-finUlt<15000?12:4);
 }
+function ofrece(s,b){ofrecida=s.id;aviso(s.manual?`Cuando lleguéis: ${s.t}`:`Estás en: ${s.t}`,[[b,()=>suena(s)],['Ahora no',()=>descarta(s)]])}
+/* Botón «¿Qué es esto?»: lo más cercano, se haya oído o no */
+function queEsEsto(){
+  if(!fiable())return aviso('Aún no sé bien dónde estás. Espera unos segundos a cielo abierto.',[['Vale',ocultaAviso]]);
+  const s=S.filter(s=>!s.manual).sort((a,b)=>(cerca(a)<=1?cerca(a):1+dist(pos,a))-(cerca(b)<=1?cerca(b):1+dist(pos,b)))[0];
+  if(cerca(s)<=1.3)return suena(s);
+  aviso(`Lo más cercano: ${s.t}, a ${metros(dist(pos,s))} ${hacia(s)}`,[['Escuchar ya',()=>suena(s)],['Cerrar',ocultaAviso]]);
+}
+$('esto').onclick=queEsEsto;
 function descarta(s){saltadas.set(s.id,Date.now()+10*60000);ofrecida=null;paraCuenta();ocultaAviso();pinta()}
 function arranca(s,n){
   ofrecida=null;const t0=Date.now();
@@ -115,7 +143,9 @@ function pinta(){
   else if(!c)d='Habéis completado la ruta.';
   else if(c.d>3000)d=`Estás a ${metros(c.d)} de ${c.s.t}. Puedes tocar cualquier parada.`;
   else d=c.d<=c.s.r?`Siguiente, aquí mismo: ${c.s.t}`:`Siguiente: ${c.s.t}, a ${metros(c.d)} ${hacia(c.s)}`;
-  if(pos&&pos.acc>70)d+=' (GPS poco preciso)';
+  if(pos&&pos.acc>500)d='El iPhone solo da tu zona aproximada. Activa «Ubicación exacta» en Ajustes > Privacidad y seguridad > Localización > Sitios web de Safari.';
+  else if(pos&&!fiable())d='Afinando tu posición…';
+  else if(pos)d+=` (GPS ±${Math.round(pos.acc)} m)`;
   $('donde').textContent=d;
   $('titulo').textContent=cur?cur.t:R.nombre;$('extra').hidden=!cur;
   const t=cur?(parte==='m'?cur.m:cur.p):R.texto;if($('texto').textContent!==t)$('texto').textContent=t;
@@ -139,18 +169,28 @@ let seguir=true;
 function gps(){
   if(!navigator.geolocation){geoErr='Este navegador no da la ubicación. Toca las paradas a mano.';return}
   if(vigila!=null)navigator.geolocation.clearWatch(vigila);
-  vigila=navigator.geolocation.watchPosition(p=>{
-    geoErr='';const c=p.coords;pos={lat:c.latitude,lon:c.longitude,acc:c.accuracy,t:Date.now()};
+  vigila=navigator.geolocation.watchPosition(fijo,fallo,{enableHighAccuracy:true,maximumAge:0,timeout:20000});
+}
+function fijo(p){
+    geoErr='';nFix++;const c=p.coords;pos={lat:c.latitude,lon:c.longitude,acc:c.accuracy,t:Date.now()};
     const ll=[pos.lat,pos.lon];
     if(!yo){yo=L.marker(ll,{icon:L.divIcon({className:'yo',iconSize:[22,22]}),zIndexOffset:1000,interactive:false}).addTo(map);circulo=L.circle(ll,{radius:c.accuracy,weight:0,fillOpacity:.12,interactive:false}).addTo(map)}
     yo.setLatLng(ll);circulo.setLatLng(ll).setRadius(c.accuracy);
     if(seguir&&S.some(s=>dist(pos,s)<1500))map.setView(ll,Math.max(map.getZoom(),17));
     tic();
-  },e=>{geoErr=e.code===1?'Sin permiso de ubicación. Actívalo en Ajustes > Privacidad > Localización > Safari, o toca las paradas a mano.':'No encuentro el GPS. Sal a cielo abierto o toca las paradas a mano.';pinta()},{enableHighAccuracy:true,maximumAge:2000,timeout:20000});
+}
+function fallo(e){geoErr=e.code===1?'Sin permiso de ubicación. Actívalo en Ajustes > Privacidad > Localización > Safari, o toca las paradas a mano.':'No encuentro el GPS. Sal a cielo abierto o toca las paradas a mano.';pinta()}
+/* Si el iPhone deja de mandar posiciones, se piden otra vez */
+function refresca(){
+  if(document.visibilityState!=='visible'||geoErr.startsWith('Sin permiso')||!pos||Date.now()-pos.t<12000||Date.now()-tPeticion<12000)return;
+  tPeticion=Date.now();if(Date.now()-pos.t>30000)gps();
+  navigator.geolocation.getCurrentPosition(fijo,()=>{},{enableHighAccuracy:true,maximumAge:0,timeout:10000});
 }
 $('centrar').onclick=()=>{seguir=true;if(pos)map.setView([pos.lat,pos.lon],18);else gps()};
 async function despierta(){try{if('wakeLock' in navigator&&document.visibilityState==='visible')lock=await navigator.wakeLock.request('screen')}catch{}}
-document.addEventListener('visibilitychange',()=>{if(started&&document.visibilityState==='visible'){despierta();gps();tic()}});
+document.addEventListener('visibilitychange',()=>{if(started&&document.visibilityState==='visible'){
+  despierta();if(pos)pos.t=0; // la posición de antes de bloquear ya no vale
+  gps();if(sisPausa&&au.src)au.play().catch(()=>{});tic()}});
 function brujula(){
   const on=e=>{const h=e.webkitCompassHeading;if(h!=null&&h>=0)rumbo=h};
   try{const O=window.DeviceOrientationEvent;if(O?.requestPermission)O.requestPermission().then(r=>r==='granted'&&addEventListener('deviceorientation',on)).catch(()=>{});}catch{}
@@ -164,7 +204,7 @@ function empieza(ruta){
   map.fitBounds(ps.map(s=>[s.lat,s.lon]),{padding:[24,24]});
   brujula();gps();despierta();setInterval(tic,2000);pinta();
 }
-fetch('rutas.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+fetch('rutas.json?v=3').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   D=d;
   map=L.map('mapa',{zoomControl:false}).setView([41.9,12.485],14);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);

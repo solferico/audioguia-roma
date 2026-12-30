@@ -689,7 +689,8 @@
      ],
      "c": 1,
      "a": "Nada. Era gratis. El espectáculo lo pagaba el emperador, que así se ganaba el cariño del pueblo. El poeta Juvenal lo resumió en dos palabras: pan y circo.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "gradas",
@@ -708,7 +709,8 @@
      ],
      "c": 0,
      "a": "Vomitorios. Y no, no tenían nada que ver con vomitar la comida. Se llamaban así porque parecía que el edificio escupía a la gente hacia fuera.",
-     "tras": "coliseo"
+     "tras": "coliseo",
+     "manual": true
     },
     {
      "id": "arena",
@@ -727,7 +729,8 @@
      ],
      "c": 1,
      "a": "Montacargas y trampillas. En unas obras modernas se reconstruyó uno de esos ascensores, de madera, y funciona. Hacía falta un buen grupo de hombres empujando a la vez para moverlo.",
-     "tras": "gradas"
+     "tras": "gradas",
+     "manual": true
     },
     {
      "id": "gladiadores",
@@ -746,7 +749,8 @@
      ],
      "c": 2,
      "a": "Cebada y legumbres. Los llamaban los comedores de cebada. El estudio de sus huesos, en un cementerio de gladiadores de Éfeso, en Turquía, confirma una dieta casi vegetariana.",
-     "tras": "arena"
+     "tras": "arena",
+     "manual": true
     },
     {
      "id": "despues",
@@ -765,7 +769,8 @@
      ],
      "c": 0,
      "a": "Un terremoto, el de 1349. El lado norte aguantó mejor porque sus cimientos están sobre un terreno más firme.",
-     "tras": "gladiadores"
+     "tras": "gladiadores",
+     "manual": true
     },
     {
      "id": "constantino",
@@ -784,7 +789,8 @@
      ],
      "c": 1,
      "a": "Mucha es reciclada. Los expertos llaman a eso expolio. Quizá fue por falta de tiempo, o quizá para que Constantino pareciera heredero de los buenos emperadores.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "coloso",
@@ -803,7 +809,8 @@
      ],
      "c": 1,
      "a": "Veinticuatro. Y la trasladaron de pie, sin tumbarla. Una mudanza de las que no se olvidan.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "venus",
@@ -822,7 +829,8 @@
      ],
      "c": 0,
      "a": "Amor. Y por eso Venus, la diosa del amor, comparte templo con la diosa Roma.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "tito",
@@ -841,7 +849,8 @@
      ],
      "c": 1,
      "a": "Siete. El de nueve brazos es otro, el que se enciende en la fiesta judía de Janucá.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "majencio",
@@ -860,7 +869,8 @@
      ],
      "c": 1,
      "a": "Para juicios y negocios. Las iglesias copiaron la forma del edificio más tarde.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "romulo",
@@ -879,7 +889,8 @@
      ],
      "c": 0,
      "a": "Pimienta y especias. El chocolate y los tomates no podían ser: vienen de América, y faltaban más de mil años para que llegaran. Sí, los romanos vivieron sin salsa de tomate.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "faustina",
@@ -898,7 +909,8 @@
      ],
      "c": 1,
      "a": "El suelo estaba a esa altura. El Foro quedó enterrado bajo metros de tierra, y durante siglos aquí pastaron vacas.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "vestales",
@@ -917,7 +929,8 @@
      ],
      "c": 1,
      "a": "Treinta. Entraban de niñas y podían salir cerca de los cuarenta, ricas y libres.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "cesar",
@@ -936,7 +949,8 @@
      ],
      "c": 1,
      "a": "Junto al teatro de Pompeyo. En el Coliseo era imposible: faltaba más de un siglo para que existiera.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "castor",
@@ -955,7 +969,8 @@
      ],
      "c": 1,
      "a": "Dientes, y casi todos con caries. Todo apunta a que en uno de los locales trabajaba un sacamuelas.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "emilia",
@@ -974,7 +989,8 @@
      ],
      "c": 1,
      "a": "Monedas fundidas. El bronce, con el tiempo, se pone verde, como las estatuas de los parques.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "curia",
@@ -993,7 +1009,8 @@
      ],
      "c": 1,
      "a": "Caminando hacia un lado u otro. Literalmente, tomaban partido.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "julia",
@@ -1012,7 +1029,8 @@
      ],
      "c": 0,
      "a": "Tableros de juego. Y si encontráis uno, pensad que alguien estuvo sentado justo ahí, aburrido, hace casi dos mil años.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "focas",
@@ -1031,7 +1049,8 @@
      ],
      "c": 0,
      "a": "El Campo de las Vacas, Campo Vaccino. Hay pinturas antiguas donde se ven las columnas medio enterradas y el ganado pastando alrededor.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "rostra",
@@ -1050,7 +1069,8 @@
      ],
      "c": 1,
      "a": "El espolón de un barco de guerra. Los de los enemigos vencidos decoraban esta tribuna.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "severo",
@@ -1069,7 +1089,8 @@
      ],
      "c": 0,
      "a": "Geta, el hermano asesinado. Hoy llamamos a ese castigo damnatio memoriae, la condena de la memoria.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "saturno",
@@ -1088,7 +1109,8 @@
      ],
      "c": 1,
      "a": "El tesoro del Estado. Un templo era la mejor caja fuerte: robar allí era robarle a un dios.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "mirador",
@@ -1107,7 +1129,8 @@
      ],
      "c": 1,
      "a": "Capri. Once años mandando órdenes desde una villa con vistas al mar.",
-     "tras": null
+     "tras": null,
+     "manual": false
     },
     {
      "id": "palatino",
@@ -1126,7 +1149,8 @@
      ],
      "c": 1,
      "a": "Palacio. De Palatium salió palacio, y también palace en inglés y palais en francés.",
-     "tras": null
+     "tras": null,
+     "manual": false
     }
    ]
   },
