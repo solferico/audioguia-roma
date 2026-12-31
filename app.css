@@ -54,3 +54,9 @@ body.museo #hoja{grid-row:2;padding-top:env(safe-area-inset-top)}body.museo #pla
 #foto{display:block;width:100%;max-height:46dvh;object-fit:contain;background:#210716;border-radius:12px;margin-bottom:12px}
 #luego h2{font:400 26px Forum,Georgia,serif;margin:20px 0 8px}#luego .obra{width:100%;flex-direction:row;align-items:center;padding:0}#luego .obra img{width:110px;flex:none}
 .salir{width:100%;margin:24px 0 12px}#obras a{color:#6b4259;font-size:15px}
+
+/* Elegir sala */
+#obras h3{font-size:15px;font-weight:400;color:#6b4259;margin:10px 0 6px}
+.salas{display:flex;flex-wrap:wrap;gap:8px}.salas button{min-width:52px;min-height:44px;padding:8px 12px}
+.salas [aria-pressed=true]{background:#4a1031;color:#fff}
+.obra.sinfoto{justify-content:center;min-height:120px;padding:12px 0}.pasa{width:100%;margin-top:16px}

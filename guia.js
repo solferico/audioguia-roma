@@ -26,25 +26,35 @@ function saleMuseo(){museo=false;document.body.classList.remove('museo');map.inv
 let bajando=false;
 async function bajaObras(){
   if(bajando)return;bajando=true;
-  for(const k of ['p','q','a','m'])for(const s of obras()){const c=`${s.id}-${k}`;if(enMano[c])continue;
+  for(const k of ['p','m','q','a'])for(const s of [...obras()].sort((a,b)=>(b.sala===sala)-(a.sala===sala))){const c=`${s.id}-${k}`;if(enMano[c])continue;
     try{const x=await fetch('audio/'+D.audio[c][0]);if(x.ok)enMano[c]=URL.createObjectURL(await x.blob())}catch{}}
   bajando=false;
 }
 function tarjeta(s){
   const b=document.createElement('button');b.className='obra'+(oidas.has(s.id)?' oida':'')+(s===cur?' act':'');b.dataset.id=s.id;
-  const i=new Image();i.src=`obras/${s.id}.jpg`;i.alt='';
-  b.append(i,Object.assign(document.createElement('span'),{textContent:s.t}));
+  if(!s.sinfoto){const i=new Image();i.loading='lazy';i.src=`obras/${s.id}.jpg`;i.alt='';b.append(i)}else b.classList.add('sinfoto');
+  b.append(Object.assign(document.createElement('span'),{textContent:s.t}));
   b.append(Object.assign(document.createElement('small'),{textContent:s.sala+(oidas.has(s.id)?', oída':'')}));
   b.onclick=()=>{if(!museo)entraMuseo();suena(s)};return b;
 }
-let ultObras='';
+let ultObras='',sala='';
+const salas=()=>[...new Set(obras().map(s=>s.sala))];
+// Se elige la sala donde estáis y salen solo sus obras: más de cien fotos seguidas no hay quien las recorra
+function eligeSala(n){sala=n;ver('obras');$('hoja').scrollTop=0}
 function pintaObras(){
-  const k=[...oidas].join()+cur?.id;if(k===ultObras)return;ultObras=k;
-  const L=$('obras');L.replaceChildren(Object.assign(document.createElement('p'),{textContent:'Toca la foto de la obra que tengas delante.'}));
-  let planta='',g;
-  for(const s of obras()){if(s.zona!==planta){planta=s.zona;const h=document.createElement('h2');h.textContent=planta;g=document.createElement('div');g.className='rejilla';L.append(h,g)}g.append(tarjeta(s))}
-  const b=document.createElement('button');b.className='salir';b.textContent='Salir del museo y volver al mapa';b.onclick=saleMuseo;
-  const c=document.createElement('a');c.href='creditos.html';c.target='_blank';c.textContent='Créditos de las fotos';L.append(b,c);
+  const T=salas();if(!T.includes(sala))sala=T[0];
+  const k=[...oidas].join()+cur?.id+sala;if(k===ultObras)return;ultObras=k;
+  const L=$('obras'),el=(t,x,c)=>Object.assign(document.createElement(t),{textContent:x,className:c||''});
+  L.replaceChildren(el('p','¿En qué sala estáis?'));
+  let planta='',f;
+  for(const n of T){const z=obras().find(s=>s.sala===n).zona;
+    if(z!==planta){planta=z;f=el('div','','salas');L.append(el('h3',z),f)}
+    const b=el('button',n.replace(/^Sala (?=[IVX])/,''));b.dataset.sala=n;b.setAttribute('aria-label',n);b.setAttribute('aria-pressed',n===sala);b.onclick=()=>eligeSala(n);f.append(b)}
+  const O=obras().filter(s=>s.sala===sala),g=el('div','','rejilla'),h=el('h2',sala);h.append(el('small',`${O.length} obras`));
+  g.append(...O.map(tarjeta));L.append(h,g);
+  const i=T.indexOf(sala);if(T[i+1]){const b=el('button','Pasar a '+T[i+1],'pasa');b.onclick=()=>eligeSala(T[i+1]);L.append(b)}
+  const b=el('button','Salir del museo y volver al mapa','salir');b.onclick=saleMuseo;
+  const c=el('a','Créditos de las fotos');c.href='creditos.html';c.target='_blank';L.append(b,c);
 }
 
 /* ---- reproducción ---- */
@@ -67,7 +77,7 @@ function callaVoz(){if(sintetica){sintetica=false;speechSynthesis.cancel()}}
 function suena(s,p='p'){
   // Si se deja una historia a medias, al volver sigue por donde iba
   if(cur&&parte==='p'&&!au.ended&&!sintetica&&cur!==s&&au.currentTime>3)cortes.set(cur.id,au.currentTime);
-  paraCuenta();ocultaAviso();cur=s;parte=p;cand=null;enZona=!!pos&&cerca(s)<=1.1;
+  paraCuenta();ocultaAviso();cur=s;parte=p;if(s.obra)sala=s.sala;cand=null;enZona=!!pos&&cerca(s)<=1.1;
   if(p==='p'){$('quiz').hidden=true;$('hoja').scrollTop=0;ver('ahora')}
   const d=p==='p'&&cortes.get(s.id)||0;if(p==='p')cortes.delete(s.id);
   pon(`${s.id}-${p}`,TX[p](s),p==='m'?`${s.t}: más`:s.t,d);
@@ -198,7 +208,7 @@ function pinta(){
   else if(pos)d+=` (GPS ±${Math.round(pos.acc)} m)`;
   if(museo)d=`Dentro de la Galleria: ${obras().filter(s=>oidas.has(s.id)).length} de ${obras().length} obras oídas`;
   $('donde').textContent=d;
-  const f=$('foto'),o=cur?.obra;f.hidden=!o;if(o&&f.dataset.id!==cur.id){f.dataset.id=cur.id;f.src=`obras/${cur.id}.jpg`;f.alt=cur.t}
+  const f=$('foto'),o=cur?.obra;f.hidden=!o||!!cur.sinfoto;if(o&&!cur.sinfoto&&f.dataset.id!==cur.id){f.dataset.id=cur.id;f.src=`obras/${cur.id}.jpg`;f.alt=cur.t}
   const n=museo&&o&&siguienteObra(),v=$('luego');v.hidden=!n;
   if(n&&v.dataset.id!==n.id){v.dataset.id=n.id;v.replaceChildren(Object.assign(document.createElement('h2'),{textContent:n.sala===cur.sala?'También en esta sala':`Siguiente: ${n.sala}`}),tarjeta(n))}
   if(!$('obras').hidden)pintaObras();
@@ -286,7 +296,7 @@ function empieza(ruta){
   map.fitBounds(ps.map(s=>[s.lat,s.lon]),{padding:[24,24]});
   brujula();gps();despierta();setInterval(tic,2000);pinta();
 }
-fetch('rutas.json?v=9').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+fetch('rutas.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   D=d;
   map=L.map('mapa',{zoomControl:false}).setView([41.9,12.485],14);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
