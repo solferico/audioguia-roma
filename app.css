@@ -57,6 +57,6 @@ body.museo #hoja{grid-row:2;padding-top:env(safe-area-inset-top)}body.museo #pla
 
 /* Elegir sala */
 #obras h3{font-size:15px;font-weight:400;color:#6b4259;margin:10px 0 6px}
-.salas{display:flex;flex-wrap:wrap;gap:8px}.salas button{min-width:52px;min-height:44px;padding:8px 12px}
+.salas{display:flex;gap:8px;overflow-x:auto;margin:0 -16px;padding:2px 16px 6px}.salas button{flex:none;min-width:52px;min-height:44px;padding:8px 12px}
 .salas [aria-pressed=true]{background:#4a1031;color:#fff}
 .obra.sinfoto{justify-content:center;min-height:120px;padding:12px 0}.pasa{width:100%;margin-top:16px}

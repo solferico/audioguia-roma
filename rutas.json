@@ -969,7 +969,7 @@
    6.6
   ],
   "a-batalla-p": [
-   "a-batalla-p.52933c43.mp3",
+   "a-batalla-p.522f5208.mp3",
    47.1
   ],
   "a-batalla-m": [
@@ -1005,8 +1005,8 @@
    42.6
   ],
   "a-cerbero-m": [
-   "a-cerbero-m.a362f892.mp3",
-   21.0
+   "a-cerbero-m.01171396.mp3",
+   21.9
   ],
   "a-cerbero-q": [
    "a-cerbero-q.132e0397.mp3",
@@ -1021,8 +1021,8 @@
    49.4
   ],
   "a-pescador-m": [
-   "a-pescador-m.355fccbf.mp3",
-   19.1
+   "a-pescador-m.61541579.mp3",
+   18.8
   ],
   "a-pescador-q": [
    "a-pescador-q.627ad7db.mp3",
@@ -1117,8 +1117,8 @@
    41.5
   ],
   "a-adriano-m": [
-   "a-adriano-m.817003af.mp3",
-   22.8
+   "a-adriano-m.2d0eeb81.mp3",
+   20.8
   ],
   "a-adriano-q": [
    "a-adriano-q.32de8de6.mp3",
@@ -1143,6 +1143,22 @@
   "a-dioniso-a": [
    "a-dioniso-a.39c6ae3a.mp3",
    6.9
+  ],
+  "t-salon-p": [
+   "t-salon-p.07196e27.mp3",
+   56.7
+  ],
+  "t-salon-m": [
+   "t-salon-m.63cb72c8.mp3",
+   21.4
+  ],
+  "t-salon-q": [
+   "t-salon-q.9737a79a.mp3",
+   9.4
+  ],
+  "t-salon-a": [
+   "t-salon-a.4f096b64.mp3",
+   6.4
   ],
   "paulina-p": [
    "paulina-p.f02264c5.mp3",
@@ -1239,6 +1255,22 @@
   "b-musas-a": [
    "b-musas-a.0cb68a67.mp3",
    6.1
+  ],
+  "t-uno-p": [
+   "t-uno-p.bbf2b1b9.mp3",
+   54.6
+  ],
+  "t-uno-m": [
+   "t-uno-m.98a4b1d8.mp3",
+   21.5
+  ],
+  "t-uno-q": [
+   "t-uno-q.6e91575b.mp3",
+   8.1
+  ],
+  "t-uno-a": [
+   "t-uno-a.3c9abe72.mp3",
+   5.1
   ],
   "david-p": [
    "david-p.a29063e2.mp3",
@@ -1352,6 +1384,22 @@
    "b-herculillo-a.6631e7ce.mp3",
    6.3
   ],
+  "t-dos-p": [
+   "t-dos-p.2dee34e1.mp3",
+   55.6
+  ],
+  "t-dos-m": [
+   "t-dos-m.10429341.mp3",
+   21.6
+  ],
+  "t-dos-q": [
+   "t-dos-q.125731bf.mp3",
+   7.2
+  ],
+  "t-dos-a": [
+   "t-dos-a.2ed1a35c.mp3",
+   5.5
+  ],
   "apolo-p": [
    "apolo-p.112ec6a7.mp3",
    90.0
@@ -1446,6 +1494,22 @@
   ],
   "c-venusmarte-a": [
    "c-venusmarte-a.b9feac0e.mp3",
+   5.8
+  ],
+  "t-tres-p": [
+   "t-tres-p.4a53d90f.mp3",
+   55.2
+  ],
+  "t-tres-m": [
+   "t-tres-m.a4c3d3ca.mp3",
+   23.9
+  ],
+  "t-tres-q": [
+   "t-tres-q.a8799a4f.mp3",
+   6.7
+  ],
+  "t-tres-a": [
+   "t-tres-a.42afea5d.mp3",
    5.8
   ],
   "proserpina-p": [
@@ -1560,6 +1624,22 @@
    "c-dragones-a.cd57eadf.mp3",
    4.0
   ],
+  "t-cuatro-p": [
+   "t-cuatro-p.bb62f03c.mp3",
+   50.9
+  ],
+  "t-cuatro-m": [
+   "t-cuatro-m.bd9680ba.mp3",
+   23.2
+  ],
+  "t-cuatro-q": [
+   "t-cuatro-q.66bf6453.mp3",
+   7.2
+  ],
+  "t-cuatro-a": [
+   "t-cuatro-a.24b7c5c7.mp3",
+   4.8
+  ],
   "hermafrodita-p": [
    "hermafrodita-p.a1fb5a93.mp3",
    43.9
@@ -1655,6 +1735,22 @@
   "d-templo-a": [
    "d-templo-a.d747051e.mp3",
    6.8
+  ],
+  "t-cinco-p": [
+   "t-cinco-p.a62ec966.mp3",
+   54.2
+  ],
+  "t-cinco-m": [
+   "t-cinco-m.efa585fa.mp3",
+   24.0
+  ],
+  "t-cinco-q": [
+   "t-cinco-q.8c46af22.mp3",
+   10.4
+  ],
+  "t-cinco-a": [
+   "t-cinco-a.1938e77c.mp3",
+   6.3
   ],
   "eneas-p": [
    "eneas-p.43e45d06.mp3",
@@ -1784,6 +1880,22 @@
    "d-cazadores-a.44984bf1.mp3",
    6.0
   ],
+  "t-seis-p": [
+   "t-seis-p.15b64021.mp3",
+   50.5
+  ],
+  "t-seis-m": [
+   "t-seis-m.f93c7869.mp3",
+   19.4
+  ],
+  "t-seis-q": [
+   "t-seis-q.5bff0fa5.mp3",
+   8.3
+  ],
+  "t-seis-a": [
+   "t-seis-a.12ccf26b.mp3",
+   4.6
+  ],
   "e-delfin-p": [
    "e-delfin-p.ba02f76a.mp3",
    44.8
@@ -1863,6 +1975,22 @@
   "e-oceano-a": [
    "e-oceano-a.7b90dedc.mp3",
    7.5
+  ],
+  "t-siete-p": [
+   "t-siete-p.9128f732.mp3",
+   55.4
+  ],
+  "t-siete-m": [
+   "t-siete-m.1ac29e5c.mp3",
+   24.6
+  ],
+  "t-siete-q": [
+   "t-siete-q.643564ad.mp3",
+   7.6
+  ],
+  "t-siete-a": [
+   "t-siete-a.6aaaf666.mp3",
+   5.1
   ],
   "cesto-p": [
    "cesto-p.9509d12c.mp3",
@@ -2055,6 +2183,22 @@
   "e-captura-a": [
    "e-captura-a.92a4cb1d.mp3",
    7.2
+  ],
+  "t-ocho-p": [
+   "t-ocho-p.fd37fa29.mp3",
+   54.9
+  ],
+  "t-ocho-m": [
+   "t-ocho-m.ba7007a8.mp3",
+   23.8
+  ],
+  "t-ocho-q": [
+   "t-ocho-q.8081fe9d.mp3",
+   8.4
+  ],
+  "t-ocho-a": [
+   "t-ocho-a.acb956f0.mp3",
+   5.4
   ],
   "descendimiento-p": [
    "descendimiento-p.787259fa.mp3",
@@ -4191,7 +4335,7 @@
      "id": "a-batalla",
      "sala": "Pórtico",
      "t": "Sarcófago de la batalla",
-     "p": "Aquí no cabe ni un soldado más. Esto es el frente de un sarcófago, una caja de piedra para enterrar a alguien, y lleva esculpida una batalla entera de romanos contra bárbaros. Empezad por el centro: el general va a caballo, con la capa inflada por el viento. El brazo derecho se ha perdido, pero seguramente lo tenía levantado. Los romanos se reconocen por la coraza. Los bárbaros van desnudos o con túnica y pantalones, que a un romano le parecían ropa de extranjeros. Buscad a un soldado que agarra a su enemigo por los pelos. Y buscad los escudos, porque hay uno decorado con grifos, esos bichos mitad águila, mitad león. En las dos puntas, muy quietas, esperan dos parejas de prisioneros tristes.",
+     "p": "Aquí no cabe ni un soldado más. Esto es un sarcófago, una caja de piedra para enterrar a alguien, y en el frente lleva esculpida una batalla entera de romanos contra bárbaros. Empezad por el centro: el general va a caballo, con la capa inflada por el viento. El brazo derecho se ha perdido, pero seguramente lo tenía levantado. Los romanos se reconocen por la coraza. Los bárbaros van desnudos o con túnica y pantalones, que a un romano le parecían ropa de extranjeros. Buscad a un soldado que agarra a su enemigo por los pelos. Y buscad los escudos, porque hay uno decorado con grifos, esos bichos mitad águila, mitad león. En las dos puntas, muy quietas, hay dos parejas de bárbaros, hombre y mujer.",
      "m": "Este sarcófago tuvo admiradores importantes. A principios del siglo dieciséis estaba en el pórtico de San Pedro, y allí lo dibujaron dos artistas: Amico Aspertini y Giulio Romano, el discípulo de Rafael. Así aprendían los pintores entonces, copiando a los romanos. Se parece a los relieves de la columna de Marco Aurelio, que sigue en pie en Roma.",
      "q": "¿Cómo se distingue a muchos bárbaros en esta escena?",
      "o": [
@@ -4238,7 +4382,7 @@
      "sala": "Pórtico",
      "t": "Serapis y el perro Cerbero",
      "p": "Al lado de este dios sentado hay una mascota con la que nadie se haría un selfi: Cerbero, el perro de tres cabezas que vigila el mundo de los muertos. Fijaos en su cuerpo, porque tiene enrollada una serpiente, que es su propia cola. El dios del trono es Serapis, muy querido en Alejandría, en Egipto. Allí tenía un templo con una estatua famosísima, y los romanos hicieron muchas copias. Esta es una de ellas, del siglo segundo. La cabeza y el brazo derecho del dios son añadidos posteriores. Hoy sujeta un plato, pero se cree que en la estatua antigua la mano descansaba sobre la cabeza del centro del perro. O sea, que lo estaba acariciando.",
-     "m": "Durante siglos todos lo confundieron con Plutón, el dios de los infiernos, precisamente por el perro. Hasta 1891 nadie lo llamó Serapis. Y un autor antiguo, Macrobio, decía que las tres cabezas de este animal eran un lobo, un león y un perro, y que significaban el pasado, el presente y el futuro.",
+     "m": "Durante siglos todos lo confundieron con Plutón, el dios de los infiernos, precisamente por el perro. Un estudioso lo identificó como Serapis en 1891. Y un autor antiguo, Macrobio, decía que las tres cabezas de este animal eran un lobo, un león y un perro, y que significaban el pasado, el presente y el futuro.",
      "q": "¿Dónde se cree que tenía el dios la mano derecha?",
      "o": [
       "Sobre la cabeza central de Cerbero",
@@ -4247,7 +4391,6 @@
      ],
      "c": 0,
      "a": "Sobre la cabeza del centro. Quedan marcas en la piedra que lo hacen pensar.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -4261,7 +4404,7 @@
      "sala": "Pórtico",
      "t": "El viejo pescador",
      "p": "Entre tanto dios y tanto emperador, aquí hay un trabajador. Es un viejo pescador, metido en un nicho ovalado, con su gorro redondo de borde vuelto. Miradle la cara: la frente arrugada, los ojos hundidos, los párpados hinchados, las mejillas flacas y un bigote que le tapa el labio. Lleva muchos madrugones encima. Durante mucho tiempo, los escultores griegos prefirieron cuerpos jóvenes y perfectos. Pero hacia el siglo tercero antes de Cristo empezaron a fijarse también en pescadores, pastores y gente humilde, con su cansancio y sus arrugas. La idea gustó tanto que se hicieron muchas copias, y esta es una de ellas, del siglo primero. Le falta el nombre, porque no era nadie famoso. Representa a todos los que madrugaban para echar las redes.",
-     "m": "De la escultura antigua solo queda la parte de delante: la cara y el borde del gorro. El resto se completó después. Es algo muy normal aquí: muchas cabezas romanas de este pórtico están montadas sobre bustos modernos. Jugad a buscar la línea donde cambia el color del mármol.",
+     "m": "De la escultura antigua solo queda la parte de delante: la cara y el borde del gorro. El resto se completó después. Es algo muy normal aquí: muchas cabezas romanas de este pórtico están montadas sobre bustos modernos. Jugad a buscar dónde se junta lo antiguo con lo nuevo.",
      "q": "¿Qué lleva en la cabeza el viejo pescador?",
      "o": [
       "Una corona de laurel",
@@ -4315,7 +4458,6 @@
      ],
      "c": 1,
      "a": "Con tridente y red, casi como un pescador. Buscad en el mosaico cuántos tridentes hay.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -4397,7 +4539,7 @@
      "sala": "Salón de entrada",
      "t": "Cabeza colosal de Adriano",
      "p": "Os presento a un paisano, o casi. Este gigante de barba y rizos es el emperador Adriano, y su familia venía de Itálica, al lado de Sevilla. Fijaos en el flequillo: los rizos caen en dos filas, una encima de otra, como recién salidos de la peluquería. La barba, en cambio, está hecha de mechones cortos y revueltos. Mirad también los ojos. Tienen la pupila grabada en la piedra, y por eso da la impresión de que de verdad mira a algún sitio. La frente está arrugada, con cara de tener muchas cosas en la cabeza. Y las tenía: Adriano se pasó años viajando por todo el imperio y mandó levantar en Britania el famoso muro que lleva su nombre.",
-     "m": "Adriano tenía un compañero de tamaño: otra cabeza colosal, la de Antonino Pío, el emperador que vino justo después de él. En el palacio de la familia Borghese ocupaban dos grandes nichos de la galería, y luego se mudaron los dos a esta villa. La nariz y otras partes de estas esculturas antiguas suelen ser arreglos; esta también está bastante retocada.",
+     "m": "Adriano tenía un compañero de tamaño: otra cabeza colosal, la de Antonino Pío, el emperador que vino justo después de él. En el palacio de la familia Borghese ocupaban dos grandes nichos de la galería, y luego se mudaron los dos a esta villa. Ojo, que la cabeza de Adriano está bastante retocada por los restauradores.",
      "q": "¿Qué mandó construir Adriano en Britania?",
      "o": [
       "Un muro larguísimo",
@@ -4406,7 +4548,6 @@
      ],
      "c": 0,
      "a": "El muro de Adriano, que cruzaba la isla de costa a costa. Todavía quedan trozos.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -4429,7 +4570,28 @@
      ],
      "c": 2,
      "a": "Un tirso. Las uvas se las pusieron en la restauración de hacia 1826.",
-     "sinfoto": true,
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "t-salon",
+     "sala": "Salón de entrada",
+     "t": "El techo del gran salón",
+     "p": "Cabeza atrás. Este techo enorme lo pintó un siciliano, Mariano Rossi, entre 1775 y 1778. Parece que el edificio se haya abierto y el cielo se llene de gente.\nCuenta una historia de orgullo romano. Los galos, mandados por Breno, tenían Roma en sus manos, y los romanos estaban pagando oro para que se marcharan. Entonces llegó Furio Camilo y cortó el trato en seco. Según la leyenda, dijo que Roma se defiende con hierro, no con oro.\nArriba del todo, Rómulo, el fundador, es recibido en el Olimpo entre los dioses.\nJugad a buscar tres cosas: un guerrero con casco, alguien que parece que se va a caer sobre vosotros y unas ocas. Las ocas del Capitolio, según la tradición, avisaron a gritos de que los galos trepaban por la noche. Los perros, por lo visto, no se enteraron.",
+     "m": "En esta casa casi todos los techos se rehicieron a finales del siglo dieciocho. El príncipe Marcantonio Borghese contrató a un equipo entero de pintores, y encargó que el tema de cada techo tuviera que ver con la estatua principal de la sala. Así que, en cada habitación, mirad primero al centro y luego arriba: suelen estar hablando de lo mismo.",
+     "q": "Según la leyenda, ¿quién avisó de que venían los galos?",
+     "o": [
+      "Unas ocas",
+      "Un perro guardián",
+      "El vecino de arriba"
+     ],
+     "c": 0,
+     "a": "Las ocas del Capitolio. Armaron tal escándalo que despertaron a los defensores.",
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -4474,7 +4636,6 @@
      ],
      "c": 1,
      "a": "Es Zeus, que se transformó en cisne para acercarse a Leda.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -4497,7 +4658,6 @@
      ],
      "c": 2,
      "a": "Una corona de hiedra y racimos de uva, las plantas del dios del vino.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -4566,7 +4726,28 @@
      ],
      "c": 0,
      "a": "Una máscara de comedia y un bastón curvo. Está justo a la derecha de Apolo.",
-     "sinfoto": true,
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "t-uno",
+     "sala": "Sala I",
+     "t": "El techo: Venus y Eneas",
+     "p": "Encima de Paulina, que posa como Venus, el techo cuenta historias de Venus. Lo pintó Domenico de Angelis en 1779.\nEn el centro está el juicio de Paris, el concurso de belleza que lo lió todo. Tres diosas, una manzana de oro y un muchacho que tiene que elegir a la más guapa. Gana Venus. Ahora bajad la vista a la mano de Paulina: ahí tiene la manzana.\nCuriosamente, la estatua no estaba pensada para este techo. Primero vino la pintura, y Paulina no se colocó en esta sala hasta 1889. Pero parece que se hubieran puesto de acuerdo.\nEn los cuadros de los lados sigue el lío. Troya cae, Eneas huye con su padre a cuestas y su hijo de la mano, y las diosas se pelean por ayudarlo o por hundirlo. Venus, claro, está de su parte. Es su madre.",
+     "m": "Juno, que perdió el concurso, no lo olvidó nunca. En uno de los cuadros le pide a Eolo, el dios de los vientos, que lance tormentas contra los barcos de Eneas.\nY la familia de Julio César presumía de descender de Eneas. O sea, de Venus. Poca gente ha tenido un árbol genealógico tan bien frecuentado.",
+     "q": "¿Qué ganó Venus en el concurso?",
+     "o": [
+      "Una corona",
+      "Una manzana de oro",
+      "Un viaje a Troya"
+     ],
+     "c": 1,
+     "a": "Una manzana de oro. Es la misma que sostiene Paulina.",
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -4679,7 +4860,6 @@
      ],
      "c": 2,
      "a": "Por un pago del marco, de 1612, donde se nombra a Battistello.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -4702,7 +4882,6 @@
      ],
      "c": 1,
      "a": "Nueve, y una de ellas era inmortal. Hércules la aplastó.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -4726,6 +4905,28 @@
      "c": 0,
      "a": "La piel de un león, la prenda más famosa de Hércules. Se le ve hasta el morro.",
      "sinfoto": true,
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "t-dos",
+     "sala": "Sala II",
+     "t": "El techo: la caída de Faetón",
+     "p": "Mirad el centro del techo: caballos desbocados, un carro que se rompe y un chico que cae de cabeza. Es Faetón, el hijo del Sol.\nUn día le pidió a su padre que le dejara conducir el carro solar. El padre sabía que era mala idea, pero lo había prometido. A los pocos minutos, Faetón ya no controlaba nada. Subía demasiado y la tierra se helaba. Bajaba demasiado y se quemaba. Júpiter tuvo que derribarlo con un rayo para que no ardiera el mundo entero.\nLo pintó Francesco Caccianiga entre 1775 y 1777, y por este cuadro llamaban a la sala la Stanza del Sole, la habitación del Sol.\nEn los medallones de alrededor están las consecuencias: la oscuridad cubre la tierra, las hermanas lloran y al final Apolo vuelve a coger las riendas.\nMoraleja para la familia: el coche no se le deja a cualquiera.",
+     "m": "Las hermanas de Faetón se llamaban las Helíades. Lloraron tanto por él que los dioses las convirtieron en álamos, y sus lágrimas se volvieron ámbar. Con esa historia explicaban los antiguos de dónde salía el ámbar, que en realidad es resina de árbol endurecida durante millones de años. Reconoced que no iban tan desencaminados.",
+     "q": "¿Qué quiso conducir Faetón?",
+     "o": [
+      "Un barco",
+      "El carro del Sol",
+      "Una moto"
+     ],
+     "c": 1,
+     "a": "El carro del Sol, que era de su padre. No llegó muy lejos.",
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -4792,7 +4993,6 @@
      ],
      "c": 0,
      "a": "Adornaba una fuente, y el agua salía por el pico del pato.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -4838,7 +5038,6 @@
      ],
      "c": 0,
      "a": "Un caracol, una lagartija y una liebre. Si habéis visto los tres, tenéis vista de águila.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -4862,6 +5061,28 @@
      "c": 1,
      "a": "Una antorcha. Está de pie junto a su madre, mirando a la pareja.",
      "sinfoto": true,
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "t-tres",
+     "sala": "Sala III",
+     "t": "El techo: Apolo y Dafne otra vez",
+     "p": "El techo repite la historia que tenéis en mármol, para que la veáis en movimiento. La pintó Pietro Angeletti entre 1780 y 1785.\nTodo empieza con una broma pesada de Cupido. Dispara dos flechas: a Apolo, una de amor; a Dafne, una de rechazo. Así que él la persigue y ella corre.\nBuscad a Dafne en el centro, convirtiéndose ya en laurel. A su alrededor hay personajes que la estatua de Bernini no enseña. Está su padre, Peneo, que es un río, y su madre, Gea, la tierra. Los dioses río suelen pintarse como señores mayores y barbudos, medio tumbados, con un cántaro del que sale agua. A ver quién encuentra uno.\nComparad las dos versiones. En el techo, el pintor necesita un montón de figuras para contarlo. Bernini lo hizo con dos.",
+     "m": "Las figuras que parecen esculturas en las esquinas, sujetando el techo, están pintadas. No tienen ni un centímetro de relieve. El especialista en esos engaños era Giovanni Battista Marchetti, y su trabajo está en casi todos los techos de la casa. Moveos por la sala mirando una de ellas. La ilusión aguanta un rato, y de repente se rompe.",
+     "q": "¿Quién disparó las flechas?",
+     "o": [
+      "Júpiter",
+      "Cupido",
+      "Dafne"
+     ],
+     "c": 1,
+     "a": "Cupido. Una flecha de amor para Apolo y otra de rechazo para Dafne.",
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -5030,6 +5251,28 @@
      "obra": true
     },
     {
+     "id": "t-cuatro",
+     "sala": "Sala IV",
+     "t": "El techo: Galatea y el cíclope",
+     "p": "Entre tanto emperador, el techo es una fiesta en el mar. Es el triunfo de Galatea, una ninfa marina, pintado por Domenico de Angelis entre 1778 y 1780.\nA Galatea la quieren dos. Uno es Acis, un pastor joven y guapo, a quien ella corresponde. El otro es Polifemo, el cíclope, un gigante con un solo ojo y muy mal perder. Buscadlos: el gigante está a un lado y el pastor al otro.\nEn los óvalos sigue la historia. Polifemo, celoso, le lanza una roca enorme a Acis. Galatea no puede salvarlo, pero lo convierte en un río, para que llegue siempre hasta el mar, que es donde vive ella.\nEs triste y bonito a la vez. En Sicilia hay varios pueblos que todavía llevan su nombre, como Acireale.",
+     "m": "Hay un segundo juego en este techo. Repartidos por la decoración están los signos del zodiaco, las constelaciones y las cuatro estaciones. Buscad cada uno el vuestro.\nY si Polifemo os suena, es el mismo cíclope al que Ulises engañó diciéndole que se llamaba Nadie. Está claro que no tenía suerte con nadie. Ni con Nadie.",
+     "q": "¿En qué se convirtió Acis?",
+     "o": [
+      "En un río",
+      "En una roca",
+      "En un pulpo"
+     ],
+     "c": 0,
+     "a": "En un río, para poder llegar siempre al mar, donde vivía Galatea.",
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
      "id": "hermafrodita",
      "sala": "Sala V",
      "t": "El Hermafrodita dormido",
@@ -5111,7 +5354,6 @@
      ],
      "c": 0,
      "a": "De unas canteras del desierto de Egipto. Era tan cara que se asociaba a los emperadores.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -5134,7 +5376,6 @@
      ],
      "c": 2,
      "a": "Un hoyuelo. Se ve aunque la barbilla esté un poco desconchada.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -5157,6 +5398,28 @@
      ],
      "c": 1,
      "a": "En lo alto del peñasco, encima de la cueva. Podría ser el de la Sibila, en Tivoli.",
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "t-cinco",
+     "sala": "Sala V",
+     "t": "El techo: la fuente de Sálmacis",
+     "p": "El techo explica quién es la figura dormida de la sala. Son cuadros de Nicola Buonvicini, hechos entre 1781 y 1782, y se leen como un cómic.\nSálmacis es una ninfa que vive junto a una fuente. Un día ve llegar a Hermafrodito, un muchacho guapísimo, hijo de Hermes y de Afrodita. De ahí el nombre: los dos, pegados. En un cuadro ella lo espía. En otro se le declara, y él le dice que no.\nCuando el chico se mete en el agua, ella se abraza a él y pide a los dioses que no los separen nunca. Y los dioses cumplen. Los funden en un solo cuerpo.\nHermafrodito, muy enfadado, pide a sus padres que al que se bañe en esa fuente le pase lo mismo. También se lo conceden.\nBuscad las viñetas en orden: la espía, el no, el abrazo y la queja.",
+     "m": "La famosa estatua de Hermafrodito apareció en 1609, cuando cavaban los cimientos de una iglesia, Santa Maria della Vittoria. El cardenal Scipione se quedó con ella. La vendió un descendiente suyo a Napoleón en 1807, y por eso está en el Louvre. En aquella misma iglesia hay hoy otra obra maestra de Bernini, el Éxtasis de santa Teresa.",
+     "q": "¿De dónde viene el nombre Hermafrodito?",
+     "o": [
+      "De sus padres, Hermes y Afrodita",
+      "De un pueblo de Grecia",
+      "De una marca de colchones"
+     ],
+     "c": 0,
+     "a": "De sus padres, Hermes y Afrodita. Los dos nombres, uno detrás de otro.",
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -5246,7 +5509,6 @@
      ],
      "c": 2,
      "a": "Las tres edades: juventud, madurez y vejez. Esas caras son del restaurador, de hacia 1828.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -5269,7 +5531,6 @@
      ],
      "c": 1,
      "a": "Un piececito. Así parece que los niños están de verdad delante de la piedra negra.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -5338,6 +5599,28 @@
      ],
      "c": 1,
      "a": "Un ave rapaz, un azor. Al otro lado llevan un felino sujeto con cadena.",
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "t-seis",
+     "sala": "Sala VI",
+     "t": "El techo: los dioses discuten",
+     "p": "Una reunión de vecinos, pero en el Olimpo. Así podría titularse este techo. Lo pintó el francés Laurent Pécheux entre 1777 y 1783.\nEl orden del día es la guerra de Troya. Júpiter preside, y los dioses están divididos: unos van con los griegos y otros con los troyanos. Buscad a Júpiter por el águila, a Mercurio por las alas y a Neptuno por el tridente.\nEl tema tiene su lógica con la estatua del centro. Mientras ahí arriba discuten, Eneas huye aquí abajo de una Troya en llamas, con su padre y su hijo. Los de arriba deciden y los de abajo corren.\nAntes la sala se llamaba del Gladiador, por una estatua antigua de un luchador que era la estrella de la casa. En 1808 se la llevaron a París, y allí sigue.",
+     "m": "Mirad los capiteles, lo alto de las columnas. El escultor Luca Cardelli escondió ahí las mascotas de los Borghese, el águila y el dragón. Están por toda la casa: en puertas, chimeneas, marcos y techos. Haced un concurso: gana quien cuente más dragones antes de salir.",
+     "q": "¿De qué discuten los dioses?",
+     "o": [
+      "De la guerra de Troya",
+      "De quién paga la cena",
+      "Del Coliseo"
+     ],
+     "c": 0,
+     "a": "De la guerra de Troya. Cada uno tenía su equipo.",
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -5428,7 +5711,6 @@
      ],
      "c": 0,
      "a": "Un instrumento que sonaba al agitarlo, usado en las ceremonias de Isis. El de esta estatua es un añadido de 1828.",
-     "sinfoto": true,
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -5452,6 +5734,28 @@
      "c": 2,
      "a": "De algas verdes, como corresponde a un dios del agua. Con la barba en forma de olas, va conjuntado.",
      "sinfoto": true,
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "t-siete",
+     "sala": "Sala VII",
+     "t": "El techo: el Nilo en Roma",
+     "p": "Bienvenidos a Egipto, o a lo que en Roma imaginaban que era Egipto. Esta sala se diseñó entre 1779 y 1782, casi veinte años antes de que Napoleón pisara las pirámides. Luego la copiaron otros palacios romanos.\nEn el centro del techo está el río Nilo, pintado por Tommaso Maria Conca. Es ese señor grande y barbudo. Los niños que lo rodean son sus hijos, las crecidas, que cada año regaban y abonaban los campos. Sin ellas no había cosecha, ni pirámides, ni nada.\nAlrededor están los planetas, vestidos de dioses. Buscad uno con cabeza de perro: es Anubis, y aquí hace de Urano.\nY ahora un poco más abajo, justo bajo la cornisa. Ocho cuadros cuentan la historia de Antonio y Cleopatra. Empieza como una película de amor y acaba como una tragedia.",
+     "m": "Lo de Urano tiene miga. Es el planeta que descubrió William Herschel en 1781, con un telescopio hecho en casa. Y esta sala se decoró entre 1779 y 1782. Si el que veis es Urano, como dice el museo, lo pintaron recién descubierto. Sería como poner hoy en el techo la última noticia del periódico.",
+     "q": "¿Qué dios con cabeza de perro aparece arriba?",
+     "o": [
+      "Anubis",
+      "Neptuno",
+      "Rómulo"
+     ],
+     "c": 0,
+     "a": "Anubis. En este techo representa al planeta Urano.",
      "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -5725,6 +6029,29 @@
      "obra": true
     },
     {
+     "id": "t-ocho",
+     "sala": "Sala VIII",
+     "t": "El techo: la fiesta de Sileno",
+     "p": "Antes de volver a Caravaggio, mirad arriba. En el techo hay una fiesta bastante loca. La pintó Tommaso Maria Conca entre 1775 y 1778.\nEl protagonista es Sileno, un viejo barrigón, amigo del vino y maestro del dios Baco. Los que bailan a su alrededor son bacantes y sátiros, los que tienen patas de cabra. Repartidos por todo el techo, se asoman, se cuelgan y brindan entre columnas que no existen: también son pintura.\nAquí hubo una estatua de Sileno con Baco niño en brazos, que le dio nombre a la sala. Como tantas otras, acabó en el Louvre. En su lugar está el sátiro que baila en el centro.\nQué contraste. Arriba, todo luz y juerga. En las paredes, Caravaggio, con sus sombras. Entre una cosa y otra pasaron casi dos siglos.",
+     "m": "En uno de los lados Sileno se encuentra con el rey Midas. Se había perdido, borracho, y Midas lo cuidó y lo devolvió a Baco. Como premio pudo pedir un deseo, y pidió que todo lo que tocara se volviera oro. Estupendo, hasta la hora de comer. El pan, oro. El agua, oro. Tuvo que suplicar que se lo quitaran.",
+     "q": "¿Qué pidió el rey Midas?",
+     "o": [
+      "Volar",
+      "Que todo lo que tocara fuera oro",
+      "Un sátiro de compañía"
+     ],
+     "c": 1,
+     "a": "Que todo lo que tocara fuera oro. Se arrepintió a la hora de comer.",
+     "sinfoto": true,
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
      "id": "descendimiento",
      "sala": "Sala IX",
      "t": "El Descendimiento, de Rafael",
@@ -5892,7 +6219,6 @@
      ],
      "c": 2,
      "a": "Un ratón. Y en la viga del techo hay una paloma blanca.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -5915,7 +6241,6 @@
      ],
      "c": 1,
      "a": "A Leonardo da Vinci, por el paisaje azulado y el cristal del jarrón.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -5938,7 +6263,6 @@
      ],
      "c": 0,
      "a": "En un cojín apoyado en el suelo, y con la mano tendida hacia su madre.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6007,7 +6331,6 @@
      ],
      "c": 1,
      "a": "Porque primero estaba el mensaje. Corrió hasta Roma con la espina clavada.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6030,7 +6353,6 @@
      ],
      "c": 2,
      "a": "Irene, que lo encontró vivo cuando todos lo daban por muerto.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6185,7 +6507,6 @@
      ],
      "c": 2,
      "a": "Damas de Roma. La del centro, Anfitrite, sería Clelia Farnese.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6300,7 +6621,6 @@
      ],
      "c": 0,
      "a": "A Leonardo da Vinci. Así aparece en el inventario de 1693, pero es de Sodoma.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6411,7 +6731,6 @@
      ],
      "c": 0,
      "a": "No le gustó nada. Al final la salvaron convirtiéndola en el héroe Marco Curcio.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6567,7 +6886,6 @@
      ],
      "c": 1,
      "a": "Es un lirón, un animalito famoso por pasarse media vida durmiendo.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6590,7 +6908,6 @@
      ],
      "c": 2,
      "a": "Con la hiel del pez, Tobías le devolvió la vista a su padre. El ángel le dio la receta.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6636,7 +6953,6 @@
      ],
      "c": 1,
      "a": "El del gorro rojo. Los demás miran cada uno a un sitio, como en cualquier foto de familia.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6726,7 +7042,6 @@
      ],
      "c": 2,
      "a": "Encajando mármoles de distintos colores, sujetos con pernos y grapas. Un puzle de piedra.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6749,7 +7064,6 @@
      ],
      "c": 1,
      "a": "Su madre, Casiopea, presumió de ser más guapa que las ninfas del mar, y le tocó pagarlo a la hija.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6772,7 +7086,6 @@
      ],
      "c": 2,
      "a": "Con pieles de oveja y untados de grasa maloliente, para engañar al olfato y las manos del ogro.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6818,7 +7131,6 @@
      ],
      "c": 0,
      "a": "De la piedra, que es lapislázuli. El pintor aprovechó sus manchas para el mar, el cielo y las nubes.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6863,7 +7175,6 @@
      ],
      "c": 1,
      "a": "Seguimos sin saber su nombre. Eso sí, viste como los patricios de Venecia.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6886,7 +7197,6 @@
      ],
      "c": 0,
      "a": "Porque los vecinos de Rímini no le hacían caso. Los peces, en cambio, fueron un público de diez.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6909,7 +7219,6 @@
      ],
      "c": 2,
      "a": "Había otra figura de mujer debajo de la pintura. Tiziano cambió de idea y la tapó.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6932,7 +7241,6 @@
      ],
      "c": 1,
      "a": "Una calavera diminuta. Puede recordar al hijo que perdió, o que la vida es corta.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6955,7 +7263,6 @@
      ],
      "c": 0,
      "a": "En un papelito pintado sobre el borde de mármol. Parece pegado, pero es pintura.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -6978,7 +7285,6 @@
      ],
      "c": 2,
      "a": "Dos bufones. Con esa mueca y esa boina roja, algo de razón tenían.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,
@@ -7001,7 +7307,6 @@
      ],
      "c": 0,
      "a": "Otra cabeza, pintada de lado. La encontraron en 1953 y luego la volvieron a cubrir.",
-     "sinfoto": true,
      "zona": "Primera planta",
      "lat": 41.91411,
      "lon": 12.49211,

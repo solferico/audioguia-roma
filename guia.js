@@ -51,7 +51,7 @@ function pintaObras(){
     if(z!==planta){planta=z;f=el('div','','salas');L.append(el('h3',z),f)}
     const b=el('button',n.replace(/^Sala (?=[IVX])/,''));b.dataset.sala=n;b.setAttribute('aria-label',n);b.setAttribute('aria-pressed',n===sala);b.onclick=()=>eligeSala(n);f.append(b)}
   const O=obras().filter(s=>s.sala===sala),g=el('div','','rejilla'),h=el('h2',sala);h.append(el('small',`${O.length} obras`));
-  g.append(...O.map(tarjeta));L.append(h,g);
+  g.append(...O.map(tarjeta));L.append(h,g);L.querySelector('.salas [aria-pressed=true]').scrollIntoView({inline:'center',block:'nearest'});
   const i=T.indexOf(sala);if(T[i+1]){const b=el('button','Pasar a '+T[i+1],'pasa');b.onclick=()=>eligeSala(T[i+1]);L.append(b)}
   const b=el('button','Salir del museo y volver al mapa','salir');b.onclick=saleMuseo;
   const c=el('a','Créditos de las fotos');c.href='creditos.html';c.target='_blank';L.append(b,c);
