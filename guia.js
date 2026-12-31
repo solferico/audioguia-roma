@@ -14,11 +14,44 @@ const flecha=g=>'↑↗→↘↓↙←↖'[Math.round(g/45)%8];
 const hacia=(s)=>{const g=angulo(pos,s);return rumbo==null?`hacia el ${cardinal(g)}`:flecha((g-rumbo+360)%360)};
 const sonando=()=>sintetica||(!au.paused&&!au.ended);
 
+/* ---- modo museo: dentro no hay GPS, se elige la obra por su foto ---- */
+let museo=false,museoOfrecido=false;const enMano={};
+const obras=()=>S.filter(s=>s.obra);
+const siguienteObra=()=>{const o=obras(),i=o.indexOf(cur);return [...o.slice(i+1),...o.slice(0,Math.max(0,i))].find(s=>!oidas.has(s.id))||null};
+function entraMuseo(){
+  museo=true;museoOfrecido=true;paraCuenta();ocultaAviso();document.body.classList.add('museo');ver('obras');bajaObras();pinta();
+}
+function saleMuseo(){museo=false;document.body.classList.remove('museo');map.invalidateSize();ver('ahora');tic();pinta()}
+// Los muros se comen la cobertura: se guardan los audios al entrar
+let bajando=false;
+async function bajaObras(){
+  if(bajando)return;bajando=true;
+  for(const k of ['p','q','a','m'])for(const s of obras()){const c=`${s.id}-${k}`;if(enMano[c])continue;
+    try{const x=await fetch('audio/'+D.audio[c][0]);if(x.ok)enMano[c]=URL.createObjectURL(await x.blob())}catch{}}
+  bajando=false;
+}
+function tarjeta(s){
+  const b=document.createElement('button');b.className='obra'+(oidas.has(s.id)?' oida':'')+(s===cur?' act':'');b.dataset.id=s.id;
+  const i=new Image();i.src=`obras/${s.id}.jpg`;i.alt='';
+  b.append(i,Object.assign(document.createElement('span'),{textContent:s.t}));
+  b.append(Object.assign(document.createElement('small'),{textContent:s.sala+(oidas.has(s.id)?', oída':'')}));
+  b.onclick=()=>{if(!museo)entraMuseo();suena(s)};return b;
+}
+let ultObras='';
+function pintaObras(){
+  const k=[...oidas].join()+cur?.id;if(k===ultObras)return;ultObras=k;
+  const L=$('obras');L.replaceChildren(Object.assign(document.createElement('p'),{textContent:'Toca la foto de la obra que tengas delante.'}));
+  let planta='',g;
+  for(const s of obras()){if(s.zona!==planta){planta=s.zona;const h=document.createElement('h2');h.textContent=planta;g=document.createElement('div');g.className='rejilla';L.append(h,g)}g.append(tarjeta(s))}
+  const b=document.createElement('button');b.className='salir';b.textContent='Salir del museo y volver al mapa';b.onclick=saleMuseo;
+  const c=document.createElement('a');c.href='creditos.html';c.target='_blank';c.textContent='Créditos de las fotos';L.append(b,c);
+}
+
 /* ---- reproducción ---- */
 const TX={p:s=>s.p,m:s=>s.m,q:s=>`${s.q} ${s.o.join(', ')}.`,a:s=>s.a};
 function pon(clave,texto,titulo,desde=0){
   callaVoz();userPaused=sisPausa=false;
-  const f=D.audio[clave];au.src='audio/'+f[0];au.playbackRate=vel;au.defaultPlaybackRate=vel;
+  const f=D.audio[clave];au.src=enMano[clave]||'audio/'+f[0];au.playbackRate=vel;au.defaultPlaybackRate=vel;
   if(desde>3)au.addEventListener('loadedmetadata',()=>{au.currentTime=desde-3},{once:true});
   au.play().catch(e=>{if(e.name==='NotAllowedError'){userPaused=true;aviso('Toca el botón de reproducir para continuar.',[['Reproducir',()=>{ocultaAviso();au.play()}]])}});
   au.onerror=()=>habla(texto);
@@ -72,7 +105,8 @@ if('mediaSession' in navigator)for(const [a,f] of [['play',sigue],['pause',pausa
 /* ---- la guía decide ---- */
 const listo=s=>!s.tras||oidas.has(s.tras);
 function proxima(){
-  const l=S.filter(s=>!oidas.has(s.id)&&listo(s)&&s!==cur);if(!l.length)return null;
+  if(museo){const s=siguienteObra();return s&&{s,d:null}}
+  const l=S.filter(s=>!s.obra&&!oidas.has(s.id)&&listo(s)&&s!==cur);if(!l.length)return null;
   if(!pos)return{s:l[0],d:null};
   return l.map(s=>({s,d:dist(pos,s)})).sort((a,b)=>Math.max(0,a.d-a.s.r)-Math.max(0,b.d-b.s.r)||a.d/a.s.r-b.d/b.s.r)[0];
 }
@@ -85,7 +119,7 @@ function aqui(){
     if(x)return x.s;
   }
   // Interiores: el GPS no distingue salas ni plantas, así que solo se ofrecen
-  return S.find(s=>s.manual&&listo(s)&&s!==cur&&libre(s)&&(fiable()?cerca(s)<=1.5:cur&&s.tras===cur.id))||null;
+  return S.find(s=>s.manual&&!s.obra&&listo(s)&&s!==cur&&libre(s)&&(fiable()?cerca(s)<=1.5:cur&&s.tras===cur.id))||null;
 }
 /* ¿Hemos dejado atrás lo que suena y estamos ya en otra parada? Dos lecturas seguidas, para no saltar por un rebote del GPS */
 function cambiaDeSitio(s){
@@ -97,7 +131,11 @@ function cambiaDeSitio(s){
 }
 let ofrecida=null;
 function tic(){
-  if(!started)return;refresca();pinta();
+  if(!started)return;if(museo)return pinta();refresca();pinta();
+  // Al acabar la historia del palacete, se ofrece pasar al modo museo
+  if(!museoOfrecido&&!sonando()&&!cuenta&&obras().length&&oidas.has('galleria')&&(cur?.id==='galleria'||fiable()&&dist(pos,S.find(s=>s.id==='galleria'))<90)){
+    museoOfrecido=true;ofrecida='museo';return aviso('¿Vais a entrar? Dentro eliges cada obra por su foto.',[['Entrar en el museo',entraMuseo],['Todavía no',()=>{ofrecida=null;ocultaAviso()}]])}
+  if(ofrecida==='museo'&&!$('aviso').hidden&&!(fiable()&&dist(pos,S.find(s=>s.id==='galleria'))>150))return;
   const s=aqui();
   if(cuenta){const q=cuenta.s;if(fiable()&&cerca(q)>1.2){paraCuenta();ocultaAviso()}else return}
   if(!s){
@@ -145,8 +183,8 @@ function ocultaAviso(){$('aviso').hidden=true}
 $('auto').onchange=()=>{if($('auto').checked)userPaused=false;else{paraCuenta();ocultaAviso()}tic()};
 
 /* ---- pantalla ---- */
-function ver(q){for(const x of['ahora','lista']){$(x).hidden=x!==q;$('tab-'+x).setAttribute('aria-pressed',x===q)}if(q==='lista')pintaLista()}
-$('tab-ahora').onclick=()=>ver('ahora');$('tab-lista').onclick=()=>ver('lista');
+function ver(q){for(const x of['ahora','lista','obras']){$(x).hidden=x!==q;$('tab-'+x).setAttribute('aria-pressed',x===q)}if(q==='lista')pintaLista();if(q==='obras')pintaObras()}
+$('tab-ahora').onclick=()=>ver('ahora');$('tab-lista').onclick=()=>ver('lista');$('tab-obras').onclick=()=>museo?ver('obras'):entraMuseo();
 function pinta(){
   $('play').className=sonando()?'on':'';$('play').setAttribute('aria-label',sonando()?'Pausar':'Reproducir');
   const c=proxima();let d='';
@@ -157,7 +195,12 @@ function pinta(){
   if(pos&&pos.acc>500)d='El iPhone solo da tu zona aproximada. Activa «Ubicación exacta» en Ajustes > Privacidad y seguridad > Localización > Sitios web de Safari.';
   else if(pos&&!fiable())d=`GPS flojo ahora (±${Math.round(pos.acc)} m${pos.t?`, hace ${Math.round((Date.now()-pos.t)/1000)} s`:''}). Toca «¿Qué es esto?» y elige.`;
   else if(pos)d+=` (GPS ±${Math.round(pos.acc)} m)`;
+  if(museo)d=`Dentro de la Galleria: ${obras().filter(s=>oidas.has(s.id)).length} de ${obras().length} obras oídas`;
   $('donde').textContent=d;
+  const f=$('foto'),o=cur?.obra;f.hidden=!o;if(o&&f.dataset.id!==cur.id){f.dataset.id=cur.id;f.src=`obras/${cur.id}.jpg`;f.alt=cur.t}
+  const n=museo&&o&&siguienteObra(),v=$('luego');v.hidden=!n;
+  if(n&&v.dataset.id!==n.id){v.dataset.id=n.id;v.replaceChildren(Object.assign(document.createElement('h2'),{textContent:n.sala===cur.sala?'También en esta sala':`Siguiente: ${n.sala}`}),tarjeta(n))}
+  if(!$('obras').hidden)pintaObras();
   $('titulo').textContent=cur?cur.t:R.nombre;$('extra').hidden=!cur;
   const t=cur?(parte==='m'?cur.m:cur.p):R.texto;if($('texto').textContent!==t)$('texto').textContent=t;
   for(const s of S){const e=pins[s.id]?.getElement();if(e){e.classList.toggle('oida',oidas.has(s.id));e.classList.toggle('act',s===cur)}}
@@ -165,9 +208,9 @@ function pinta(){
 }
 let ultLista='';
 function pintaLista(){
-  const k=S.map(s=>oidas.has(s.id)+(pos?metros(dist(pos,s)):'')).join();if(k===ultLista)return;ultLista=k;
+  const k=S.filter(s=>!s.obra).map(s=>oidas.has(s.id)+(pos?metros(dist(pos,s)):'')).join();if(k===ultLista)return;ultLista=k;
   const L=$('lista');L.replaceChildren();let z='';
-  for(const s of S){if(s.zona!==z){z=s.zona;L.append(Object.assign(document.createElement('h2'),{textContent:z}))}
+  for(const s of S.filter(s=>!s.obra)){if(s.zona!==z){z=s.zona;L.append(Object.assign(document.createElement('h2'),{textContent:z}))}
     const b=document.createElement('button');b.className=oidas.has(s.id)?'oida':'';
     b.append(Object.assign(document.createElement('span'),{textContent:s.t}),Object.assign(document.createElement('span'),{textContent:oidas.has(s.id)?'Oída':pos?metros(dist(pos,s)):''}));
     b.onclick=()=>suena(s);L.append(b)}
@@ -236,12 +279,13 @@ function empieza(ruta){
   R=ruta;S=R.paradas;started=true;$('inicio').hidden=true;
   pon(R.intro,R.texto,R.nombre); // dentro del toque: desbloquea el audio en iOS
   map.invalidateSize();
-  const ps=S.filter(s=>!s.tras||!S.find(x=>x.id===s.tras&&dist(x,s)<5));
+  $('tab-obras').hidden=!obras().length;
+  const ps=S.filter(s=>!s.obra&&(!s.tras||!S.find(x=>x.id===s.tras&&dist(x,s)<5)));
   for(const s of ps)pins[s.id]=L.marker([s.lat,s.lon],{title:s.t,icon:L.divIcon({className:'pin',iconSize:[24,24]})}).addTo(map).on('click',()=>aviso(s.t,[['Escuchar',()=>suena(s)],['Cerrar',ocultaAviso]]));
   map.fitBounds(ps.map(s=>[s.lat,s.lon]),{padding:[24,24]});
   brujula();gps();despierta();setInterval(tic,2000);pinta();
 }
-fetch('rutas.json?v=7').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+fetch('rutas.json?v=8').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   D=d;
   map=L.map('mapa',{zoomControl:false}).setView([41.9,12.485],14);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);

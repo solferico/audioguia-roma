@@ -5,8 +5,8 @@
    28.6
   ],
   "intro-borghese": [
-   "intro-borghese.cda8f3a1.mp3",
-   26.3
+   "intro-borghese.1eafba33.mp3",
+   27.7
   ],
   "coliseo-p": [
    "coliseo-p.5ec7ed18.mp3",
@@ -793,8 +793,8 @@
    7.2
   ],
   "galleria-p": [
-   "galleria-p.bb10fb78.mp3",
-   80.4
+   "galleria-p.484e3959.mp3",
+   89.1
   ],
   "galleria-m": [
    "galleria-m.558a35d6.mp3",
@@ -808,9 +808,25 @@
    "galleria-a.34d45a0e.mp3",
    7.2
   ],
+  "curcio-p": [
+   "curcio-p.424cc61f.mp3",
+   50.2
+  ],
+  "curcio-m": [
+   "curcio-m.b1730d51.mp3",
+   21.6
+  ],
+  "curcio-q": [
+   "curcio-q.27f0de8b.mp3",
+   7.2
+  ],
+  "curcio-a": [
+   "curcio-a.063eab22.mp3",
+   5.3
+  ],
   "paulina-p": [
-   "paulina-p.71d41099.mp3",
-   83.5
+   "paulina-p.f02264c5.mp3",
+   83.8
   ],
   "paulina-m": [
    "paulina-m.1c4f8cd7.mp3",
@@ -825,8 +841,8 @@
    6.9
   ],
   "david-p": [
-   "david-p.bb6ed4dc.mp3",
-   84.2
+   "david-p.a29063e2.mp3",
+   89.5
   ],
   "david-m": [
    "david-m.6a567786.mp3",
@@ -857,8 +873,8 @@
    5.1
   ],
   "proserpina-p": [
-   "proserpina-p.a4bdc5fe.mp3",
-   77.4
+   "proserpina-p.3291c013.mp3",
+   77.0
   ],
   "proserpina-m": [
    "proserpina-m.f1179eaf.mp3",
@@ -872,37 +888,245 @@
    "proserpina-a.2d3a1d29.mp3",
    5.1
   ],
-  "caravaggio-p": [
-   "caravaggio-p.3afd743c.mp3",
-   87.7
+  "hermafrodita-p": [
+   "hermafrodita-p.a1fb5a93.mp3",
+   43.9
   ],
-  "caravaggio-m": [
-   "caravaggio-m.171bc379.mp3",
-   31.5
+  "hermafrodita-m": [
+   "hermafrodita-m.a254fb17.mp3",
+   17.5
   ],
-  "caravaggio-q": [
-   "caravaggio-q.f21f4af9.mp3",
+  "hermafrodita-q": [
+   "hermafrodita-q.8fb3c2ed.mp3",
+   8.6
+  ],
+  "hermafrodita-a": [
+   "hermafrodita-a.520d39a2.mp3",
+   5.5
+  ],
+  "eneas-p": [
+   "eneas-p.43e45d06.mp3",
+   51.6
+  ],
+  "eneas-m": [
+   "eneas-m.92e56e04.mp3",
+   19.5
+  ],
+  "eneas-q": [
+   "eneas-q.ffb50c95.mp3",
+   7.6
+  ],
+  "eneas-a": [
+   "eneas-a.1bbce3b3.mp3",
+   6.0
+  ],
+  "verdad-p": [
+   "verdad-p.00d94c7d.mp3",
+   50.2
+  ],
+  "verdad-m": [
+   "verdad-m.eaff7a79.mp3",
+   16.8
+  ],
+  "verdad-q": [
+   "verdad-q.ce3f7752.mp3",
+   7.0
+  ],
+  "verdad-a": [
+   "verdad-a.64155034.mp3",
+   5.2
+  ],
+  "cesto-p": [
+   "cesto-p.9509d12c.mp3",
+   41.9
+  ],
+  "cesto-m": [
+   "cesto-m.129da210.mp3",
+   18.4
+  ],
+  "cesto-q": [
+   "cesto-q.0798b9c7.mp3",
+   7.6
+  ],
+  "cesto-a": [
+   "cesto-a.bf1c540a.mp3",
+   3.6
+  ],
+  "baco-p": [
+   "baco-p.f3ac1631.mp3",
+   38.3
+  ],
+  "baco-m": [
+   "baco-m.aa3f7a9f.mp3",
+   20.3
+  ],
+  "baco-q": [
+   "baco-q.d530c8f6.mp3",
+   8.0
+  ],
+  "baco-a": [
+   "baco-a.06da5832.mp3",
+   4.1
+  ],
+  "palafreneros-p": [
+   "palafreneros-p.46599d14.mp3",
+   47.0
+  ],
+  "palafreneros-m": [
+   "palafreneros-m.8b539da1.mp3",
+   19.1
+  ],
+  "palafreneros-q": [
+   "palafreneros-q.155bbb1e.mp3",
+   7.8
+  ],
+  "palafreneros-a": [
+   "palafreneros-a.8d52383d.mp3",
+   3.4
+  ],
+  "goliat-p": [
+   "goliat-p.c9e0ab00.mp3",
+   55.7
+  ],
+  "goliat-m": [
+   "goliat-m.3f22c91a.mp3",
+   25.8
+  ],
+  "goliat-q": [
+   "goliat-q.f21f4af9.mp3",
    8.5
   ],
-  "caravaggio-a": [
-   "caravaggio-a.71abae39.mp3",
-   8.9
+  "goliat-a": [
+   "goliat-a.0f2acede.mp3",
+   6.3
   ],
-  "pinacoteca-p": [
-   "pinacoteca-p.295af29c.mp3",
-   87.6
+  "jeronimo-p": [
+   "jeronimo-p.22098b4c.mp3",
+   41.3
   ],
-  "pinacoteca-m": [
-   "pinacoteca-m.f1325178.mp3",
-   29.0
+  "jeronimo-m": [
+   "jeronimo-m.6656303e.mp3",
+   19.3
   ],
-  "pinacoteca-q": [
-   "pinacoteca-q.1afcdab2.mp3",
+  "jeronimo-q": [
+   "jeronimo-q.164fbcd8.mp3",
+   7.7
+  ],
+  "jeronimo-a": [
+   "jeronimo-a.e094a7db.mp3",
+   5.0
+  ],
+  "descendimiento-p": [
+   "descendimiento-p.787259fa.mp3",
+   46.9
+  ],
+  "descendimiento-m": [
+   "descendimiento-m.7a699633.mp3",
+   19.3
+  ],
+  "descendimiento-q": [
+   "descendimiento-q.2b387a32.mp3",
+   7.8
+  ],
+  "descendimiento-a": [
+   "descendimiento-a.df83cd98.mp3",
+   3.5
+  ],
+  "unicornio-p": [
+   "unicornio-p.582bbbc3.mp3",
+   47.3
+  ],
+  "unicornio-m": [
+   "unicornio-m.1b1ad29a.mp3",
+   22.7
+  ],
+  "unicornio-q": [
+   "unicornio-q.de22df4a.mp3",
+   6.9
+  ],
+  "unicornio-a": [
+   "unicornio-a.4132afea.mp3",
+   5.0
+  ],
+  "danae-p": [
+   "danae-p.eafa59e3.mp3",
+   42.4
+  ],
+  "danae-m": [
+   "danae-m.d6baf881.mp3",
+   20.0
+  ],
+  "danae-q": [
+   "danae-q.aa00cc1d.mp3",
+   7.3
+  ],
+  "danae-a": [
+   "danae-a.79198165.mp3",
+   6.0
+  ],
+  "cranach-p": [
+   "cranach-p.74008f73.mp3",
+   40.0
+  ],
+  "cranach-m": [
+   "cranach-m.ebbd78d4.mp3",
+   20.2
+  ],
+  "cranach-q": [
+   "cranach-q.588b9214.mp3",
+   7.3
+  ],
+  "cranach-a": [
+   "cranach-a.058f816b.mp3",
+   4.8
+  ],
+  "scipione-p": [
+   "scipione-p.a3434ab6.mp3",
+   50.3
+  ],
+  "scipione-m": [
+   "scipione-m.8e4c192b.mp3",
+   18.9
+  ],
+  "scipione-q": [
+   "scipione-q.0fc275dc.mp3",
+   8.8
+  ],
+  "scipione-a": [
+   "scipione-a.6e7c166b.mp3",
+   6.1
+  ],
+  "diana-p": [
+   "diana-p.c913ae80.mp3",
+   47.1
+  ],
+  "diana-m": [
+   "diana-m.9e21c6f9.mp3",
+   13.9
+  ],
+  "diana-q": [
+   "diana-q.c4026972.mp3",
+   8.8
+  ],
+  "diana-a": [
+   "diana-a.e30f0268.mp3",
+   4.9
+  ],
+  "amor-p": [
+   "amor-p.8d8e2ec7.mp3",
+   59.3
+  ],
+  "amor-m": [
+   "amor-m.56d26565.mp3",
+   25.4
+  ],
+  "amor-q": [
+   "amor-q.2f88773b.mp3",
    7.2
   ],
-  "pinacoteca-a": [
-   "pinacoteca-a.c6a26fc8.mp3",
-   7.4
+  "amor-a": [
+   "amor-a.767cea43.mp3",
+   5.1
   ]
  },
  "rutas": [
@@ -1698,7 +1922,7 @@
    "id": "borghese",
    "nombre": "Villa Borghese",
    "intro": "intro-borghese",
-   "texto": "¡Hola otra vez, familia! Hoy toca Villa Borghese: el gran parque de Roma, con vistas, un lago, un reloj que funciona con agua y un cardenal con muy pocos escrúpulos. Funciona igual que ayer: caminad a vuestro aire, con la pantalla encendida, y yo os aviso al llegar a cada sitio. Dentro de la Galleria Borghese iréis vosotros marcando el paso, sala por sala. ¡En marcha!",
+   "texto": "¡Hola otra vez, familia! Hoy toca Villa Borghese: el gran parque de Roma, con vistas, un lago, un reloj que funciona con agua y un cardenal con muy pocos escrúpulos. Funciona igual que ayer: caminad a vuestro aire, con la pantalla encendida, y yo os aviso al llegar a cada sitio. Y dentro de la Galleria Borghese mandáis vosotros: veis una obra, tocáis su foto, y os la cuento. ¡En marcha!",
    "paradas": [
     {
      "id": "popolo",
@@ -1907,7 +2131,7 @@
      "lat": 41.91411,
      "lon": 12.49211,
      "r": 58,
-     "p": "Ese palacete blanco es la Galleria Borghese, y dentro hay una de las mejores colecciones del mundo. Conoced al dueño: el cardenal Scipione Borghese. Tenía buen gusto, muchísimo dinero, un tío papa y ningún escrúpulo.\nCuando quería un cuadro, lo conseguía. En 1607, a un pintor llamado Cavalier d'Arpino le confiscaron más de cien obras, por un asunto de impuestos. El papa se las regaló a su sobrino. Entre ellas había cuadros de un joven que había trabajado en su taller, un tal Caravaggio.\nUn año después se encaprichó de un Rafael que estaba en una iglesia de Perugia. ¿Solución? Lo sacaron en secreto, sin avisar a la ciudad. Hubo tal enfado que tuvieron que mandarles copias. El original sigue aquí dentro.\nPero también supo ver el talento. Apostó por un escultor de veintipocos años, Bernini, y le encargó las estatuas que vais a ver. Solo por eso, casi se le perdona.\nEste edificio nunca fue para vivir. Era una casa de fiestas y de arte, para impresionar a las visitas.\nAviso práctico: no dejan pasar mochilas ni bolsos medianos o grandes. Hay guardarropa a la entrada. Y poneos los auriculares, que dentro sigo yo.",
+     "p": "Ese palacete blanco es la Galleria Borghese, y dentro hay una de las mejores colecciones del mundo. Conoced al dueño: el cardenal Scipione Borghese. Tenía buen gusto, muchísimo dinero, un tío papa y ningún escrúpulo.\nCuando quería un cuadro, lo conseguía. En 1607, a un pintor llamado Cavalier d'Arpino le confiscaron más de cien obras, por tener armas de fuego ilegales. El papa se las regaló a su sobrino. Entre ellas había cuadros de un joven que había trabajado en su taller, un tal Caravaggio.\nUn año después se encaprichó de un Rafael que estaba en una iglesia de Perugia. ¿Solución? Lo sacaron en secreto, sin avisar a la ciudad. Hubo tal enfado que tuvieron que mandarles copias. El original sigue aquí dentro.\nPero también supo ver el talento. Apostó por un escultor de veintipocos años, Bernini, y le encargó las estatuas que vais a ver. Solo por eso, casi se le perdona.\nEste edificio nunca fue para vivir. Era una casa de fiestas y de arte, para impresionar a las visitas.\nAviso práctico: no dejan pasar mochilas ni bolsos medianos o grandes. Hay guardarropa a la entrada. Y poneos los auriculares. Dentro no hay GPS que valga, así que lo haremos con los ojos: cuando una obra os llame la atención, tocad su foto en la pantalla, y yo os la cuento.",
      "m": "Falta una parte de la colección, y tiene culpable. Dos siglos después, el príncipe Camillo Borghese se casó con Paulina, la hermana de Napoleón. Y a un cuñado así no se le dice que no. Hacia 1807, el príncipe tuvo que venderle las grandes esculturas antiguas de la familia. Están en el Louvre, en París, y no volvieron.\nEn 1902 el Estado italiano compró la villa con lo que quedaba. Y lo que quedaba es lo que vais a ver, así que imaginad cómo era antes.",
      "q": "¿Cómo consiguió Scipione el Rafael de Perugia?",
      "o": [
@@ -1921,13 +2145,35 @@
      "manual": false
     },
     {
-     "id": "paulina",
-     "zona": "Dentro de la Galleria",
-     "t": "Sala I: Paulina Bonaparte",
+     "id": "curcio",
+     "sala": "Salón de entrada",
+     "t": "Marco Curcio se lanza al abismo",
+     "p": "En el gran salón de entrada, mirad arriba, en la pared: un caballo y su jinete se tiran de cabeza al vacío. Parece que os van a caer encima.\nEs Marco Curcio. Cuenta la leyenda que en medio del Foro, donde estuvisteis ayer, se abrió un abismo que no había forma de tapar. El oráculo dijo que solo se cerraría si Roma entregaba lo más valioso que tenía. El joven Curcio entendió que era el valor de sus soldados. Se armó, montó a caballo y saltó. Y la tierra se cerró.\nAquí hay un truco. El caballo es antiguo, romano, y se encontró en la Villa Adriana, en Tívoli. El jinete lo añadió mil quinientos años después Pietro Bernini, el padre del gran Bernini. Al girar el caballo hacia abajo, lo convirtió en una caída.",
+     "m": "Antes de seguir, mirad el suelo y el techo. En el suelo hay mosaicos antiguos con gladiadores luchando de verdad, con sus nombres escritos. Algunos llevan al lado una letra griega, la zeta, que suele leerse como muerto. Y en el techo, un fresco enorme de Mariano Rossi, con tanta gente que parece que el cielo está lleno.",
+     "q": "¿Quién añadió el jinete?",
+     "o": [
+      "Miguel Ángel",
+      "El padre de Bernini",
+      "Canova"
+     ],
+     "c": 1,
+     "a": "Pietro Bernini, el padre. El talento venía de familia.",
+     "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
      "r": 58,
-     "p": "Buscad la sala de la mujer tumbada en un diván. Os presento a Paulina Bonaparte, hermana de Napoleón, esculpida por Antonio Canova entre 1805 y 1808.\nUna princesa, en mármol, casi desnuda. En aquella época fue un escándalo. Se cuenta que una dama le preguntó cómo había podido posar así, y que ella contestó tan tranquila: es que en el estudio había una estufa. Puede que la frase sea inventada, pero le pega.\nTampoco sabemos si posó de verdad. Lo que es retrato es la cara. El cuerpo es el de una diosa ideal. Mirad la manzana que tiene en la mano: representa a Venus, la ganadora del primer concurso de belleza de la mitología. Paulina no se andaba con modestias.\nAhora acercaos, sin tocar, y mirad el colchón. Está hundido donde ella se apoya. Hay arrugas en la sábana. Es piedra, pero cualquiera diría que está blando. Canova dio además un acabado con cera, para que el mármol pareciera piel.\nY hay un secreto. Dentro de la base se esconde un mecanismo que hace girar la escultura. Los invitados se sentaban, de noche, a la luz de las velas, y era Paulina la que daba la vuelta ante ellos. Puro cine, cien años antes del cine.",
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "paulina",
+     "zona": "Planta baja",
+     "t": "Paulina Bonaparte",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "p": "Una mujer tumbada en un diván, y no una cualquiera. Os presento a Paulina Bonaparte, hermana de Napoleón, esculpida por Antonio Canova entre 1804 y 1808.\nUna princesa, en mármol, casi desnuda. En aquella época fue un escándalo. Se cuenta que una dama le preguntó cómo había podido posar así, y que ella contestó tan tranquila: es que en el estudio había una estufa. Puede que la frase sea inventada, pero le pega.\nTampoco sabemos si posó de verdad. Lo que es retrato es la cara. El cuerpo es el de una diosa ideal. Mirad la manzana que tiene en la mano: representa a Venus, la ganadora del primer concurso de belleza de la mitología. Paulina no se andaba con modestias.\nAhora acercaos, sin tocar, y mirad el colchón. Está hundido donde ella se apoya. Hay arrugas en la sábana. Es piedra, pero cualquiera diría que está blando. Canova dio además un acabado con cera, para que el mármol pareciera piel.\nY hay un secreto. Dentro de la base se esconde un mecanismo que hace girar la escultura. Los invitados se sentaban, de noche, a la luz de las velas, y era Paulina la que daba la vuelta ante ellos. Puro cine, cien años antes del cine.",
      "m": "Paulina fue el miembro más rebelde de los Bonaparte. Coqueta, derrochadora y siempre en boca de todos. Pero cuando Napoleón cayó y todos lo abandonaron, fue ella quien vendió bienes para ayudarlo y se fue con él a su primer destierro, la isla de Elba.\nLa manzana tiene su historia. Tres diosas discutían por quién era la más bella, y el juez fue un príncipe troyano, Paris. Venus lo sobornó prometiéndole a la mujer más guapa del mundo, Helena. Paris le dio la manzana a Venus, se llevó a Helena, y empezó la guerra de Troya.",
      "q": "¿Qué se esconde en la base de la escultura?",
      "o": [
@@ -1937,17 +2183,19 @@
      ],
      "c": 0,
      "a": "Un mecanismo giratorio. Así los invitados la veían entera sin levantarse de la silla.",
-     "tras": "galleria",
-     "manual": true
+     "tras": null,
+     "manual": true,
+     "sala": "Sala I",
+     "obra": true
     },
     {
      "id": "david",
-     "zona": "Dentro de la Galleria",
-     "t": "Sala II: el David de Bernini",
+     "zona": "Planta baja",
+     "t": "El David de Bernini",
      "lat": 41.91411,
      "lon": 12.49211,
      "r": 58,
-     "p": "En la sala siguiente, buscad a un joven a punto de disparar una honda. Es el David de Bernini. Lo hizo hacia 1623, con unos veinticuatro años, y en cosa de ocho meses.\nSeguro que conocéis el otro David, el de Miguel Ángel, en Florencia: quieto, sereno, pensando. Bernini hace lo contrario. Elige el segundo justo del disparo. El cuerpo retorcido, los pies agarrados al suelo, la cuerda tensa. Poneos delante, en la línea de tiro. ¿A quién apunta? Goliat no está. Está detrás de vosotros. Esa es la genialidad: el gigante ocupa vuestro sitio, y de pronto formáis parte de la escena.\nAhora la cara. Frunce el ceño y se muerde los labios, como quien abre un bote muy duro. Según sus biógrafos, es la del propio Bernini. Se miraba en un espejo haciendo ese gesto. Y el espejo se lo sujetaba a veces un amigo, el cardenal Maffeo Barberini, que poco después fue el papa Urbano octavo.\nProbad ahora vosotros: poned cara de David. El que mejor lo haga, gana.\nA los pies hay una armadura. Es la que el rey Saúl le prestó y él rechazó, porque le pesaba demasiado. Y junto a ella, un arpa, porque David además era músico.",
+     "p": "Un joven a punto de disparar una honda. Es el David de Bernini. Lo hizo hacia 1623, con unos veinticuatro años, y en cosa de ocho meses.\nSeguro que conocéis el otro David, el de Miguel Ángel, en Florencia: quieto, sereno, pensando. Bernini hace lo contrario. Elige el segundo justo del disparo. El cuerpo retorcido, los pies agarrados al suelo, la cuerda tensa. Poneos delante, en la línea de tiro. ¿A quién apunta? Goliat no está. Está detrás de vosotros. Esa es la genialidad: el gigante ocupa vuestro sitio, y de pronto formáis parte de la escena.\nAhora la cara. Frunce el ceño y se muerde los labios, como quien abre un bote muy duro. Según sus biógrafos, es la del propio Bernini. Se miraba en un espejo haciendo ese gesto. Y el espejo se lo sujetaba a veces un amigo, el cardenal Maffeo Barberini, que poco después fue el papa Urbano octavo.\nProbad ahora vosotros: poned cara de David. El que mejor lo haga, gana.\nA los pies hay una armadura. Es la que el rey Saúl le prestó y él rechazó, porque le pesaba demasiado. Y junto a ella, una especie de lira, porque David además era músico. Termina en una cabeza de águila, el símbolo de los Borghese. Publicidad del cliente.",
      "m": "Gian Lorenzo Bernini fue el gran director de escena de Roma. Ya de niño asombraba. Cuentan que un papa, al ver un dibujo suyo, dijo: este será el Miguel Ángel de su siglo.\nY acertó. Suya es la columnata de la plaza de San Pedro, la fuente de los Cuatro Ríos de la plaza Navona y muchísimo más. Trabajó para ocho papas y murió con casi ochenta y dos años, trabajando prácticamente hasta el final. Hay pocas ciudades que le deban tanto a una sola persona.",
      "q": "¿De quién es la cara de este David, según los biógrafos?",
      "o": [
@@ -1957,13 +2205,15 @@
      ],
      "c": 1,
      "a": "Del propio Bernini, haciendo muecas frente a un espejo. Una especie de selfi de hace cuatrocientos años.",
-     "tras": "paulina",
-     "manual": true
+     "tras": null,
+     "manual": true,
+     "sala": "Sala II",
+     "obra": true
     },
     {
      "id": "apolo",
-     "zona": "Dentro de la Galleria",
-     "t": "Sala III: Apolo y Dafne",
+     "zona": "Planta baja",
+     "t": "Apolo y Dafne",
      "lat": 41.91411,
      "lon": 12.49211,
      "r": 58,
@@ -1977,17 +2227,19 @@
      ],
      "c": 1,
      "a": "En laurel. Dafne significa justo eso en griego.",
-     "tras": "david",
-     "manual": true
+     "tras": null,
+     "manual": true,
+     "sala": "Sala III",
+     "obra": true
     },
     {
      "id": "proserpina",
-     "zona": "Dentro de la Galleria",
-     "t": "Sala IV: el rapto de Proserpina",
+     "zona": "Planta baja",
+     "t": "El rapto de Proserpina",
      "lat": 41.91411,
      "lon": 12.49211,
      "r": 58,
-     "p": "Buscad en la sala grande, la de los emperadores, a un hombre barbudo que levanta en brazos a una mujer. Y antes de nada, mirad un detalle: la mano de él sobre el muslo de ella. Los dedos se hunden en la carne. En la carne, digo. Es mármol.\nBernini tenía veintitrés años cuando lo terminó.\nEl hombre es Plutón, el dios del mundo de los muertos. Se ha enamorado de Proserpina y se la lleva a la fuerza a su reino. Ella le empuja la cara, y la piel de él se arruga bajo la mano. Mirad su mejilla: tiene lágrimas. Y abajo está Cerbero, el perro de tres cabezas que vigila la entrada del infierno. Buscadlas todas.\nLa madre de Proserpina era Ceres, diosa de las cosechas, y se desesperó tanto que nada volvió a crecer en la tierra. Júpiter tuvo que negociar. El acuerdo fue que Proserpina pasaría una parte del año abajo y otra arriba. Cuando sube, su madre se alegra y llega la primavera. Cuando baja, llega el invierno.\nAsí explicaban los antiguos las estaciones. O sea, que hoy, 31 de diciembre, Proserpina está con Plutón. Paciencia: en marzo vuelve.",
+     "p": "En la sala grande, la de los emperadores, hay un hombre barbudo que levanta en brazos a una mujer. Y antes de nada, mirad un detalle: la mano de él sobre el muslo de ella. Los dedos se hunden en la carne. En la carne, digo. Es mármol.\nBernini tenía veintitrés años cuando lo terminó.\nEl hombre es Plutón, el dios del mundo de los muertos. Se ha enamorado de Proserpina y se la lleva a la fuerza a su reino. Ella le empuja la cara, y la piel de él se arruga bajo la mano. Mirad su mejilla: tiene lágrimas. Y abajo está Cerbero, el perro de tres cabezas que vigila la entrada del infierno. Buscadlas todas.\nLa madre de Proserpina era Ceres, diosa de las cosechas, y se desesperó tanto que nada volvió a crecer en la tierra. Júpiter tuvo que negociar. El acuerdo fue que Proserpina pasaría una parte del año abajo y otra arriba. Cuando sube, su madre se alegra y llega la primavera. Cuando baja, llega el invierno.\nAsí explicaban los antiguos las estaciones. O sea, que hoy, 31 de diciembre, Proserpina está con Plutón. Paciencia: en marzo vuelve.",
      "m": "Hay otra historia de Bernini que me encanta. Scipione tenía una estatua antigua de un Hermafrodita dormido, y le encargó al joven Bernini algo muy raro: un colchón de mármol para ponerlo debajo. Lo hizo en 1620, con sus botones y sus arrugas, y cobró sesenta escudos. La gente se quedaba más tiempo mirando el colchón que la estatua.\nFue una de las piezas que acabaron en manos de Napoleón, y hoy está en el Louvre. Aquí se quedó otra versión antigua de la figura dormida. Pero sin el colchón de Bernini.",
      "q": "¿Cuántas cabezas tiene Cerbero?",
      "o": [
@@ -1997,18 +2249,149 @@
      ],
      "c": 2,
      "a": "Tres. Y vigila que nadie salga del mundo de los muertos.",
-     "tras": "apolo",
-     "manual": true
+     "tras": null,
+     "manual": true,
+     "sala": "Sala IV",
+     "obra": true
     },
     {
-     "id": "caravaggio",
-     "zona": "Dentro de la Galleria",
-     "t": "Sala VIII: Caravaggio",
+     "id": "hermafrodita",
+     "sala": "Sala V",
+     "t": "El Hermafrodita dormido",
+     "p": "Una figura duerme boca abajo sobre un colchón. Por un lado parece una mujer. Si se pudiera ver bien por el otro, descubriríais que es también un hombre. Es Hermafrodito, hijo de Hermes y Afrodita. Una ninfa se enamoró tanto de él que pidió a los dioses que no los separaran nunca. Y los dioses, que se lo toman todo al pie de la letra, los fundieron en un solo cuerpo.\nLa figura es romana, del siglo segundo. Pero es la suplente. La titular, la que tenía un colchón de mármol hecho por Bernini, acabó en manos de Napoleón y está en el Louvre. Entonces sacaron esta, y ocupó su sitio. Su colchón es de otro escultor, Andrea Bergondi.",
+     "m": "Con aquel colchón del Louvre Bernini tenía poco más de veinte años. La gente se quedaba más tiempo mirando los botones y las arrugas que la estatua. Muchos visitantes le daban golpecitos con el dedo para comprobar que era piedra. Aquí, las manos en los bolsillos.",
+     "q": "¿Dónde está la otra versión, la del colchón de Bernini?",
+     "o": [
+      "En el Louvre",
+      "En el Prado",
+      "En Nápoles"
+     ],
+     "c": 0,
+     "a": "En el Louvre, en París. Cosas de tener a Napoleón de cuñado.",
+     "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
      "r": 58,
-     "p": "Llegamos a la sala de Caravaggio. Fue un genio y un hombre peligroso: peleas, denuncias, cárcel. En 1606 mató a un hombre en Roma, y tuvo que huir con una condena a muerte encima.\nBuscad primero al chico con la cesta de frutas. Es de sus comienzos, cuando no tenía dinero. Mirad la fruta de cerca: hay hojas secas y manchas. Otros pintaban fruta perfecta; él pintaba la del mercado.\nAhora, el cuadro oscuro: un David joven que sostiene por el pelo la cabeza cortada de Goliat. Comparadlo con el de Bernini. Aquí nadie celebra nada. David mira al muerto casi con pena.\nY ahora, el escalofrío. La cabeza de Goliat es el propio Caravaggio. Se retrató a sí mismo como el monstruo decapitado.\n¿Por qué? Hay una teoría muy conocida. Este cuadro podría haber sido para el cardenal Scipione, que tenía en su mano ayudarle a conseguir el perdón del papa. Sería una súplica pintada: aquí tenéis mi cabeza, dejadme volver. No es seguro, y los expertos discuten la fecha.\nLo que sí sabemos es el final. En el verano de 1610, Caravaggio emprendió el viaje de regreso. Murió por el camino, con treinta y ocho años. No llegó a Roma. El cuadro, sí.",
-     "m": "Buscad también a la Virgen con el Niño y una anciana, pisando una serpiente. Es la Madonna de los palafreneros. Era un encargo para la basílica de San Pedro, nada menos, pero allí duró muy poco: la retiraron enseguida.\nNo sabemos el motivo exacto. Quizá pareció poco digna: el niño demasiado crecido y desnudo, la Virgen con mucho escote, santa Ana como una abuela cualquiera. ¿Y quién estaba atento para comprarla? Scipione, claro.",
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "eneas",
+     "sala": "Sala VI",
+     "t": "Eneas huye de Troya",
+     "p": "Tres generaciones de una familia huyen de una ciudad en llamas. Es Eneas, que escapa de Troya con su padre a hombros y su hijo detrás.\nMirad las tres pieles. La del niño, blandita. La del padre joven, tensa. Y la del abuelo, arrugada y caída. Todo en el mismo mármol. Bernini tenía unos veinte años, y fue su primer gran grupo para el cardenal.\nFijaos en qué salva cada uno. El abuelo no lleva oro. Lleva las figuritas de los dioses de la casa. Y el niño, el fuego sagrado del hogar. Según la leyenda, ese es el fuego que después cuidarían las vestales. Y de los descendientes de Eneas nacerían Rómulo y Remo. O sea, que Roma empieza aquí, con una familia que huye con lo puesto.",
+     "m": "Durante mucho tiempo se discutió cuánto había hecho el hijo y cuánto el padre, Pietro Bernini. La forma de enroscar las figuras hacia arriba es todavía la del padre. Pero comparad esta con el Plutón de la sala cuatro, de apenas tres años después. En ese tiempo, el chico cambió la escultura.",
+     "q": "¿Qué lleva el abuelo en las manos?",
+     "o": [
+      "Oro",
+      "Los dioses de la casa",
+      "Una espada"
+     ],
+     "c": 1,
+     "a": "Las figuritas de los dioses de la casa. Lo que de verdad no querían perder.",
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "verdad",
+     "sala": "Sala VI",
+     "t": "La Verdad, de Bernini",
+     "p": "Una mujer desnuda y sonriente, sentada en una roca, con un sol en la mano y un pie sobre el globo terráqueo. Es la Verdad. Y es la venganza de Bernini.\nHacia 1646 estaba en el peor momento de su carrera. Había construido un campanario para San Pedro, aparecieron grietas, y lo derribaron. Sus rivales, encantados. El nuevo papa prefería a Borromini. Así que Bernini se hizo esta escultura para él mismo, sin que nadie se la encargara. El mensaje: el tiempo acabará descubriendo la verdad.\nDe hecho, falta un personaje. Arriba tenía que ir el Tiempo, volando y levantando la tela. Nunca lo hizo. El bloque de mármol se quedó años esperando y al final los herederos lo vendieron.",
+     "m": "Bernini dejó escrito en su testamento que esta escultura debía quedarse siempre en su familia, para recordarles que la mayor virtud es la verdad. Y la remontada llegó: poco después le ganó el favor a aquel mismo papa con la fuente de los Cuatro Ríos, en la plaza Navona.",
+     "q": "¿Quién falta en esta escultura?",
+     "o": [
+      "El Tiempo",
+      "El Amor",
+      "La Muerte"
+     ],
+     "c": 0,
+     "a": "El Tiempo, que tenía que destapar a la Verdad. Llegó tarde.",
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "cesto",
+     "sala": "Sala VIII",
+     "t": "Muchacho con cesta de frutas",
+     "p": "Un chico con el hombro al aire os ofrece una cesta. Caravaggio tenía poco más de veinte años, acababa de llegar a Roma sin un duro y pintaba flores y frutas en el taller de otro.\nOlvidaos un momento del chico y mirad la fruta. Hojas secas, manchas, picaduras. Otros pintaban fruta perfecta. Él pintaba la del mercado. Hay expertos en plantas que han estudiado esta cesta y han reconocido hasta enfermedades de las hojas.\nFijaos en que la fruta está más nítida que la cara. Es como si os dijera: una manzana merece la misma atención que una persona. En aquella época, eso era casi una provocación.",
+     "m": "Este cuadro era del taller del Cavalier d'Arpino, el jefe de Caravaggio. En 1607 lo detuvieron por tener armas de fuego ilegales, y para salir libre tuvo que entregar su colección de cuadros. El papa se la dio a su sobrino Scipione. Muy oportuno todo.",
+     "q": "¿Qué tiene de raro la fruta?",
+     "o": [
+      "Que es de oro",
+      "Que tiene defectos",
+      "Que está mordida"
+     ],
+     "c": 1,
+     "a": "Tiene manchas y hojas secas, como la de verdad.",
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "baco",
+     "sala": "Sala VIII",
+     "t": "El Baco enfermo",
+     "p": "Aquí está Baco, el dios del vino y de la fiesta. Y tiene una cara horrible. La piel verdosa, los labios grises, los ojos cansados. Es un dios con resaca, o algo peor.\nSe cree que es un autorretrato. Caravaggio estuvo ingresado por esos años en un hospital de Roma, no sabemos bien por qué. Unos dicen que por la coz de un caballo, otros que por unas fiebres. Como no tenía dinero para modelos, se miraba al espejo.\nComparad el color de su piel con el de los melocotones de la mesa. Las frutas están más sanas que el dios.",
+     "m": "En esta misma sala podéis ver a Caravaggio al principio y al final de su carrera. Aquí, con unos veintitantos años, enfermo y disfrazado de dios. Y en el cuadro de David y Goliat, convertido en una cabeza cortada. Entre uno y otro pasaron unos quince años. Buscad el parecido.",
+     "q": "¿Quién es probablemente este Baco?",
+     "o": [
+      "El propio Caravaggio",
+      "El cardenal",
+      "Un tabernero"
+     ],
+     "c": 0,
+     "a": "El propio Caravaggio, malo y sin dinero para modelos.",
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "palafreneros",
+     "sala": "Sala VIII",
+     "t": "La Virgen de la serpiente",
+     "p": "La Virgen enseña al niño a pisar una serpiente. Mirad los pies: él pone el suyo encima del de ella, y la aplastan juntos. La serpiente es el mal. Y la anciana que mira, seria, es santa Ana, la abuela.\nEra un encargo importantísimo, para un altar de San Pedro del Vaticano, pagado por los palafreneros, los que cuidaban los caballos del papa. Pues duró allí muy poco. Lo retiraron enseguida.\nNo sabemos el motivo exacto. Quizá el niño, demasiado mayor para ir desnudo. Quizá el escote de la Virgen. O santa Ana, que parece una abuela cualquiera de barrio. ¿Y quién estaba atento para comprarlo? Scipione, claro.",
+     "m": "A Caravaggio le gustaba usar como modelos a gente de la calle: mendigos, trabajadores, chicas de mala fama. Se cree que la modelo de esta Virgen es Lena, que también aparece en la Virgen de los peregrinos, en la iglesia de San Agustín, cerca de la plaza Navona. Aquella se puede ver gratis.",
+     "q": "¿Quién pisa la serpiente?",
+     "o": [
+      "Solo el niño",
+      "La Virgen y el niño juntos",
+      "Santa Ana"
+     ],
+     "c": 1,
+     "a": "Los dos a la vez, un pie encima del otro.",
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "goliat",
+     "sala": "Sala VIII",
+     "t": "David con la cabeza de Goliat",
+     "p": "Este es para verlo despacio. Un David muy joven sostiene por el pelo la cabeza cortada de Goliat. Acordaos del de Bernini, todo energía. Aquí nadie celebra nada. David mira al muerto casi con pena.\nY ahora, el escalofrío. La cabeza de Goliat es el propio Caravaggio. Se retrató como el monstruo decapitado.\nEn 1606 había matado a un hombre en Roma, y huyó con una condena a muerte encima. Cuando pintó esto era un fugitivo. Una teoría dice que mandó el cuadro al cardenal Scipione para que le consiguiera el perdón del papa. Como si dijera: aquí tenéis mi cabeza, dejadme volver.\nEn el verano de 1610 emprendió el viaje de regreso. Murió por el camino, con treinta y ocho años. Él no llegó a Roma. El cuadro, sí.",
+     "m": "Mirad la hoja de la espada: hay unas letras. Se suelen leer como las iniciales de una frase de san Agustín, en latín: la humildad mata a la soberbia. Si es así, Caravaggio era a la vez el soberbio y el que pedía perdón.\nEn esta sala está también su san Juan Bautista, un chico con cara de aburrido junto a un carnero. Es una de las obras que llevaba consigo en aquel último viaje.",
      "q": "¿De quién es la cabeza de Goliat?",
      "o": [
       "Del cardenal Scipione",
@@ -2016,29 +2399,190 @@
       "De un vecino"
      ],
      "c": 1,
-     "a": "Del propio Caravaggio. Un autorretrato decapitado. Pocos artistas han sido tan duros consigo mismos.",
-     "tras": "proserpina",
-     "manual": true
-    },
-    {
-     "id": "pinacoteca",
-     "zona": "Dentro de la Galleria",
-     "t": "Arriba: Rafael y Tiziano",
+     "a": "Del propio Caravaggio. Pocos artistas han sido tan duros consigo mismos.",
+     "zona": "Planta baja",
      "lat": 41.91411,
      "lon": 12.49211,
      "r": 58,
-     "p": "En la planta de arriba está la pinacoteca. Hay muchísimo, así que os propongo buscar solo dos cuadros, y verlos bien.\nEl primero, el Descendimiento de Rafael, también llamado Traslado de Cristo. Es el que se llevaron a escondidas de Perugia. Lo encargó una madre, Atalanta Baglioni, que había perdido a su hijo Grifonetto en una matanza entre familias rivales. Mirad a la Virgen, a la derecha, desmayándose. Es fácil pensar en Atalanta. Rafael tenía unos veinticuatro años.\nEl segundo, Amor sacro y Amor profano, de Tiziano. Dos mujeres junto a una fuente, una vestida con mucho lujo y otra casi desnuda. ¿Cuál es el amor sagrado? Votad antes de que siga.\nLa respuesta sorprende. Según la lectura más conocida, la desnuda es el amor celestial, porque no necesita adornos. La vestida es el terrenal. Se pintó para una boda, en 1514. Entre las dos hay un niño que mueve el agua: es Cupido.\nPero el título se lo pusieron mucho después, y nadie está seguro de lo que quería decir Tiziano. Llevamos quinientos años discutiendo.\nY con esto acaba la visita. Os pido lo último: que cada uno elija la obra que se llevaría a casa. Y que explique por qué. Feliz último día del año, familia.",
-     "m": "Si os quedan fuerzas, buscad la Dánae de Correggio, una de las pinturas más delicadas del museo, y el retrato de un hombre que hizo Antonello da Messina, que os mira de reojo como si supiera algo de vosotros.\nY no os olvidéis de los techos. Sobre todo el de la gran sala de entrada, con figuras que parecen salirse. Los hicieron a finales del siglo dieciocho, a la vez que el lago y su templo. En esta casa, hasta el techo quería engañaros.",
-     "q": "¿Quién mueve el agua en el cuadro de Tiziano?",
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "jeronimo",
+     "sala": "Sala VIII",
+     "t": "San Jerónimo escribiendo",
+     "p": "Un anciano estudia, tan concentrado que ni nos ha visto. Es san Jerónimo, el que tradujo la Biblia al latín.\nMirad las dos cabezas redondas del cuadro. A un lado, la calva del santo. Al otro, una calavera sobre un libro. Son casi iguales, y el brazo larguísimo con la pluma va de una a la otra. Es toda la vida en una línea: aquí la cabeza que piensa, allí lo que quedará de ella.\nY fijaos en lo poco que hay. Una mesa, unos libros, una tela roja, una blanca. El fondo es oscuridad. Se nota que lo pintó deprisa, y hay quien cree que no llegó a terminarlo.",
+     "m": "A Jerónimo se le suele pintar con un león. Cuenta la leyenda que un león entró cojeando en su monasterio. Todos los monjes huyeron, menos él, que le sacó una espina de la pata, y el animal se quedó a vivir allí. Caravaggio quitó el león. Le interesaba más el hombre.",
+     "q": "¿Qué hace de pareja con la cabeza del santo?",
      "o": [
-      "Cupido",
-      "Un pez",
-      "Neptuno"
+      "Un león",
+      "Una calavera",
+      "Una vela"
+     ],
+     "c": 1,
+     "a": "Una calavera. Dos cabezas y una pluma entre ellas.",
+     "zona": "Planta baja",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "descendimiento",
+     "sala": "Sala IX",
+     "t": "El Descendimiento, de Rafael",
+     "p": "Unos hombres llevan el cuerpo de Cristo, y se nota el peso: mirad las venas de los brazos y cómo se echan hacia atrás. A la derecha, la Virgen se desmaya.\nLo encargó una madre, Atalanta Baglioni, de Perugia. Su hijo Grifonetto había participado en una matanza dentro de su propia familia, y lo mataron por venganza. Es fácil verla a ella en esa Virgen que se cae. Rafael tenía veinticuatro años.\nEl cuadro estuvo en Perugia cien años. Hasta que una noche de 1608, con ayuda de los propios frailes, lo sacaron a escondidas y se lo mandaron al papa, para su sobrino Scipione. La ciudad se puso furiosa. Les enviaron copias. El original sigue aquí.",
+     "m": "Fijaos en la mujer arrodillada de la derecha, que se gira para sostener a la Virgen. Esa postura retorcida se parece mucho a la de la Virgen de un cuadro redondo de Miguel Ángel que está en Florencia, el Tondo Doni. Rafael acababa de estar allí. Aprendía de todos, y muy rápido.",
+     "q": "¿Cómo llegó el cuadro a esta casa?",
+     "o": [
+      "Comprado",
+      "Sacado de noche",
+      "En una apuesta"
+     ],
+     "c": 1,
+     "a": "Lo sacaron de noche de una iglesia de Perugia.",
+     "zona": "Primera planta",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "unicornio",
+     "sala": "Sala IX",
+     "t": "La dama del unicornio",
+     "p": "Una chica rubia os mira muy seria, con algo en brazos. ¿Un perrito? No. Un unicornio pequeñito.\nHasta 1936 este cuadro era otro. Lo que se veía era una santa, santa Catalina, con un manto y una rueda. Lo limpiaron, le hicieron radiografías, y debajo de esa pintura apareció la chica con su unicornio. Alguien la había disfrazado de santa.\nPero hay más. Debajo del unicornio, los rayos X mostraron un perro. Así que primero fue un perro, símbolo de fidelidad. Luego un unicornio, símbolo de pureza. Y luego, una santa. Tres cuadros en uno. Es de Rafael, muy joven.",
+     "m": "¿Quién es ella? No se sabe. Se ha propuesto que sea Maddalena Doni, una novia rica de Florencia, a la que Rafael pintó también de casada. Mirad la postura, girada, con las manos abajo y el paisaje detrás. ¿Os suena? Leonardo estaba pintando la Mona Lisa en la misma ciudad, por los mismos años.",
+     "q": "¿Qué había debajo del unicornio?",
+     "o": [
+      "Un gato",
+      "Un perro",
+      "Un bebé"
+     ],
+     "c": 1,
+     "a": "Un perro. Y encima de todo, una santa que no era.",
+     "zona": "Primera planta",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "danae",
+     "sala": "Sala X",
+     "t": "Dánae, de Correggio",
+     "p": "A la princesa Dánae la encerró su padre en una torre, porque un oráculo le dijo que un nieto suyo lo mataría. Sin hombres, no hay nietos. Pero no contaba con Júpiter, que se convirtió en lluvia de oro y entró. Mirad arriba la nube dorada, y cómo cae alguna gota.\nEl nieto nació. Fue Perseo, el que cortó la cabeza a Medusa. Y sí, acabó matando al abuelo, sin querer. A los oráculos no se les gana.\nMi parte favorita son los dos angelitos de abajo, a lo suyo. Están frotando algo en una piedra para comprobar si el oro es bueno. En plena escena mitológica, control de calidad.",
+     "m": "Este cuadro ha viajado más que nosotros. Se pintó para el duque de Mantua, que se lo regaló al emperador Carlos quinto. Pasó por España, y después por media Europa, de colección en colección. El marido de Paulina Bonaparte, Camillo Borghese, lo compró en París en 1827.",
+     "q": "¿En qué se convirtió Júpiter?",
+     "o": [
+      "En toro",
+      "En lluvia de oro",
+      "En cisne"
+     ],
+     "c": 1,
+     "a": "En lluvia de oro. Lo de toro y lo de cisne también lo hizo, pero con otras.",
+     "zona": "Primera planta",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "cranach",
+     "sala": "Sala X",
+     "t": "Venus y el ladrón de miel",
+     "p": "Entre tanto italiano, un alemán: Lucas Cranach. Esta Venus es alta, delgadísima, y no lleva nada encima. Bueno, sí: un sombrero enorme a la última moda de su país. Que se note la elegancia.\nA su lado está Cupido, enfurruñado. Ha robado un panal, y las abejas lo están acribillando. Se queja a su madre. Y en el poema antiguo del que sale la historia, ella le contesta, más o menos: pues tú también eres pequeño, y mira el daño que haces con tus flechas.\nLos versos en latín de arriba traen la moraleja: el placer es breve, y viene con pinchazos.",
+     "m": "Cranach era amigo de Lutero, el que rompió con el papa. Fue testigo de su boda y le hizo los retratos más conocidos. Y aquí está, colgado en casa del sobrino de un papa. Fue además uno de los primeros cuadros que consiguió Scipione. Para el arte, el cardenal no preguntaba la religión.",
+     "q": "¿Por qué se queja Cupido?",
+     "o": [
+      "Por las abejas",
+      "Por el frío",
+      "Por el sombrero"
      ],
      "c": 0,
-     "a": "Cupido, metido hasta el codo entre los dos amores. Quizá para decirnos que lo mejor es mezclarlos.",
-     "tras": "caravaggio",
-     "manual": true
+     "a": "Por las picaduras. Quien roba miel, ya se sabe.",
+     "zona": "Primera planta",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "scipione",
+     "sala": "Sala XIV",
+     "t": "El cardenal Scipione, por duplicado",
+     "p": "Por fin, cara a cara con el dueño de la casa: el cardenal Scipione Borghese, por Bernini. Papada, bigote, un botón mal abrochado y la boca entreabierta, como si lo hubiéramos pillado hablando. Bernini no lo hizo posar quieto. Lo dibujaba mientras charlaba y se movía.\n¿Y por qué hay dos casi iguales? Con el primero casi acabado, apareció una grieta en la frente. Buscadla. Bernini, sin decir nada, talló otro a toda velocidad. Según su hijo, en tres días. Según otro biógrafo, en quince noches.\nEl día de la entrega enseñó primero el roto. El cardenal disimuló el disgusto como pudo. Y entonces Bernini destapó el segundo. Jugad a decidir cuál es más natural.",
+     "m": "Por esta sala buscad también los autorretratos pintados de Bernini. Uno de ellos, el de mayor, fue durante años la imagen de un billete italiano, el de cincuenta mil liras. Y mirad el techo: los gigantes que parecen sostenerlo están pintados. Es de Giovanni Lanfranco.",
+     "q": "¿Por qué hizo Bernini un segundo busto?",
+     "o": [
+      "El primero se rompió",
+      "El cardenal engordó",
+      "Se lo robaron"
+     ],
+     "c": 0,
+     "a": "Le salió una grieta en la frente. La repetición fue un récord de velocidad.",
+     "zona": "Primera planta",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "diana",
+     "sala": "Sala XIX",
+     "t": "La caza de Diana",
+     "p": "Un concurso de tiro con arco entre chicas. Diana, la diosa de la caza, en el centro, levanta los premios. Una flecha ha dado en el poste, otra en la cinta y otra en el pájaro. Buscadlas.\nAhora mirad a la derecha, entre los arbustos: hay dos hombres espiando. Mala idea. Diana no perdona a los mirones, y un perro ya los ha descubierto. Y la ninfa que se baña en primer plano os mira a vosotros. Porque también estáis mirando.\nLa historia del cuadro es de mafia. Domenichino lo pintó para otro cardenal. Scipione lo quería. El pintor se negó, y Scipione lo metió unos días en la cárcel. Se quedó con el cuadro, claro.",
+     "m": "A otro mirón, Acteón, Diana lo pilló viéndola bañarse y lo convirtió en ciervo. Lo devoraron sus propios perros, que no lo reconocieron. Así que esos dos de los arbustos se están jugando bastante.",
+     "q": "¿Qué le pasó a Domenichino por no entregar el cuadro?",
+     "o": [
+      "Pagó una multa",
+      "Fue a la cárcel",
+      "Se fue a España"
+     ],
+     "c": 1,
+     "a": "A la cárcel unos días. Scipione no aceptaba un no.",
+     "zona": "Primera planta",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
+    },
+    {
+     "id": "amor",
+     "sala": "Sala XX",
+     "t": "Amor sacro y amor profano",
+     "p": "La gran joya de la pintura de esta casa. Dos mujeres junto a una fuente, una vestida con mucho lujo y otra casi desnuda. Es de Tiziano, que tenía unos veinticinco años. ¿Cuál es el amor sagrado? Votad antes de que siga.\nLa respuesta sorprende. Según la lectura más conocida, la desnuda es el amor celestial, porque no necesita adornos. La vestida es el terrenal. Aunque hoy muchos piensan que es otra cosa: un regalo de boda, con la novia vestida para el público y, al lado, el amor ardiente que le espera en casa.\nEntre las dos, Cupido mueve el agua. Y mirad la fuente: es un sarcófago antiguo. Una tumba de la que sale agua. El amor es más fuerte que la muerte.\nCon esto acaba la visita. Que cada uno elija la obra que se llevaría a casa, y que explique por qué. Feliz último día del año, familia.",
+     "m": "Se cuenta que en 1899 los banqueros Rothschild ofrecieron por este cuadro cuatro millones de liras, más de lo que se calculaba que valían la villa y todas sus obras juntas. Los Borghese dijeron que no. Tres años después, el Estado italiano se lo quedó todo por menos dinero.\nY otra cosa: si veis cerca el retrato de un hombre que os mira de reojo, con media sonrisa, es de Antonello da Messina.",
+     "q": "¿Qué es en realidad la fuente?",
+     "o": [
+      "Una bañera",
+      "Un sarcófago",
+      "Un altar"
+     ],
+     "c": 1,
+     "a": "Un sarcófago romano. Una tumba convertida en fuente.",
+     "zona": "Primera planta",
+     "lat": 41.91411,
+     "lon": 12.49211,
+     "r": 58,
+     "tras": null,
+     "manual": true,
+     "obra": true
     }
    ]
   }

@@ -1,0 +1,102 @@
+{
+ "eneas": {
+  "autor": "Gian Lorenzo Bernini",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Aeneas,_Anchises,_and_Ascanius_by_Bernini.jpg"
+ },
+ "apolo": {
+  "autor": "Architas",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Apollo_and_Daphne_(Bernini)_(cropped).jpg"
+ },
+ "david": {
+  "autor": "Gian Lorenzo Bernini",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bernini%27s_David_02.jpg"
+ },
+ "verdad": {
+  "autor": "",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Bernini_Truth_unveiled_by_Time_Gal_Borghese.jpg"
+ },
+ "cesto": {
+  "autor": "Caravaggio",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Boy_with_a_Basket_of_Fruit-Caravaggio_(1593).jpg"
+ },
+ "jeronimo": {
+  "autor": "Caravaggio",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Caravaggio_-_Saint_Jerome_-_Galleria_Borghese.jpg"
+ },
+ "danae": {
+  "autor": "Antonio da Correggio",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Correggio_008.jpg"
+ },
+ "goliat": {
+  "autor": "Caravaggio",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:David_with_the_Head_of_Goliath-Caravaggio_(1610).jpg"
+ },
+ "diana": {
+  "autor": "Domenichino",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Domenichino_-_La_caccia_di_Diana_(Galleria_Borghese).jpg"
+ },
+ "scipione": {
+  "autor": "Sailko",
+  "lic": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Gian_lorenzo_bernini,_ritratto_del_cardinale_scipione_borghese,_1632_ca,_CCLXV_01.JPG"
+ },
+ "cranach": {
+  "autor": "Lucas Cranach the Elder",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Venus_mit_Cupid_als_Honigdieb_(Galleria_Borghese).jpg"
+ },
+ "palafreneros": {
+  "autor": "Caravaggio",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Madonna_and_Child_with_St._Anne-Caravaggio_(c._1605-6).jpg"
+ },
+ "paulina": {
+  "autor": "Antonio Canova",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Paolina_Borghese_(Canova).jpg"
+ },
+ "curcio": {
+  "autor": "Sailko",
+  "lic": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Pietro_bernini,_marco_curzio_a_cavallo,_1619,_su_cavallo_antico_del_I-II_secolo_dc._01.jpg"
+ },
+ "unicornio": {
+  "autor": "Raphael",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_Lady_with_a_Unicorn_by_Raphael.jpg"
+ },
+ "descendimiento": {
+  "autor": "Raphael",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Raffaello,_pala_baglioni,_deposizione.jpg"
+ },
+ "hermafrodita": {
+  "autor": "Andrea Bergondi",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Sleeping_Hermaphroditus,_Roman_copy_of_the_original,_2nd_century_AD,_marble_-_Galleria_Borghese_-_Rome,_Italy_-_DSC04771.jpg"
+ },
+ "proserpina": {
+  "autor": "Gian Lorenzo Bernini",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Rape_of_Proserpina_(Rome).jpg"
+ },
+ "amor": {
+  "autor": "Titian",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Tiziano_-_Amor_Sacro_y_Amor_Profano_(Galer%C3%ADa_Borghese,_Roma,_1514)FXD.jpg"
+ },
+ "baco": {
+  "autor": "Caravaggio",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Young_Sick_Bacchus-Caravaggio_(1593).jpg"
+ }
+}

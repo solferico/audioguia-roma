@@ -8,23 +8,26 @@
 <link rel="apple-touch-icon" href="icono.png"><link rel="icon" href="icono.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&display=swap">
-<link rel="stylesheet" href="lib/leaflet.css"><link rel="stylesheet" href="app.css?v=5">
+<link rel="stylesheet" href="lib/leaflet.css"><link rel="stylesheet" href="app.css?v=8">
 </head><body>
 <div id="mapa" aria-label="Mapa"></div>
 <button id="centrar" aria-label="Centrar en mi posición">Yo</button>
 <main id="hoja">
   <div id="aviso" role="status" hidden></div>
-  <nav><button id="tab-ahora" aria-pressed="true">Ahora</button><button id="tab-lista" aria-pressed="false">Paradas</button>
-    <label id="autol"><input type="checkbox" id="auto" checked> Automático</label></nav>
+  <nav><button id="tab-ahora" aria-pressed="true">Ahora</button><button id="tab-lista" aria-pressed="false">Paradas</button><button id="tab-obras" aria-pressed="false" hidden>Museo</button>
+    <label id="autol"><input type="checkbox" id="auto" checked> Auto</label></nav>
   <section id="ahora">
     <p id="donde">Buscando tu posición…</p>
     <button id="esto">¿Qué es esto?</button>
     <h1 id="titulo">Roma</h1>
+    <img id="foto" alt="" hidden>
     <div id="extra"><button id="mas">Cuéntame más</button><button id="reto">Reto</button></div>
     <div id="quiz" hidden></div>
     <p id="texto"></p>
+    <div id="luego" hidden></div>
   </section>
   <section id="lista" hidden></section>
+  <section id="obras" hidden></section>
 </main>
 <footer id="player">
   <input type="range" id="barra" min="0" max="100" value="0" step="0.1" aria-label="Posición del audio">
@@ -54,5 +57,5 @@
   <button id="permiso-no">Seguir sin ubicación</button>
 </div></div>
 <audio id="audio" preload="auto" playsinline></audio>
-<script src="lib/leaflet.js"></script><script src="guia.js?v=7"></script>
+<script src="lib/leaflet.js"></script><script src="guia.js?v=8"></script>
 </body></html>

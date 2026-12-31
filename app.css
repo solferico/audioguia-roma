@@ -41,3 +41,16 @@ nav button[aria-pressed=true]{background:var(--p);color:#fff}
 #permiso{position:fixed;inset:0;z-index:3000;background:#fff;overflow:auto;padding:calc(20px + env(safe-area-inset-top)) 24px calc(20px + env(safe-area-inset-bottom))}
 #permiso>div{max-width:32em;margin:auto}#permiso h2{font-size:18px;margin:16px 0 4px}#permiso ol{margin:0;padding-left:24px}#permiso li{margin:6px 0}#permiso p{margin:0}
 #permiso button{display:block;width:100%;margin-top:12px}#permiso-ya{background:var(--p);color:#fff;min-height:60px;margin-top:20px!important}
+/* Modo museo: sin mapa, las fotos ocupan la pantalla */
+body.museo{grid-template-rows:0 minmax(0,1fr) auto}
+body.museo #mapa,body.museo #centrar,body.museo #autol,body.museo #tab-lista,body.museo #esto{display:none}
+body.museo #hoja{grid-row:2;padding-top:env(safe-area-inset-top)}body.museo #player{grid-row:3}
+#obras h2{font:400 26px Forum,Georgia,serif;margin:20px 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+#obras h2 small{font:15px -apple-system,system-ui,sans-serif;color:#6b4259}#obras p{margin:4px 0}
+.rejilla{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.obra{display:flex;flex-direction:column;gap:6px;padding:0 0 10px;text-align:left;overflow:hidden;font-size:16px;line-height:1.25}
+.obra img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 25%;background:#e3d3dc}.obra span,.obra small{padding:0 10px}.obra small{font-weight:400;color:#6b4259}
+.obra.oida img{opacity:.55}.obra.act{outline:3px solid var(--s)}
+#foto{display:block;width:100%;max-height:46dvh;object-fit:contain;background:#210716;border-radius:12px;margin-bottom:12px}
+#luego h2{font:400 26px Forum,Georgia,serif;margin:20px 0 8px}#luego .obra{width:100%;flex-direction:row;align-items:center;padding:0}#luego .obra img{width:110px;flex:none}
+.salir{width:100%;margin:24px 0 12px}#obras a{color:#6b4259;font-size:15px}
