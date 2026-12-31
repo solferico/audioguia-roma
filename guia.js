@@ -135,8 +135,9 @@ function tic(){
   // Al acabar la historia del palacete, se ofrece pasar al modo museo
   if(!museoOfrecido&&!sonando()&&!cuenta&&obras().length&&oidas.has('galleria')&&(cur?.id==='galleria'||fiable()&&dist(pos,S.find(s=>s.id==='galleria'))<90)){
     museoOfrecido=true;ofrecida='museo';return aviso('¿Vais a entrar? Dentro eliges cada obra por su foto.',[['Entrar en el museo',entraMuseo],['Todavía no',()=>{ofrecida=null;ocultaAviso()}]])}
-  if(ofrecida==='museo'&&!$('aviso').hidden&&!(fiable()&&dist(pos,S.find(s=>s.id==='galleria'))>150))return;
   const s=aqui();
+  // El ofrecimiento del museo se queda puesto, salvo que ya estéis en otra parada (los jardines están al lado)
+  if(ofrecida==='museo'&&!$('aviso').hidden&&!(fiable()&&(dist(pos,S.find(s=>s.id==='galleria'))>150||s&&!s.manual&&cerca(s)<=.8)))return;
   if(cuenta){const q=cuenta.s;if(fiable()&&cerca(q)>1.2){paraCuenta();ocultaAviso()}else return}
   if(!s){
     // Entre paradas no se queda callada: ofrece la más cercana
@@ -285,7 +286,7 @@ function empieza(ruta){
   map.fitBounds(ps.map(s=>[s.lat,s.lon]),{padding:[24,24]});
   brujula();gps();despierta();setInterval(tic,2000);pinta();
 }
-fetch('rutas.json?v=8').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+fetch('rutas.json?v=9').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   D=d;
   map=L.map('mapa',{zoomControl:false}).setView([41.9,12.485],14);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);

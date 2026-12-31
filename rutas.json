@@ -5,8 +5,8 @@
    28.6
   ],
   "intro-borghese": [
-   "intro-borghese.1eafba33.mp3",
-   27.7
+   "intro-borghese.b53fd9cf.mp3",
+   28.9
   ],
   "coliseo-p": [
    "coliseo-p.5ec7ed18.mp3",
@@ -797,7 +797,7 @@
    89.1
   ],
   "galleria-m": [
-   "galleria-m.558a35d6.mp3",
+   "galleria-m.1949c95e.mp3",
    33.0
   ],
   "galleria-q": [
@@ -807,6 +807,150 @@
   "galleria-a": [
    "galleria-a.34d45a0e.mp3",
    7.2
+  ],
+  "secretos-p": [
+   "secretos-p.ef611659.mp3",
+   84.5
+  ],
+  "secretos-m": [
+   "secretos-m.58276bbd.mp3",
+   39.0
+  ],
+  "secretos-q": [
+   "secretos-q.d9d5bd27.mp3",
+   7.7
+  ],
+  "secretos-a": [
+   "secretos-a.fca374c7.mp3",
+   7.0
+  ],
+  "gamos-p": [
+   "gamos-p.237c82e5.mp3",
+   76.7
+  ],
+  "gamos-m": [
+   "gamos-m.55653bb6.mp3",
+   40.2
+  ],
+  "gamos-q": [
+   "gamos-q.435cb8c0.mp3",
+   8.4
+  ],
+  "gamos-a": [
+   "gamos-a.dca14136.mp3",
+   6.0
+  ],
+  "entrada-p": [
+   "entrada-p.3bb604bf.mp3",
+   67.7
+  ],
+  "entrada-m": [
+   "entrada-m.843c8790.mp3",
+   32.9
+  ],
+  "entrada-q": [
+   "entrada-q.1bfec547.mp3",
+   9.0
+  ],
+  "entrada-a": [
+   "entrada-a.7180f4eb.mp3",
+   6.6
+  ],
+  "platanos-p": [
+   "platanos-p.2f93f38b.mp3",
+   75.1
+  ],
+  "platanos-m": [
+   "platanos-m.32d519ea.mp3",
+   33.0
+  ],
+  "platanos-q": [
+   "platanos-q.c3e51b3f.mp3",
+   9.5
+  ],
+  "platanos-a": [
+   "platanos-a.1b249338.mp3",
+   6.0
+  ],
+  "ruina-p": [
+   "ruina-p.6d7ac078.mp3",
+   63.2
+  ],
+  "ruina-m": [
+   "ruina-m.3df7133f.mp3",
+   33.4
+  ],
+  "ruina-q": [
+   "ruina-q.4b2b6c1f.mp3",
+   8.4
+  ],
+  "ruina-a": [
+   "ruina-a.77c54eef.mp3",
+   5.9
+  ],
+  "ingles-p": [
+   "ingles-p.75fbf2f6.mp3",
+   78.0
+  ],
+  "ingles-m": [
+   "ingles-m.4ab0b7c7.mp3",
+   28.9
+  ],
+  "ingles-q": [
+   "ingles-q.c6c33f69.mp3",
+   8.3
+  ],
+  "ingles-a": [
+   "ingles-a.71cdd908.mp3",
+   6.6
+  ],
+  "conejos-p": [
+   "conejos-p.9d8b2eec.mp3",
+   65.3
+  ],
+  "conejos-m": [
+   "conejos-m.d5091c90.mp3",
+   35.2
+  ],
+  "conejos-q": [
+   "conejos-q.667e9c11.mp3",
+   9.1
+  ],
+  "conejos-a": [
+   "conejos-a.6780a530.mp3",
+   6.1
+  ],
+  "egipcio-p": [
+   "egipcio-p.da1ef248.mp3",
+   75.5
+  ],
+  "egipcio-m": [
+   "egipcio-m.cff72848.mp3",
+   26.6
+  ],
+  "egipcio-q": [
+   "egipcio-q.71c89bde.mp3",
+   9.0
+  ],
+  "egipcio-a": [
+   "egipcio-a.81fc4db9.mp3",
+   6.5
+  ],
+  "tempietto-p": [
+   "tempietto-p.d5ad2a39.mp3",
+   61.7
+  ],
+  "tempietto-m": [
+   "tempietto-m.31250984.mp3",
+   20.2
+  ],
+  "tempietto-q": [
+   "tempietto-q.83040087.mp3",
+   8.9
+  ],
+  "tempietto-a": [
+   "tempietto-a.3af39219.mp3",
+   3.9
   ],
   "curcio-p": [
    "curcio-p.424cc61f.mp3",
@@ -1922,7 +2066,7 @@
    "id": "borghese",
    "nombre": "Villa Borghese",
    "intro": "intro-borghese",
-   "texto": "¡Hola otra vez, familia! Hoy toca Villa Borghese: el gran parque de Roma, con vistas, un lago, un reloj que funciona con agua y un cardenal con muy pocos escrúpulos. Funciona igual que ayer: caminad a vuestro aire, con la pantalla encendida, y yo os aviso al llegar a cada sitio. Y dentro de la Galleria Borghese mandáis vosotros: veis una obra, tocáis su foto, y os la cuento. ¡En marcha!",
+   "texto": "¡Hola otra vez, familia! Hoy toca Villa Borghese: el gran parque de Roma, con vistas, jardines secretos, un lago, un reloj que funciona con agua y un cardenal con muy pocos escrúpulos. Funciona igual que ayer: caminad a vuestro aire, con la pantalla encendida, y yo os aviso al llegar a cada sitio. Y dentro de la Galleria Borghese mandáis vosotros: veis una obra, tocáis su foto, y os la cuento. ¡En marcha!",
    "paradas": [
     {
      "id": "popolo",
@@ -2132,7 +2276,7 @@
      "lon": 12.49211,
      "r": 58,
      "p": "Ese palacete blanco es la Galleria Borghese, y dentro hay una de las mejores colecciones del mundo. Conoced al dueño: el cardenal Scipione Borghese. Tenía buen gusto, muchísimo dinero, un tío papa y ningún escrúpulo.\nCuando quería un cuadro, lo conseguía. En 1607, a un pintor llamado Cavalier d'Arpino le confiscaron más de cien obras, por tener armas de fuego ilegales. El papa se las regaló a su sobrino. Entre ellas había cuadros de un joven que había trabajado en su taller, un tal Caravaggio.\nUn año después se encaprichó de un Rafael que estaba en una iglesia de Perugia. ¿Solución? Lo sacaron en secreto, sin avisar a la ciudad. Hubo tal enfado que tuvieron que mandarles copias. El original sigue aquí dentro.\nPero también supo ver el talento. Apostó por un escultor de veintipocos años, Bernini, y le encargó las estatuas que vais a ver. Solo por eso, casi se le perdona.\nEste edificio nunca fue para vivir. Era una casa de fiestas y de arte, para impresionar a las visitas.\nAviso práctico: no dejan pasar mochilas ni bolsos medianos o grandes. Hay guardarropa a la entrada. Y poneos los auriculares. Dentro no hay GPS que valga, así que lo haremos con los ojos: cuando una obra os llame la atención, tocad su foto en la pantalla, y yo os la cuento.",
-     "m": "Falta una parte de la colección, y tiene culpable. Dos siglos después, el príncipe Camillo Borghese se casó con Paulina, la hermana de Napoleón. Y a un cuñado así no se le dice que no. Hacia 1807, el príncipe tuvo que venderle las grandes esculturas antiguas de la familia. Están en el Louvre, en París, y no volvieron.\nEn 1902 el Estado italiano compró la villa con lo que quedaba. Y lo que quedaba es lo que vais a ver, así que imaginad cómo era antes.",
+     "m": "Falta una parte de la colección, y tiene culpable. Dos siglos después, el príncipe Camillo Borghese se casó con Paulina, la hermana de Napoleón. Y a un cuñado así no se le dice que no. Hacia 1807, el príncipe tuvo que venderle las grandes esculturas antiguas de la familia. Están en el Louvre, en París, y no volvieron.\nEn 1901 el Estado italiano compró la villa con lo que quedaba. Y lo que quedaba es lo que vais a ver, así que imaginad cómo era antes.",
      "q": "¿Cómo consiguió Scipione el Rafael de Perugia?",
      "o": [
       "Lo ganó a las cartas",
@@ -2141,6 +2285,186 @@
      ],
      "c": 1,
      "a": "Se lo llevaron en secreto de una iglesia. A la ciudad le mandaron copias para calmar los ánimos.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "secretos",
+     "zona": "Los jardines",
+     "t": "Los jardines secretos",
+     "lat": 41.91482,
+     "lon": 12.49105,
+     "r": 40,
+     "p": "Junto al palacete están los jardines secretos del cardenal Scipione. Si la verja está cerrada, asomaos: normalmente solo se entra con visita reservada, pero desde fuera ya se adivina el truco.\nSecreto no quería decir escondido, sino privado. Eran jardines pequeños, cerrados con muros, para el dueño y sus invitados. Los dos primeros se hicieron entre 1610 y 1633, a los lados del palacio. A uno lo llamaban el de los melangoli, los naranjos amargos. Al otro, el de las flores. Los muros protegían del frío a los naranjos y a los limoneros.\nAquí no se plantaba cualquier cosa. En el siglo diecisiete, un bulbo llegado de muy lejos era una joya. Tulipanes, narcisos y jacintos se enseñaban como quien enseña un cuadro. Dentro del palacio, estatuas. Fuera, flores. Y las dos cosas decían lo mismo: mirad lo que tengo.\nAhora buscad el edificio elegante que cierra el jardín, con dos grandes jaulas encima. Es la Uccelliera, la pajarera. Dentro vivían aves raras, y los techos se pintaron con pérgolas y pájaros. Los de verdad volaban por debajo de los pintados.\nEn invierno las flores duermen. Imaginadlo en primavera, con todo abierto a la vez.",
+     "m": "Siguiendo el paseo hay otro pabellón, la Meridiana, que quiere decir reloj de sol. Buscadlo en el centro de la fachada que mira al jardín. Se levantó entre 1680 y 1688, en el sitio de un edificio mucho más humilde: un criadero de pollos.\nY la fachada engaña un poco. El terreno está en cuesta, y los arquitectos la remataron por arriba para que no se notara.\nBuscad también dragones. El dragón, junto con el águila, es el símbolo de los Borghese, y lo repitieron por todas partes. A ver quién encuentra más antes de salir del parque.",
+     "q": "¿Quién vivía en la Uccelliera?",
+     "o": [
+      "Los jardineros",
+      "Pájaros raros",
+      "Los caballos"
+     ],
+     "c": 1,
+     "a": "Pájaros raros. Uccello es pájaro en italiano, y la Uccelliera era una pajarera de lujo.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "gamos",
+     "zona": "Los jardines",
+     "t": "El parque de los Gamos",
+     "lat": 41.9154,
+     "lon": 12.49161,
+     "r": 48,
+     "p": "Estáis en la parte de atrás del palacete, en el Parco dei Daini, el parque de los gamos. Hasta finales del siglo diecinueve, por aquí andaban sueltos gamos y gacelas. Era el jardín reservado del príncipe.\nBuscad unos pilares altísimos con cabeza y medio cuerpo de persona. Se llaman hermas. Las hizo Pietro Bernini, y le ayudó su hijo, que era jovencísimo. Al chico, según contó un guarda de la villa en 1650, le tocaron las frutas y las flores. Aquel chico era Gian Lorenzo Bernini, el que después dejaría a Roma con la boca abierta. Así que mirad bien las frutas: son los deberes de un genio.\nAl fondo hay un muro decorado como el escenario de un teatro. Es de hacia 1615, y lo llaman la Prospettiva del Teatro. Tenía ventanas con rejas, y detrás empezaba la zona salvaje, donde se cazaba. Los invitados miraban la naturaleza desde aquí, como quien mira una pantalla. Hoy, al otro lado de ese límite, está el zoo.\nLa fuente redonda tiene en el centro a Venus. Antes había otra, con Narciso, aquel que se enamoró de su propio reflejo. En una casa como esta, no desentonaba.",
+     "m": "En aquel muro del teatro hubo una lápida con las normas del parque. Y son las mejores normas que he leído nunca. Venía a decir: seas quien seas, no temas aquí a la ley. Ve donde quieras, pide lo que desees y márchate cuando te parezca. Eso sí: disfruta del jardín y cuídalo.\nHoy la lápida original está en los Museos Vaticanos. Pero mirad a vuestro alrededor, gente corriendo, perros, niños, y decidme si no sigue en vigor.\nHabía además dos esfinges egipcias en la entrada del paseo. Esas acabaron en París, en el Louvre, con tantas otras cosas de esta casa.",
+     "q": "¿Qué talló el joven Bernini en las hermas?",
+     "o": [
+      "Los ojos",
+      "Los nombres",
+      "Las frutas y las flores"
+     ],
+     "c": 2,
+     "a": "Las frutas y las flores. Su padre, Pietro, se ocupó del resto.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "entrada",
+     "zona": "Los jardines",
+     "t": "El primer jardín del cardenal",
+     "lat": 41.9126,
+     "lon": 12.4905,
+     "r": 50,
+     "p": "Este paseo arbolado que lleva al palacete era la tarjeta de visita del cardenal Scipione. El primer jardín de la villa.\nHoy lo veis suelto y natural. Pero en 1606 era pura geometría. El arquitecto Flaminio Ponzio lo dividió en veintitrés cuadros, separados por setos altos y recortados. En cada cuadro, un tipo de árboles. Imaginad veintitrés habitaciones sin techo, y vosotros paseando por los pasillos.\nA los lados del paseo quedan dos fuentes de entonces, medio metidas entre los árboles. Una era redonda y la otra ovalada. Las llaman las Fuentes Oscuras, y no hay ningún misterio: es que les da siempre la sombra. A ver quién ve la primera.\nEn verano, esa sombra valía oro. Un jardín romano no era solo para mirarlo. Era el aire acondicionado de la época: árboles, agua y paredes verdes para escapar del calor.\nY al fondo del pasillo aparecía el palacio, cubierto de estatuas. Estaba todo pensado para que llegarais impresionados antes de cruzar la puerta.",
+     "m": "Por esta zona se esconde también la Grotta dei Vini, la gruta de los vinos. Abajo, una cueva para guardar las botellas al fresco. Encima, una galería ovalada para las cenas, con un banquete de dioses pintado en el techo. Un pasadizo subterráneo la unía con el palacio.\nEn el centro había una gran mesa de mármol con agujeros. Se llenaban de agua, y ahí se metía el vino a enfriar. Es decir, que hace cuatrocientos años el cardenal ya tenía una mesa con cubitera incorporada.",
+     "q": "¿Por qué se llaman Fuentes Oscuras?",
+     "o": [
+      "Son de piedra negra",
+      "Están siempre a la sombra",
+      "Tienen un fantasma"
+     ],
+     "c": 1,
+     "a": "Están siempre a la sombra de los árboles. Fantasmas, que sepamos, ninguno.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "platanos",
+     "zona": "Los jardines",
+     "t": "El valle de los Plátanos",
+     "lat": 41.9155,
+     "lon": 12.4883,
+     "r": 58,
+     "p": "Bajad la voz, que aquí hay ancianos. Estáis en el valle de los Plátanos. No son los de comer: son árboles. Y algunos de los más gordos los plantaron en tiempos del cardenal Scipione, a principios del siglo diecisiete.\nPensadlo. Estos árboles ya estaban aquí cuando Bernini tallaba sus estatuas a pocos pasos. Han visto pasar papas, a Napoleón, dos guerras mundiales y muchísimos perros. De hecho, los romanos llaman a este sitio el valle de los perros.\nBuscad los troncos más viejos, anchos, retorcidos, algunos medio huecos. Que estén huecos no significa que estén muertos. En un árbol, lo que trabaja es la capa de fuera, justo debajo de la corteza.\nMirad también el paisaje. No hay setos recortados ni escaleras de mármol. Según los expertos del ayuntamiento, este valle es un pedazo de campo romano casi igual que en el siglo diecisiete. Lo más antiguo del parque es lo que menos lo parece.\nReto físico: daos las manos y probad cuántos hacéis falta para rodear un tronco. Si hay una valla, a ojo, que con cuatrocientos años uno agradece que no le aprieten.",
+     "m": "Uno de estos árboles tiene hasta un hijo idéntico. Los expertos cortaron un esqueje de uno de los plátanos viejos, y consiguieron que echara raíces. Con un árbol tan anciano es dificilísimo. El arbolito se plantó aquí, en el valle, cerca de los mayores.\nPor fuera es un chaval. Pero su ADN es exactamente el del árbol antiguo. Así que, según cómo se cuente, tiene unos pocos años o más de cuatrocientos. Es la mejor manera de quitarse la edad que conozco.",
+     "q": "¿Cuánto tienen los plátanos más viejos?",
+     "o": [
+      "Unos 50 años",
+      "Unos 400 años",
+      "Unos 2.000 años"
+     ],
+     "c": 1,
+     "a": "Unos cuatrocientos años. Se plantaron en tiempos del cardenal Scipione.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "ruina",
+     "zona": "Los jardines",
+     "t": "La ruina de mentira",
+     "lat": 41.91527,
+     "lon": 12.48726,
+     "r": 30,
+     "p": "Mirad, una ruina romana. O no. Este templo de Antonino y Faustina es falso, y a la vez no lo es.\nLo diseñó en 1792 el pintor Cristoforo Unterperger. Entonces hacían furor los jardines a la inglesa, y en un jardín a la inglesa no podía faltar una ruina, para ponerse melancólico a media tarde. ¿Que no tenías ninguna? Te la hacías.\nPero estamos en Roma, y aquí hasta las falsificaciones llevan piezas originales. Usaron trozos de edificios antiguos de verdad, traídos del Foro Romano, y los juntaron con partes nuevas. Una ruina hecha con ruinas.\nEl nombre os tiene que sonar. En el Foro está el templo auténtico de Antonino y Faustina, el que lleva una iglesia metida dentro. El emperador Antonino Pío se lo dedicó a su mujer cuando ella murió.\nJugad a los detectives: ¿qué piedras parecen antiguas y cuáles parecen puestas después? Fijaos en el color, en los bordes y en lo gastadas que están.",
+     "m": "A los lados hay dos piedras con inscripciones en griego. Son copias de unos versos que adornaban la villa de Herodes Ático, en la Vía Apia.\nAquel Herodes no es el de la Biblia. Fue un griego riquísimo del siglo segundo, maestro del futuro emperador Marco Aurelio. Su esposa se llamaba Regila, y al morir ella él llenó sus tierras de recuerdos. Pero el hermano de Regila lo acusó de haber causado su muerte. Lo juzgaron y salió absuelto. Los historiadores todavía lo discuten.",
+     "q": "¿De dónde salieron los trozos antiguos?",
+     "o": [
+      "Del Foro Romano",
+      "De Egipto",
+      "De una tienda"
+     ],
+     "c": 0,
+     "a": "Del Foro Romano. Es una ruina falsa hecha con piedras auténticas.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "ingles",
+     "zona": "Los jardines",
+     "t": "Los árboles del jardín inglés",
+     "lat": 41.9154,
+     "lon": 12.48269,
+     "r": 30,
+     "p": "Este jardín alrededor del lago parece natural, ¿verdad? Pues está tan pensado como un cuadro. A finales del siglo dieciocho, el príncipe Marcantonio Borghese quiso un jardín a la última, y la última moda era la inglesa: nada de líneas rectas, nada de setos cuadrados. Curvas, sorpresas y árboles de medio mundo. Hasta trajo a un pintor de paisajes, Jacob More, para que ayudara a componerlo.\nAntes, esto era un bosque ordenado de encinas. Dicen que había ochocientas. Cerca de aquí queda alguna viejísima, con el tronco enorme, que ya estaba antes que el lago. Es la abuela del jardín.\nAhora, caza del tesoro. Primero, el alcornoque: tiene la corteza gruesa y arrugada, y de ella salen los tapones de corcho. Segundo, el cedro del Líbano, con las ramas en horizontal, como estanterías. Tercero, junto al agua, los cipreses calvos. Vienen de los pantanos de Luisiana y de Florida, y en invierno se quedan sin hojas. De ahí lo de calvos.\nY cuarto, el alcanforero. Si encontráis una de sus hojas en el suelo, rompedla y oledla: huele a alcanfor, como los armarios de las abuelas.",
+     "m": "Los cipreses calvos tienen una rareza. A veces les salen del suelo unos bultos de madera, como rodillas. Se llaman así, rodillas, y todavía no está del todo claro para qué sirven. Puede que ayuden a respirar a las raíces, o a sujetar el árbol en el barro.\nEn América tiene otro apodo, el ciprés de los caimanes, porque entre esas raíces descansan los caimanes. Aquí lo más feroz que vais a encontrar es un pato con hambre.",
+     "q": "¿Qué se fabrica con la corteza del alcornoque?",
+     "o": [
+      "Chicle",
+      "Tapones de corcho",
+      "Papel de regalo"
+     ],
+     "c": 1,
+     "a": "Tapones de corcho. Se le quita la corteza con cuidado, y el árbol la vuelve a fabricar.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "conejos",
+     "zona": "Los jardines",
+     "t": "La fuente de los conejos",
+     "lat": 41.91413,
+     "lon": 12.48347,
+     "r": 30,
+     "p": "Una familia feliz jugando en una fuente. Papá, mamá y el pequeño en brazos. Mirad ahora las piernas: son sátiros, mitad persona, mitad cabra.\nSe llama Fonte Gaia, la fuente alegre. La hizo el escultor Giovanni Nicolini entre 1927 y 1928. En las historias antiguas, los sátiros son unos gamberros que beben y persiguen ninfas. Nicolini los pintó de otra manera: como unos padres cualquiera, haciendo el tonto con su hijo.\nBuscad los conejos. Hay cuatro cabecitas que echan agua, y por eso muchos la llaman la fuente de los conejos.\nY si hoy está en este sitio es por cabezonería. Nicolini la ofreció barata, con una condición: que la pusieran en el Jardín del Lago. El ayuntamiento quiso llevarla a otro parque. Él dijo que no. Discutieron durante meses, y al final ganó el escultor.\nSesión de fotos obligatoria: poneos como la familia de la fuente. Las patas de cabra son opcionales.",
+     "m": "Muy cerca hay un edificio alargado, la Aranciera, el invernadero de los naranjos. En el siglo dieciocho era el Casino de los Juegos de Agua, un palacete de fiestas con fuentes, frescos y hasta un sitio para la orquesta.\nEn 1849, durante los combates por la República Romana, los cañones franceses lo dejaron destrozado. Lo rehicieron con mucha más modestia, y pasó a guardar los naranjos en invierno. De sala de conciertos a dormitorio de macetas. Hoy es un museo de arte moderno, el Carlo Bilotti.",
+     "q": "¿Qué condición puso el escultor de la fuente?",
+     "o": [
+      "Ponerla en este jardín",
+      "Que fuera de oro",
+      "Que saliera su perro"
+     ],
+     "c": 0,
+     "a": "Que la pusieran en el Jardín del Lago. Tardó meses en convencer al ayuntamiento.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "egipcio",
+     "zona": "Los jardines",
+     "t": "La puerta egipcia y el arco",
+     "lat": 41.9139,
+     "lon": 12.4816,
+     "r": 42,
+     "p": "Otra vez Egipto, y otra vez sin salir de Roma. Estas construcciones a los lados de la calle son los Propileos Egipcios. Propileos es una palabra griega y elegante para decir puerta monumental.\nNo los hizo ningún faraón. Los construyó en 1827 el arquitecto Luigi Canina. La familia Borghese había comprado terrenos nuevos, y hacía falta unirlos con el parque antiguo. Podían haber puesto una valla. Pusieron un templo egipcio.\nNapoleón había ido a Egipto unos años antes, y desde entonces media Europa estaba loca por las pirámides, las esfinges y los jeroglíficos.\nYa entonces se hablaba de facilitar el paso de los carruajes. Pero el tráfico siempre quiere más. En 1938 derribaron una parte para ensanchar la calle. Pasa en Roma desde hace dos mil años: unos construyen y otros aparcan.\nMuy cerca, hacia el lago, está el Arco de Septimio Severo. Tampoco es antiguo. También es de Canina, de 1830. Vosotros, que ayer estuvisteis en el Foro, tenéis ventaja: se inspiró en el Arco de Tito. Buscad en qué se parecen.",
+     "m": "Fijaos en lo que habéis visto en este parque. Un templo griego en un lago, una ruina romana de mentira, un castillo que era un gallinero, un arco de triunfo sin triunfo y una puerta egipcia sin faraón.\nUn jardín así era un viaje. Casi nadie podía ir a Grecia o a Egipto, así que el dueño traía el mundo a su casa. Hoy lo llamaríamos parque temático. Solo que sin colas.",
+     "q": "¿En qué arco se inspira el que hay junto al lago?",
+     "o": [
+      "El Arco de Tito",
+      "El Arco del Triunfo de París",
+      "Ninguno"
+     ],
+     "c": 0,
+     "a": "El Arco de Tito, el del Foro. Lo copió Luigi Canina en 1830.",
+     "tras": null,
+     "manual": false
+    },
+    {
+     "id": "tempietto",
+     "zona": "Los jardines",
+     "t": "El templete de Diana",
+     "lat": 41.91218,
+     "lon": 12.48707,
+     "r": 32,
+     "p": "Este templete redondo, con columnas y cúpula, es el templo de Diana. Lo diseñó en 1789 Mario Asprucci, hijo del arquitecto del lago. En esa familia, el jardín era el negocio de casa.\nDiana era la diosa de la caza y de los bosques. Por eso se le dedica un rincón entre árboles. En el centro había una estatua romana de la diosa. Ya no está aquí: la tenéis dentro de la Galleria Borghese, en el gran salón de entrada. Y la base sobre la que se apoyaba acabó en París, en el Louvre. La diosa por un lado y los pies por otro.\nAsí que hay misión. Si entráis en el museo, buscad a Diana en el salón y contadle que habéis visto su casa.\nAhora colocaos en el centro y mirad entre las columnas. Cada hueco es un cuadro distinto. Para eso servía un templete así: no para rezar, sino para mirar. Era un marco de fotos, cincuenta años antes de que existiera la fotografía.",
+     "m": "La historia más famosa de Diana es la de Acteón, un cazador que la sorprendió bañándose en el bosque. La diosa, furiosa, lo convirtió en ciervo, y lo persiguieron sus propios perros.\nMoraleja romana: si oís chapoteos en el bosque, dad media vuelta. Y si lleváis perro, tenedlo contento.",
+     "q": "¿Dónde está hoy la estatua de Diana?",
+     "o": [
+      "En el fondo del lago",
+      "En la Galleria Borghese",
+      "En el Coliseo"
+     ],
+     "c": 1,
+     "a": "En la Galleria Borghese, en el gran salón de entrada.",
      "tras": null,
      "manual": false
     },
